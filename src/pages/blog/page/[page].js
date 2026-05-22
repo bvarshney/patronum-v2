@@ -15,59 +15,67 @@ export default function Blog({ posts, pagination, categories }) {
 
   return (
     <>
-        <MetaData
-          title={"Learn more about Google Workspace (G Suite) Management"}
-          description={"Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more."}
-          url={`blog/page/${pagination?.currentPage}`}
-          img={"blog.jpg"}
-          date_published={"2020-12-21T12:00"}
-          date_modified={"2024-04-04T12:00"}
-          keywords={"Patronum,Google Workspace Manager"}
-        />
-        <Layout>
-          <main>
-            <section id="">
-              <div className="container">
-                <div className="content-2">
-                  <div className='section-head'>
-                    <h1 className='title-4xl text-anim'>
-                      <span>
-                        Blog Page {pagination?.currentPage}
-                      </span>
-                    </h1>
-                    <div className='mt-[6vw] mb-[3vw]'>
+      <MetaData
+        title={"Learn more about Google Workspace (G Suite) Management"}
+        description={"Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more."}
+        url={`blog/page/${pagination?.currentPage}`}
+        img={"blog.jpg"}
+        date_published={"2020-12-21T12:00"}
+        date_modified={"2024-04-04T12:00"}
+        keywords={"Patronum,Google Workspace Manager"}
+      />
+      <Layout>
+        <main>
+          <section id="">
+            <div className="container">
+              <div className="content-2">
+                <div className='section-head'>
+                  <h1 className='title-4xl text-anim'>
+                    <span>
+                      Blog Page {pagination?.currentPage}
+                    </span>
+                  </h1>
+                  <div className='mt-[6vw] mb-[3vw]'>
                     <BreadcrumbComponent />
                   </div>
 
                   <span className='h-[1px] block w-full bg-head'></span>
-                  </div>
-
-                  <div className="2xl:w-[112%] 2xl:ml-[-6%] gap-y-[2vw] lg:w-[105%] lg:ml-[-2.5%] ml-0 w-full flex justify-between flex-wrap">
-                    <CategoryList categories={categories} activeCategory={activeCategory} setActiveCategory={setActiveCategory} />
-                    <Search posts={posts} />
-                  </div>
-
-                  <div className='blog-main-container'>
-                    {posts.map((post) => {
-                      return (
-                        <PostCard key={post.slug} post={post} />
-                      );
-                    })}
-                  </div>
-
-                  {pagination && (
-                    <Pagination
-                      addCanonical={false}
-                      currentPage={pagination?.currentPage}
-                      pagesCount={pagination?.pagesCount}
-                      basePath={pagination?.basePath}
-                    />
-                  )}
                 </div>
+
+                <div className="flex flex-col gap-[2vw] relative w-full mb-[5vw] ">
+                  <div className="2xl:w-[112%] 2xl:ml-[-6%] gap-y-[2vw] lg:w-[90%] lg:ml-[-2.5%] ml-0 w-full flex justify-between flex-wrap">
+                    <CategoryList
+                      categories={categories}
+                      activeCategory={activeCategory}
+                      setActiveCategory={setActiveCategory}
+                    />
+                  </div>
+                  <div className="lg:absolute right-0  ">
+                    <Search />
+                  </div>
+                </div>
+
+                <div className='blog-main-container'>
+                  {posts.map((post) => {
+                    return (
+                      <PostCard key={post.slug} post={post} />
+                    );
+                  })}
+                </div>
+
+                {pagination && (
+                  <Pagination
+                    addCanonical={false}
+                    currentPage={pagination?.currentPage}
+                    pagesCount={pagination?.pagesCount}
+                    basePath={pagination?.basePath}
+                  />
+                )}
               </div>
-            </section>
-          </main>
-        </Layout>
+            </div>
+          </section>
+        </main>
+      </Layout>
     </>
   );
 }
