@@ -150,7 +150,7 @@ const page = () => {
           <Hero />
           <Network />
           <Webinars />
-          <UpcomingWebinars />
+          {/* <UpcomingWebinars /> */}
           <Features />
           <TestimonialSmoothy/>
           <JoinCommunity />
