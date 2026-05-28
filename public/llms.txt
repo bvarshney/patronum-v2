@@ -1,0 +1,1061 @@
+# www.patronum.io
+
+> Patronum provides a better way to manage Google Workspace (GSuite). Patronum is your Google Workspace (GSuite) manager that fully automates all administrator and user tasks to ensure an efficient, effective, and secure process.
+
+## Home
+
+[Patronum - Best Platform for Google Workspace (GSuite) Management](https://www.patronum.io/): Patronum provides a better way to manage Google Workspace (GSuite). Patronum is your Google Workspace (GSuite) manager that fully automates all administrator and user tasks to ensure an efficient, effective, and secure process.
+
+## Blog
+
+[Learn more about Google Workspace (G Suite) Management](https://www.patronum.io/blog): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+
+## Support
+
+[Patronum - Expert Google Workspace support within few minutes](https://www.patronum.io/support): You no longer have to wait for any expert help and get direct support for G Suite Management with Patronum. We offer support through video call, chat and even screen sharing.
+
+## Pricing
+
+[Pricing for Patronum: A Google Workspace Manager](https://www.patronum.io/pricing): Patronum provides a better way to manage Google Workspace (G Suite). It fully automates all administrator and user tasks to ensure an efficient, effective, and secure process. For pricing information, please visit our website.
+
+## Category
+
+[Case Study Archive - Patronum](https://www.patronum.io/category/case-study): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[Email Signature Archive - Patronum](https://www.patronum.io/category/email-signature): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[Offboarding Archive - Patronum](https://www.patronum.io/category/offboarding): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[Uncategorized Archive - Patronum](https://www.patronum.io/category/uncategorized): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[Google Drive Archive - Patronum](https://www.patronum.io/category/google-drive): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[Tutorial Archive - Patronum](https://www.patronum.io/category/tutorial): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[Google Workspace Archive - Patronum](https://www.patronum.io/category/all/google-workspace): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[Contact Sharing Archive - Patronum](https://www.patronum.io/category/contact-sharing): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[Onboarding Archive - Patronum](https://www.patronum.io/category/onboarding): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+[All Archive - Patronum](https://www.patronum.io/category/all): Get all the information that can help you with effective & efficient management of your Google Workspace (GSuite). Download our resources and participate in webinars to know more.
+
+## Google drive file management how to find and fix orphaned files
+
+[Google Drive Orphaned Files: How to Find and Fix Them](https://www.patronum.io/google-drive-file-management-how-to-find-and-fix-orphaned-files): Find and fix orphaned Google Drive files with is:unorganized owner:me, recovery steps, and admin strategies to prevent future file chaos.
+
+## User offboarding checklist for zero data leakage
+
+[The Forensic User Offboarding Checklist for Zero Data Leakage](https://www.patronum.io/user-offboarding-checklist-for-zero-data-leakage): Use this forensic offboarding checklist to revoke access, preserve evidence, and prevent data leakage while offboarding users during employee exits.
+
+## Dmarc implementation guide why most companies fail before enforcement
+
+[Google Workspace DMARC Guide: Fix Enforcement with Patronum](https://www.patronum.io/dmarc-implementation-guide-why-most-companies-fail-before-enforcement): Struggling with DMARC in Google Workspace? Learn how to implement, align SPF & DKIM, and move to enforcement using Patronum to stop spoofing and phishing.
+
+## Managing multiple google workspace tenants msp guide
+
+[Managing Multiple Google Workspace Tenants: A Guide for MSPs](https://www.patronum.io/managing-multiple-google-workspace-tenants-msp-guide): A detailed MSP guide to managing multiple Google Workspace tenants with better privilege design, onboarding, governance, shared drives, and automation.
+
+## Google workspace management at scale
+
+[Google Workspace Management at Scale: The IT Admin’s Guide](https://www.patronum.io/google-workspace-management-at-scale): A detailed IT admin guide to managing Google Workspace at scale with better OUs, delegated admin, lifecycle control, sharing, and audits.
+
+## Google drive file governance audit external sharing real time
+
+[Google Drive File Governance: How to Audit External Sharing in Real Time](https://www.patronum.io/google-drive-file-governance-audit-external-sharing-real-time): Learn how IT admins can audit Google Drive external sharing in near real time, reduce exposure, and strengthen file governance with Patronum.
+
+## Patronum iso certification 2025 28
+
+[Patronum - ISO Certification 2025-28](https://www.patronum.io/patronum-iso-certification-2025-28): Patronum ensures top-notch data security for its customers with industry-leading certifications and secure practices. Learn about our compliance measures and commitment to protecting your data.
+
+## Google workspace compliance security audit guide
+
+[Google Workspace Compliance 101: Security Audit Guide](https://www.patronum.io/google-workspace-compliance-security-audit-guide): Prepare Google Workspace for a security audit with stronger admin controls, audit logs, sharing governance, evidence mapping, and Drive review.
+
+## Patronum the ultimate google workspace management solution
+
+[Patronum: The Ultimate Google Workspace Management Solution](https://www.patronum.io/patronum-the-ultimate-google-workspace-management-solution): Managing a Google Workspace can be a daunting task for organizations, especially when it comes to maintaining efficiency, security, and compliance.
+
+## Online cyber security safeguards enterprise google workspace from human error
+
+[Online Cyber Security Safeguards Enterprise Google Workspace From Human Error](https://www.patronum.io/online-cyber-security-safeguards-enterprise-google-workspace-from-human-error): In an age when business operations are increasingly cloud-centric, even the smallest slip by a single employee can unleash a cascade of consequences.
+
+## How to organize google drive
+
+[How to Organize Google Drive: Step-by-Step Guide](https://www.patronum.io/how-to-organize-google-drive): Learn how to organize Google Drive with folder structures, naming conventions, and decluttering tips for personal use and teams.
+
+## Remove anyone link sharing google drive
+
+[How to Remove “Anyone with the Link” in Google Drive (Step-by-Step Guide)](https://www.patronum.io/remove-anyone-link-sharing-google-drive): Learn how to remove 'Anyone with the link' sharing in Google Drive. Step-by-step methods for users and admins: manual cleanup, batch revoke, Admin Console lockdown, Google Apps Script, and Patronum automation.
+
+## Dmarc for retailers
+
+[Why Retailers Must Embrace DMARC for Email Security](https://www.patronum.io/dmarc-for-retailers): Discover why DMARC is critical for protecting retail brands from email fraud, phishing, and customer trust erosion.
+
+## How to store email signature images in google drive
+
+[How to Store Email Signature Images in Google Drive (2025 Guide)](https://www.patronum.io/how-to-store-email-signature-images-in-google-drive): Discover why Google Drive image hotlinking is unreliable in 2025, safer alternatives and legacy steps to avoid broken email signatures. Ensure branding success!
+
+## Implementing least privilege google workspace
+
+[Implementing the Principle of Least Privilege in Google Workspace (Step-by-Step Guide + Role Templates)](https://www.patronum.io/implementing-least-privilege-google-workspace): A practical, step-by-step guide to implementing the Principle of Least Privilege (PoLP) in Google Workspace: admin roles, OU scoping, context-aware access, OAuth scope reviews, and a downloadable checklist
+
+## Patronum file sharing governance
+
+[File Sharing Governance for Google Drive - Policies, DLP & Link Controls](https://www.patronum.io/patronum-file-sharing-governance): A practical guide to file sharing governance for Google Drive. See policies, roles, DLP/labels, trust rules, and automated remediation with Patronum+.
+
+## Global summer out of office email templates
+
+[14 Global Summer Out-of-Office Templates | OOO Email Examples](https://www.patronum.io/global-summer-out-of-office-email-templates): Set clear, professional boundaries with these 14 globally-inspired summer out-of-office email templates. Rest well, reply better.
+
+## Google workspace admin roles management guide
+
+[Google Workspace Admin Roles: Complete Management Guide for IT Security](https://www.patronum.io/google-workspace-admin-roles-management-guide): A step-by-step guide to managing Google Workspace Admin Roles. Learn predefined vs custom roles, RBAC, compliance, automation with Patronum, and best practices for IT security.
+
+## Microsofts new dmarc enforcement what it means for google workspace admins
+
+[DMARC Enforcement Explained: Microsoft’s New Rules & What It Means for Google Workspace Admins](https://www.patronum.io/microsofts-new-dmarc-enforcement-what-it-means-for-google-workspace-admins): Discover how Microsoft’s new DMARC enforcement policies affect email security. Learn compliance steps, Google Workspace impacts, and how Patronum helps IT teams stay secure.
+
+## Global dmarc mandates and guide
+
+[Global DMARC Mandates and Guidance 2025 | Compliance & Security Guide](https://www.patronum.io/global-dmarc-mandates-and-guide): Explore global DMARC mandates and guidance in 2025. Understand government regulations, compliance requirements, and how Patronum simplifies email authentication worldwide.
+
+## Insecure file sharing and how to prevent data loss
+
+[Insecure File Sharing: Risks, Real-World Breaches & How to Prevent Data Loss [2025 Guide]](https://www.patronum.io/insecure-file-sharing-and-how-to-prevent-data-loss): Learn why insecure file sharing is one of today’s biggest cybersecurity risks. Discover real-world breaches, insider threats, and prevention strategies to protect data in 2025.
+
+## Mastering data loss prevention in google workspace the complete guide for it managers
+
+[Data Loss Prevention (DLP) in Google Workspace 2025 | Complete Guide](https://www.patronum.io/mastering-data-loss-prevention-in-google-workspace-the-complete-guide-for-it-managers): Discover how Data Loss Prevention (DLP) protects Gmail, Drive, and Docs from data leaks. Learn best practices, compliance risks, and how Patronum simplifies DLP for IT managers.
+
+## Google improves the email signature experience for the gmail app on android devices
+
+[Email Signature Experience in Gmail Android (2025 Update)](https://www.patronum.io/google-improves-the-email-signature-experience-for-the-gmail-app-on-android-devices): Google’s Gmail Android app now syncs your web email signature, including logos and formatting. Learn what this update means for your email signature experience and how to manage it in Patronum.
+
+## File sharing security risks google drive governance
+
+[File Sharing Security Risks (2025): Google Drive Governance & Data Compliance](https://www.patronum.io/file-sharing-security-risks-google-drive-governance): The definitive 2025 guide to file sharing security risks. See the most common risks, a severity matrix, and Google Drive governance best practices with DLP, RBAC, and zero-trust controls.
+
+## Patronum 2024 a year in review
+
+[Patronum's 2024 Review | Best Google Workspace Management Tool](https://www.patronum.io/patronum-2024-a-year-in-review): Patronum's 2024 review. See why Patronum is the top-rated Google Workspace management solution for Google Workspace automation, governance, security, and management.
+
+## What is dmarc policy none quarantine and reject how does dmarc work
+
+[DMARC Policy (None, Quarantine, Reject): How DMARC Works in 2025](https://www.patronum.io/what-is-dmarc-policy-none-quarantine-and-reject-how-does-dmarc-work): DMARC policy explained: what p=none, p=quarantine, and p=reject do; when to use each; and exact DNS TXT examples (rua, ruf, pct, adkim, aspf). Step-by-step rollout to reject.
+
+## Ultimate dmarc guide for gmail users
+
+[The Ultimate DMARC Guide for Gmail Users: Protect Your Domain](https://www.patronum.io/ultimate-dmarc-guide-for-gmail-users): Learn how to set up and manage DMARC for Gmail and Google Workspace. Safeguard your domain against phishing and spoofing, boost email deliverability, and build trust in your brand with this comprehensive guide.
+
+## Why dmarc matters protecting your brand from business email compromise in google workspace
+
+[Why DMARC Matters: Protecting Your Brand From Business Email Compromise in Google Workspace](https://www.patronum.io/why-dmarc-matters-protecting-your-brand-from-business-email-compromise-in-google-workspace): A senior accountant receives a message late on a Thursday afternoon. It’s short, professional, and marked Sent from my iPhone. The sender is the CEO and the
+
+## Best practices for google workspace contact sharing
+
+[Contact Sharing in Google Workspace: Best Practices, Security & Compliance (2025)](https://www.patronum.io/best-practices-for-google-workspace-contact-sharing): Learn the best practices for secure contact sharing in Google Workspace. Prevent data breaches, stay compliant (GDPR/CCPA), and empower teams with safe contact management.
+
+## The science behind effective email signature design crafting digital handshakes
+
+[The Science Behind Effective Email Signature Design: Crafting Digital Handshakes](https://www.patronum.io/the-science-behind-effective-email-signature-design-crafting-digital-handshakes): Master the art of email signature design with tips on psychology, anatomy, do's & don'ts, and FAQs to create a professional, impactful digital handshake.
+
+## Google apps manager gam vs gam7 upgrade benefits
+
+[Google Apps Manager (GAM) vs GAM7: Key Differences, Upgrade Benefits & Admin Guide (2025)](https://www.patronum.io/google-apps-manager-gam-vs-gam7-upgrade-benefits): Compare Google Apps Manager GAM vs GAM7. Discover performance boosts, new commands, CSV handling, and security upgrades every IT admin must know.
+
+## Introducing google chat spaces management
+
+[Google Chat Spaces Management (2025 Guide): Automate Onboarding & User Provisioning with Patronum](https://www.patronum.io/introducing-google-chat-spaces-management): Discover how to automate Google Chat Spaces management with Patronum. Learn setup, API access, user provisioning, security, and get answers to common questions with easy-to-follow resources.
+
+## Four quadrant approach for google drive file management
+
+[Four Quadrant Approach for Google Drive File Management](https://www.patronum.io/four-quadrant-approach-for-google-drive-file-management): Maximize efficiency and ensure compliance with the 4 Quadrant Approach for Google Drive file management. Protect sensitive data and streamline organization in enterprise environments.
+
+## Email signature design tips to create your own amazing email signatures
+
+[Email Signature Design Tips to Create Your Own Amazing Email Signatures](https://www.patronum.io/email-signature-design-tips-to-create-your-own-amazing-email-signatures): Create amazing email signatures with design tips, essentials for effectiveness, professional principles, and common mistakes to avoid for a polished, impactful result.
+
+## Beyond the sign off leveraging email signature analytics for strategic insights
+
+[Beyond the Sign-Off: Leveraging Email Signature Analytics for Strategic Insights](https://www.patronum.io/beyond-the-sign-off-leveraging-email-signature-analytics-for-strategic-insights): Unlock the power of email signature analytics to track key metrics, optimize signatures, and turn them into strategic assets for improved engagement and conversions.
+
+## Patronum updates for google drive management
+
+[Latest updates in Patronum for Google Drive Management](https://www.patronum.io/patronum-updates-for-google-drive-management): Recent enhancements in Patronum's Google Drive Management provides administrators with comprehensive control of file sharing and management of Google Drive.
+
+## How to ensure gmail signature management for enhanced brand identity
+
+[How to Ensure Gmail Signature Management for Enhanced Brand Identity](https://www.patronum.io/how-to-ensure-gmail-signature-management-for-enhanced-brand-identity): Learn how to manage your Gmail signature effectively to maintain a consistent brand identity, ensuring professional communication across all emails with a unified signature.
+
+## Best practices google contact sharing organising
+
+[Deep Dive into Google Contact Sharing: Best Practices for Organising & Sharing Contacts](https://www.patronum.io/best-practices-google-contact-sharing-organising): Deep dive into the best practices for google contact sharing and organising with Patronum.
+
+## 5 quick fixes for google workspace email signatures management
+
+[5 Quick Fixes for Google Workspace Email Signatures Management](https://www.patronum.io/5-quick-fixes-for-google-workspace-email-signatures-management): Discover 5 quick fixes for managing Google Workspace email signatures, from standardization to mobile compatibility, ensuring a polished, professional online presence.
+
+## Dmarc enforcement google microsoft yahoo email security
+
+[Email Security in 2025: DMARC Enforcement by Google, Microsoft & Yahoo Explained](https://www.patronum.io/dmarc-enforcement-google-microsoft-yahoo-email-security): Discover how new DMARC enforcement policies from Google, Microsoft, and Yahoo are reshaping email security. Learn best practices, compliance steps, and how Patronum protects your brand from phishing and spoofing.
+
+## The future of file storage exploring google drives latest features and updates
+
+[The Future of File Storage: Exploring Google Drive's Latest Features and Updates](https://www.patronum.io/the-future-of-file-storage-exploring-google-drives-latest-features-and-updates): Explore the future of file storage with Google Drive's latest features. Discover enhanced management, collaboration, security updates, integrations, and what's next for Google Drive.
+
+## The role of automated file unsharing in preventing data breaches
+
+[The Role of Automated File Unsharing in Preventing Data Breaches](https://www.patronum.io/the-role-of-automated-file-unsharing-in-preventing-data-breaches): Learn how automated file unsharing helps prevent data breaches. Explore its benefits, implementation tips, real-world examples, and key takeaways for enhanced data security.
+
+## Duet ai in google workspace revolutionizing work with generative ai
+
+[Duet AI in Google Workspace: Revolutionizing Work with Generative AI](https://www.patronum.io/duet-ai-in-google-workspace-revolutionizing-work-with-generative-ai): The future of work is here with the power of artificial intelligence (AI). Google Workspace has introduced Duet AI, seamlessly integrating generative AI...
+
+## The art of personalization crafting unique gmail email signatures for different roles
+
+[The Art of Personalization: Crafting Unique Gmail Email Signatures for Different Roles](https://www.patronum.io/the-art-of-personalization-crafting-unique-gmail-email-signatures-for-different-roles): Master the art of personalized Gmail email signatures for different roles, from sales to IT, HR, and R&D, with tailored tips to enhance professional communication and brand identity.
+
+## An extensive guide for it admins to manage google workspace effectively
+
+[An Extensive Guide for IT Admins to Manage Google Workspace Effectively](https://www.patronum.io/an-extensive-guide-for-it-admins-to-manage-google-workspace-effectively): An extensive guide for IT admins to manage Google Workspace effectively, covering license management, security, user lifecycle, monitoring, and best practices for success.
+
+## The ultimate user guide to best practices for mastering google workspace
+
+[The Ultimate User Guide to Best Practices for Mastering Google Workspace](https://www.patronum.io/the-ultimate-user-guide-to-best-practices-for-mastering-google-workspace): Unlock the full potential of Google Workspace with our guide on best practices, advanced features, Google Meet tips, and more to streamline operations and boost productivity.
+
+## Google cloud unveils sweeping generative ai lineup outlining an ambitious strategy
+
+[Google Cloud Unveils Sweeping Generative AI Lineup, Outlining an Ambitious Strategy](https://www.patronum.io/google-cloud-unveils-sweeping-generative-ai-lineup-outlining-an-ambitious-strategy): Google Cloud unveils its generative AI lineup, including foundation models, software solutions, and more. Discover what this means for consumers and businesses alike.
+
+## The ultimate guide to using google workspace marketplace
+
+[The Ultimate Guide To Using Google Workspace Marketplace](https://www.patronum.io/the-ultimate-guide-to-using-google-workspace-marketplace): Explore the ultimate guide to Google Workspace Marketplace. Learn how to set up, navigate, install, uninstall apps, and manage app permissions for a seamless experience.
+
+## The ultimate guide to setting up google workspace for your organization a galactic journey
+
+[The Ultimate Guide to Setting Up Google Workspace for Your Organization: A Galactic Journey](https://www.patronum.io/the-ultimate-guide-to-setting-up-google-workspace-for-your-organization-a-galactic-journey): Find the ultimate guide to setting up Google Workspace for your organization. Learn key steps, manage efficiently, and optimize for success in this easy journey.
+
+## How can i see who has access to my google drive
+
+[How can I see who has access to my Google Drive?](https://www.patronum.io/how-can-i-see-who-has-access-to-my-google-drive): Learn how to see who has access to your Google Drive, avoid oversharing, manage access within your organization, and control external collaboration for better data security.
+
+## The power of google drive in project management an ultimate guide
+
+[The Power of Google Drive in Project Management: An Ultimate Guide](https://www.patronum.io/the-power-of-google-drive-in-project-management-an-ultimate-guide): Unlock the power of Google Drive for project management. Learn folder organization, real-time collaboration, task management with Google Sheets, and boosting efficiency with add-ons.
+
+## Key google workspace statistics for 2023
+
+[Key Google Workspace Statistics for 2025](https://www.patronum.io/key-google-workspace-statistics-for-2023): According to Google's own estimates, there are over 3 billion active users of Google Workspace per month. This number includes both personal and business...
+
+## The ultimate guide to using google contacts in 2023 mastering contact management like a pro
+
+[The Ultimate Guide to Using Google Contacts in 2025: Mastering Contact Management Like a Pro](https://www.patronum.io/the-ultimate-guide-to-using-google-contacts-in-2023-mastering-contact-management-like-a-pro): "Master contact management with Google Contacts in 2023. Learn how to organize, merge, sync, share labels, restore, and use integrations, shortcuts, and the Google Contacts API."
+
+## Staying ahead of cyber threats google workspace security updates for 2023
+
+[Staying Ahead of Cyber Threats: Google Workspace Security Updates for 2025](https://www.patronum.io/staying-ahead-of-cyber-threats-google-workspace-security-updates-for-2023): Stay ahead of cyber threats with key Google Workspace security updates for 2023. Explore new features, developments, and compare Google Workspace to Microsoft 365.
+
+## The power of email signature management for marketing success
+
+[The Power of Email Signature Management for Marketing Success](https://www.patronum.io/the-power-of-email-signature-management-for-marketing-success): In today's digital world, your email signature is more than just a simple sign-off; it's an essential marketing tool that can make a lasting impression
+
+## Christmas out of office email templates
+
+[11 Creative Out-of-Office Email Templates for Christmas](https://www.patronum.io/christmas-out-of-office-email-templates): 11 Christmas-inspired out-of-office email templates to add holiday cheer to your messages. Ensure clear communication & spread the festive cheer with these creative templates.
+
+## Streamline your contact management how to share labels in google contacts and get organized
+
+[Streamline Your Contact Management: How to Share Labels in Google Contacts and Get Organized](https://www.patronum.io/streamline-your-contact-management-how-to-share-labels-in-google-contacts-and-get-organized): Streamline contact management by learning how to share labels in Google Contacts. Follow our step-by-step guide and discover the benefits of organizing and collaborating with labels.
+
+## The ultimate guide to unlocking the power of gmail confidential mode
+
+[The Ultimate Guide to Unlocking the Power of Gmail Confidential Mode](https://www.patronum.io/the-ultimate-guide-to-unlocking-the-power-of-gmail-confidential-mode): Introducing Gmail Confidential Mode, a game-changing security feature designed to help you send sensitive information via email with increased protection...
+
+## Google workspace bulk update email aliases to user accounts
+
+[Google Workspace : Bulk update email aliases to user accounts](https://www.patronum.io/google-workspace-bulk-update-email-aliases-to-user-accounts): Many organisations have a need to assign email aliases to their Google Workspace users, whether it's to serve multiple roles or functions within a business...
+
+## How to get started with google apps manager gam
+
+[How to Install and Set Up Google Apps Manager (GAM) - Patronum](https://www.patronum.io/how-to-get-started-with-google-apps-manager-gam): The Google Apps Manager (GAM) is a command-line tool for automating bulk operations in Google Workspace. Learn how to install GAM, setup GAM, and start using Google GAM effectively.
+
+## Managing the costs of recurring archive user au licenses
+
+[Google Workspace : Managing the costs of recurring Archive User (AU) licenses](https://www.patronum.io/managing-the-costs-of-recurring-archive-user-au-licenses): Is keeping data of ex-employees costing you and your business, and how much could you save by implementing smarter offboarding processes with Patronum?
+
+## Master your inbox proven email management strategies for peak productivity
+
+[Master Your Inbox: Proven Email Management Strategies for Peak Productivity](https://www.patronum.io/master-your-inbox-proven-email-management-strategies-for-peak-productivity): Are you tired of constantly battling an overflowing inbox and struggling to keep up with the never-ending stream of emails? You're not alone...
+
+## Patronum updates 2023 year review
+
+[Patronum Updates for 2023: The Year In Review 🎉](https://www.patronum.io/patronum-updates-2023-year-review): Enhanced user interaction, streamlined processes & bolstered security - A summary of Patronum's updates of 2023 that help you better manage Google Workspace.
+
+## A quick guide to google workspace security for systems administrators
+
+[A Quick Guide to Google Workspace Security for Systems Administrators](https://www.patronum.io/a-quick-guide-to-google-workspace-security-for-systems-administrators): In today's digital age, security is paramount. With cyber threats becoming more sophisticated every day, it's essential to ensure that your organization's...
+
+## Navigating the twisted maze of red tape and risk in the telecom world conquering compliance governance risk software
+
+[Navigating the Twisted Maze of Red Tape and Risk in the Telecom World: Conquering Compliance, Governance & Risk Software](https://www.patronum.io/navigating-the-twisted-maze-of-red-tape-and-risk-in-the-telecom-world-conquering-compliance-governance-risk-software): Master telecom compliance and risk management with software solutions. Navigate regulations, tackle complexity, and gain a competitive edge with expert insights and best practices.
+
+## Patronum googles secret new administration tool
+
+[Patronum – Google’s secret new administration tool?](https://www.patronum.io/patronum-googles-secret-new-administration-tool): You may be forgiven to think that Patronum, with its slick Material Design interface, was the latest addition from the Google Workspace team, but you’d be wrong...
+
+## Making the switch from google hangouts to google chat
+
+[Making the Switch from Google Hangouts to Google Chat](https://www.patronum.io/making-the-switch-from-google-hangouts-to-google-chat): Wanna know about the story of switch from Google Hangout to Google chat? Read this blog and know more about it.
+
+## Unravelling the mysteries of google workspace google admin console gam the ultimate productivity trio
+
+[Unravelling the Mysteries of Google Workspace, Google Admin Console & GAM: The Ultimate Productivity Trio 🚀](https://www.patronum.io/unravelling-the-mysteries-of-google-workspace-google-admin-console-gam-the-ultimate-productivity-trio): Once upon a time, a powerful alliance of 15 magical tools collectively known as Google Workspace existed in the mystical land of productivity...
+
+## Moving google files to another domain via shared drives
+
+[Moving Google Files to another Domain via Shared Drives](https://www.patronum.io/moving-google-files-to-another-domain-via-shared-drives): Historically, if you needed to move files from one Google domain to another, you needed to perform a complex migration due to a merger or acquisition or just consolidating...
+
+## 5 best practices to make your google drive file sharing experience a positive one
+
+[5 Best Practices To Make Your Google Drive File-Sharing Experience A Positive One](https://www.patronum.io/5-best-practices-to-make-your-google-drive-file-sharing-experience-a-positive-one): Learn more about best practices required for google drive management & enhancing the file sharing experience.
+
+## The lighter side of email signature management 5 efficient fun approaches
+
+[The Lighter Side of Email Signature Management: 5 Efficient & Fun Approaches](https://www.patronum.io/the-lighter-side-of-email-signature-management-5-efficient-fun-approaches): Learn more about email signature management and explore a whole new idea about it. Read this blog further and explore the concept of email signature management.
+
+## Why choose patronum for email signature management
+
+[Why Choose Patronum for Email Signature Management?](https://www.patronum.io/why-choose-patronum-for-email-signature-management): Do you know why choose patronum for email signature management and what are the benefits of it? Read this blog to understand the role of Patronum in email signature management.
+
+## How patronum helps save costs on saas management spend
+
+[How Patronum helps Save Costs on SaaS Management spend](https://www.patronum.io/how-patronum-helps-save-costs-on-saas-management-spend): Running a business is becoming harder and harder as costs increase. Rent, energy and the pressure of staff wages are all having an impact. Whether you are...
+
+## 3 effortless tips to help you organize and better manage your google drive
+
+[3 Effortless Tips To Help You Organize And Better Manage Your Google Drive](https://www.patronum.io/3-effortless-tips-to-help-you-organize-and-better-manage-your-google-drive): Google Drive is an essential part of Google's productivity suite & a tool loved by one & all. It doesn't matter if it's for personal or professional usage; Google Drive
+
+## The comprehensive guide to google workspace security for administrators
+
+[The Comprehensive Guide to Google Workspace Security for Administrators](https://www.patronum.io/the-comprehensive-guide-to-google-workspace-security-for-administrators): Did you know about Google Workspace security? In the digital era, securing data is of utmost importance. Google Workspace, a widely-used cloud-based suite of productivity and collaboration tools, helps organizations enhance their workflows.
+
+## A comprehensive guide to preventing and addressing google drive data leaks
+
+[A Comprehensive Guide to Preventing and Addressing Google Drive Data Leaks](https://www.patronum.io/a-comprehensive-guide-to-preventing-and-addressing-google-drive-data-leaks): In today's ever-connected digital world, platforms like Google Drive are essential for effective storage, data sharing, and collaboration. The Covid-19 pandemic...
+
+## How to duplicate folders in google drive with patronum
+
+[How to Duplicate Folders in Google Drive with Patronum](https://www.patronum.io/how-to-duplicate-folders-in-google-drive-with-patronum): Over a billion active users use Google Drive on a daily basis. That's why Google Drive is undoubtedly the best platform to store, share and edit files and documents
+
+## Patronum awarded best ease of use and best value by capterra
+
+[Patronum Awarded Best Ease of Use and Best Value by Capterra](https://www.patronum.io/patronum-awarded-best-ease-of-use-and-best-value-by-capterra): We are delighted to be recognised by Capterra, a company owned by Gartner, and one of the best-known software review sites on the Internet.  Patronum has been awarded...
+
+## We asked chatgpt how do i choose a google workspace manager tool
+
+[We asked ChatGPT - "How do I choose a google workspace manager tool?"](https://www.patronum.io/we-asked-chatgpt-how-do-i-choose-a-google-workspace-manager-tool): Over the past few months, the technology community has been in a spin over OpenAI’s ChatGPT. Even the creator of Gmail Paul Buccheit has stated that he believes...
+
+## Remove leavers from all google calendar events
+
+[Remove leavers from all Google Calendar events](https://www.patronum.io/remove-leavers-from-all-google-calendar-events): Even the most unorganized person can become the most efficient with the use of Google Calendar. Scheduling appointments, jumping on Google Meetings
+
+## Transfer google drive to a shared drive for leavers
+
+[Transfer Google Drive to a Shared Drive for leavers](https://www.patronum.io/transfer-google-drive-to-a-shared-drive-for-leavers): When someone leaves your organisation it's important to be able to retain the great work they have done for you. This work often comes in the form of Google Drive documents
+
+## Transfer google drive files ownership between users
+
+[Transfer Google Drive Files Ownership Between Users](https://www.patronum.io/transfer-google-drive-files-ownership-between-users): It's sometimes necessary to transfer file ownership in Google Drive from one user to another. The typical use case for this is when someone is leaving an organisation
+
+## Applying gdpr principles to leavers inboxes
+
+[Applying GDPR principles to leavers' inboxes](https://www.patronum.io/applying-gdpr-principles-to-leavers-inboxes): Do you know about the GDPR principles? Read further and understand how you can apply GDPR principles to the leaver's inboxes.
+
+## Archive or delete leavers google workspace mailbox
+
+[Archive or Delete Leavers Google Workspace Mailbox?](https://www.patronum.io/archive-or-delete-leavers-google-workspace-mailbox): It's a common question that is often asked, should you archive or delete the Gmail mailbox of a Google Workspace account once the employee has departed?
+
+## Why patronum is the best email signature management for google workspace g suite
+
+[Why Patronum is the best Email Signature Management for Google Workspace (G Suite)?](https://www.patronum.io/why-patronum-is-the-best-email-signature-management-for-google-workspace-g-suite): Learn why email signature management is important and how Patronum can manage email signatures for you.
+
+## The dark side is here prepare your email signatures for dark mode
+
+[The dark side is here... Prepare Your Email Signatures for Dark Mode.](https://www.patronum.io/the-dark-side-is-here-prepare-your-email-signatures-for-dark-mode): The dark mode appears to be the hottest trend and has steadily gained popularity with users on every popular platform. Today, dark mode is available for most devices
+
+## Google drive management tips you wish you knew sooner
+
+[Top 10 Google Drive Management Tips You Wish You Knew Sooner](https://www.patronum.io/google-drive-management-tips-you-wish-you-knew-sooner): Here are the tips you wish to know about Google Drive Management. Read further and enhance your skills about Google Drive Management.
+
+## Google drive shortcuts that will 10x your productivity
+
+[Google Drive shortcuts that will 10x your productivity](https://www.patronum.io/google-drive-shortcuts-that-will-10x-your-productivity): e all know that Google Drive is a great platform for keeping your files organized and accessible from anywhere. Like most people, you must use Google Drive almost daily to share & store files.
+
+## 5 reasons why you should unshare your google drive files
+
+[5 Reasons Why You Should ’Unshare’ Your Google Drive Files](https://www.patronum.io/5-reasons-why-you-should-unshare-your-google-drive-files): Are you sharing your Google Drive files with too many people? If you're like most people, you probably are. And that's not necessarily a bad thing. After all...
+
+## Google workspace removing a license via a patronum policy
+
+[Google Workspace - Removing a license via a Patronum policy](https://www.patronum.io/google-workspace-removing-a-license-via-a-patronum-policy): We're always listening to our customers and partners, and this week we received a request to provide the ability to remove Google Workspace licenses via our recently added license management section.
+
+## Patronum iso certification 2022 25
+
+[Patronum - ISO Certification 2025-28](https://www.patronum.io/patronum-iso-certification-2022-25): Patronum ensures top-notch data security for its customers with industry-leading certifications and secure practices. Learn about our compliance measures and commitment to protecting your data.
+
+## Why do i have two dashes above my email signature
+
+[Why do I have two dashes above my email signature?](https://www.patronum.io/why-do-i-have-two-dashes-above-my-email-signature): After configuring Patronum to update your email signatures within Google Gmail automatically, you may notice that when you're composing an email in Gmail, there are two dashes above the email signature.
+
+## Patronum approval process with great power comes great responsibility
+
+[Patronum Approval Process:- With great power comes great responsibility.](https://www.patronum.io/patronum-approval-process-with-great-power-comes-great-responsibility): Patronum is one of the most powerful Google Workspace management tools available. However, we all know that with great power comes great responsibility...
+
+## Search users google drive files
+
+[Search Users' Google Drive files](https://www.patronum.io/search-users-google-drive-files): Learn more about google drive files in our latest blog and understand how Patronum helps a Google Workspace administer. Read more!
+
+## Google workspace directory contacts vs shared contacts vs google contacts
+
+[Google Workspace Directory Contacts vs Shared Contacts vs Google Contacts](https://www.patronum.io/google-workspace-directory-contacts-vs-shared-contacts-vs-google-contacts): We often get asked what is the best way of sharing contacts within Google Workspace. In order to correctly answer that question, we need to explain the difference between
+
+## Cloud backup is an important part of your offboarding process
+
+[Cloud Backup is an important part of your offboarding process.](https://www.patronum.io/cloud-backup-is-an-important-part-of-your-offboarding-process): Understand the importance of Cloud Backup and learn why it is essential for your offboarding process. Read this blog and get a complete understanding of cloud backup.
+
+## Amazing things you didnt know about patronum
+
+[7 amazing things you didn't know about Patronum](https://www.patronum.io/amazing-things-you-didnt-know-about-patronum): Here at Patronum, we're always listening to our customers, and we love the great ideas that they share with us. We've been so busy adding features to our Google Workspace
+
+## Advanced filtering of google directory contacts
+
+[Advanced Filtering of Google Directory Contacts](https://www.patronum.io/advanced-filtering-of-google-directory-contacts): Last year we talked about the benefit of using Patronum to sync your Google Directory Contacts to your mobile devices. Based on customer feedback we've now improved
+
+## How to set delegate access in gmail with patronum
+
+[How to set delegate access in Gmail with Patronum](https://www.patronum.io/how-to-set-delegate-access-in-gmail-with-patronum): You or your users may want to give access to their Gmail account to another person. Gmail Mail delegation lets delegated users read, send, and delete messages on the account owner's behalf.
+
+## Fintecture google workspace user management with patronum
+
+[Fintecture - Google Workspace user management with Patronum](https://www.patronum.io/fintecture-google-workspace-user-management-with-patronum): Paris-based payment infrastructure provider Fintecture is eliminating the limitations caused by decades-old systems that were designed and built around multiple intermediaries and created the first bank-to-bank payment solution in France. Patronum helped them with Google workspace user management
+
+## Bye bye bettercloud migrate contact management and more to patronum
+
+[Bye Bye BetterCloud: Migrate contact management and more to Patronum](https://www.patronum.io/bye-bye-bettercloud-migrate-contact-management-and-more-to-patronum): SaaS Operations Management company, BetterCloud, recently announced that they are discontinuing their Google Contact Sharing features.
+
+## What can patronum do
+
+[What can Patronum do?](https://www.patronum.io/what-can-patronum-do): From Patronum you can manage Google Shared Contacts (external contacts), Google Contacts, set up Contact Label Sharing and Sync the Google Directory to users My Contacts.
+
+## Improved group filtering
+
+[Improved Group filtering- Google Workspace](https://www.patronum.io/improved-group-filtering): Google Groups are super useful whether they are used for email distribution lists or providing access to files and services to a large cohort of users.
+
+## Creating an auto response for leavers
+
+[Creating An Email Auto Response for Leavers in Google Workspace](https://www.patronum.io/creating-an-auto-response-for-leavers): Learn how to create an auto-response for leavers. Once any employee leaves the company, customers might send emails to those emails. Its betters to create an auto-response such as email addresses.
+
+## Dynamic creation of dynamic google groups
+
+[Dynamic creation of Dynamic Google Groups](https://www.patronum.io/dynamic-creation-of-dynamic-google-groups): Here at Patronum,to that suggestion we're delighted to say that Patronum now supports the dynamic creation of dynamic Google Groups.
+
+## How hr can use email signatures to create company culture
+
+[How HR Can Use Email Signatures to Create Company Culture.](https://www.patronum.io/how-hr-can-use-email-signatures-to-create-company-culture): 62% of marketers and business owners use their email signatures to promote their brands, acting as a valuable tool that can further expand brand awareness not only externally but also around a company internally.
+
+## How to share google contacts to other gmail users
+
+[How to share Google Contacts to Other Gmail Users](https://www.patronum.io/how-to-share-google-contacts-to-other-gmail-users): There are several ways in which you can share your Google Gmail Contacts with other people. Some are easier than others.
+
+## 15 tips to boost your brand with email signature
+
+[15 Tips To Boost Your Brand With Email Signature Branding](https://www.patronum.io/15-tips-to-boost-your-brand-with-email-signature): Email signature branding is essential, here’s why! Email signatures can raise brand awareness, increase engagement and promote your brand value with your branded content.
+
+## Automate user archiving with patronum
+
+[Automate User Archiving with Patronum](https://www.patronum.io/automate-user-archiving-with-patronum): Today we've added a much-requested feature to Patronum, License Management. Using Patronum, Google Workspace administrators can now ARCHIVE
+
+## Employment date within patronum google workspace account
+
+[Employment date within Patronum - Google Workspace Account](https://www.patronum.io/employment-date-within-patronum-google-workspace-account): Within Patronum it's possible to see the Tenure of a Google Workspace account. By default, this is the day a Google Workspace account was created. However, what
+
+## Remove leavers from my google contacts
+
+[Remove leavers from My Google Contacts](https://www.patronum.io/remove-leavers-from-my-google-contacts): If you've been using Google Workspace as long as we have, you'll know the issue that comes with removing individuals from your Google Workspace environment.
+
+## Map turns email signature into marketing
+
+[MAP Turns Email Signature Into Marketing Channel Thanks To Patronum](https://www.patronum.io/map-turns-email-signature-into-marketing): Most accountancy firms exist to keep your business on the right side of the law – filing returns, paying taxes, but providing low-value services to businesses and having little or no impact
+
+## Using patronum to set work life boundaries
+
+[Using Patronum to set work/life boundaries](https://www.patronum.io/using-patronum-to-set-work-life-boundaries): Patronum email signature management can provide you with a “quick win” here allowing you to add a note to your Gmail email signature template
+
+## Why choose patronum
+
+[Why choose Patronum?](https://www.patronum.io/why-choose-patronum): If you're familiar with Patronum you know that we're an excellent User Lifecycle management platform managing the on and offboarding of Google Workspace users.
+
+## Add google directory contacts on ios
+
+[Adding Google Directory Contacts To Your iOS Devices](https://www.patronum.io/add-google-directory-contacts-on-ios): Managing different kinds of contacts on your Mac, iPhone or computers can be difficult, and it may require you to make several edits in the lists each time you want to add or delete a contact.
+
+## A quick guide to email signatures and best practices for 2022
+
+[A Quick Guide To Email Signatures and Best Practices For 2025](https://www.patronum.io/a-quick-guide-to-email-signatures-and-best-practices-for-2022): Everyone wants to make a powerful first impression. Moreover, with email being used for decades, it’s really difficult to stand out in the recipient’s inbox.
+
+## Bespin labs supports pennine distribution and training with patronum the google workspace manager
+
+[Bespin Labs supports Pennine Distribution and Training with Patronum, the Google Workspace Manager.](https://www.patronum.io/bespin-labs-supports-pennine-distribution-and-training-with-patronum-the-google-workspace-manager): Bespin Labs to help them with their overall strategy and management of their IT estate. As an existing Google customer using Goo
+
+## Management user licensing with patronum
+
+[Management User Licensing with Patronum](https://www.patronum.io/management-user-licensing-with-patronum): Today we've added a much-requested feature to Patronum, License Management. Using Patronum, Google Workspace administrators can now apply a specific
+
+## How to configure google workspace for a vacation
+
+[How to configure Google Workspace for a vacation](https://www.patronum.io/how-to-configure-google-workspace-for-a-vacation): Before you close the lid on your laptop and enjoy the holiday season there are three Google Workspace applications that you're going to want to configure.
+
+## How to change and edit email signature patronum
+
+[How to change and edit email signature-Patronum?](https://www.patronum.io/how-to-change-and-edit-email-signature-patronum): Email signatures are one of the best ways of reinforcing your brand, while also providing great marketing opportunities. So, every organization must aim to incorporate their company email signature in their marketing strategy.
+
+## Expanding the patronum community
+
+[Expanding the Patronum Community](https://www.patronum.io/expanding-the-patronum-community): Here at Patronum, we have created a transparent, collaborative, and engaging community for our team, partners and our customers. Our customers and partners span the globe and to date.
+
+## Gbiz provide management service to customers via patronum
+
+[Gbiz provide management service to customers via Patronum](https://www.patronum.io/gbiz-provide-management-service-to-customers-via-patronum): Gbiz, a UK based managed service provider, offers independent, impartial and technology agnostic advice to its clients. Their customer and business-first approach help organisations
+
+## Why you need a standard business email signature
+
+[Why you need a standard business email signature](https://www.patronum.io/why-you-need-a-standard-business-email-signature): When it comes to email signatures, it's critical that they are aligned with your company brand. Everything from your company logo, colours, the correct web fonts, and social media icons all solidify your company brand in the eyes of your customer.
+
+## Patronum google drive beta
+
+[Patronum Google Drive beta](https://www.patronum.io/patronum-google-drive-beta): We're excited to announce the introduction of our new Google Drive beta aimed to help administrators get better insights over who has access to their company data sorted in Google Drive
+
+## Use your email signature to set boundaries
+
+[Use Your Email Signature to Set Boundaries](https://www.patronum.io/use-your-email-signature-to-set-boundaries): In today’s hybrid workplace it easier for work to creep further and further into your personal life. Set a clear work schedule for yourself, and resist the urge to check email or catch up on projects after hours.
+
+## Email signatures are marketing tools
+
+[Email Signatures are Marketing Tools](https://www.patronum.io/email-signatures-are-marketing-tools): If you asked your marketing team what their main channel for digital marketing was they’d probably say LinkedIn, Facebook or Twitter and be busy blasting out updates on those channels.
+
+## Simple tips to make an impressive email signature work for your company
+
+[Simple tips to make an impressive email signature work for your company](https://www.patronum.io/simple-tips-to-make-an-impressive-email-signature-work-for-your-company): Email Signatures are widely being used for marketing and branding purposes. You may already be using an email signature as part of your marketing strategy.
+
+## Bespin labs gains iso 27001 certification for it security
+
+[Bespin Labs Gains ISO 27001 Certification for IT Security](https://www.patronum.io/bespin-labs-gains-iso-27001-certification-for-it-security): At Bespin Labs, our mission is 100% Cloud, 100% customer-focused solutions that resolve real-world issues in a safe and secure way. Our commitment to data privacy.
+
+## Patronum gives administrators and users clear visibility of who has access to their company data
+
+[Patronum gives administrators and users clear visibility of who has access to their company data.](https://www.patronum.io/patronum-gives-administrators-and-users-clear-visibility-of-who-has-access-to-their-company-data): If you’re using Google Workspace it’s likely that you’re collaborating both internally and also externally, but do you know exactly who your users are sharing company data with?
+
+## How to optimize your email signature patronum
+
+[How to Optimize Your Email Signature | Patronum](https://www.patronum.io/how-to-optimize-your-email-signature-patronum): An email signature is your digital business card and should be seen as the most powerful marketing tool within your organisation. After all, each user will be
+
+## Hybrid working is not the answer
+
+[Hybrid workplace is not the answer](https://www.patronum.io/hybrid-working-is-not-the-answer): As images of Margaret Keenan, the first person in the world to be given the Pfizer COVID-19 jab, are beamed to every TV on the planet, people and businesses.
+
+## Use utm code within your email signature
+
+[Embed UTM Codes with Patronum](https://www.patronum.io/use-utm-code-within-your-email-signature): You can embed UTM codes with the help of Patronum email signature management. The UTM codes can be used to track the success of banner campaigns embedded within your user’s email signatures.
+
+## Google shared contacts limit increases to 200000
+
+[Google Shared Contacts limit increases to 200,000](https://www.patronum.io/google-shared-contacts-limit-increases-to-200000): We’ve always been an advocate of the Directory within an IT system. Our lineage goes back decades to the days of X.500, LDAP, and Novell eDirectory.
+
+## 2fifteen streamline google workspace
+
+[2Fifteen streamline Google Workspace customer management with Patronum](https://www.patronum.io/2fifteen-streamline-google-workspace): Based out of Salt Lake City, Utah, 2Fifteen are a managed service provider and IT consultancy.  A cloud-first organization, they help their customers to work from wherever.
+
+## Add pronouns to your email signature with patronum
+
+[Add Pronouns to your Email Signature with Patronum](https://www.patronum.io/add-pronouns-to-your-email-signature-with-patronum): More and more of our corporate friends are including preferred pronouns within business email signatures, as well as Twitter, Facebook and LinkedIn profiles.
+
+## Avenue live gain control and consistency
+
+[Avenue Live gain control and consistency over emails branding with Patronum](https://www.patronum.io/avenue-live-gain-control-and-consistency): Avenue Live is a meetings management and live event production company creating life-enriching attendee experiences of all sizes, they bring large-scale innovation to every event worldwide.
+
+## Keeping an accurate google directory is now critical
+
+[Keep accurate Google directory with Patronum](https://www.patronum.io/keeping-an-accurate-google-directory-is-now-critical): Google Workspace environment uses the Google Directory to help you store information about groups, users and external contacts. You can use Patronum to help you keep an accurate Google directory which is now a critical element.
+
+## Migrate to the new gmail interface
+
+[Google Workspace: Migrate to the new Gmail Interface](https://www.patronum.io/migrate-to-the-new-gmail-interface): Last month we talked about the exciting update to Google G Suite and the introduction of Google Workspace along with it’s new single, unified user experience.
+
+## 4 tips when creating a great email signature that helps you stay on brand
+
+[Create email signature with Patronum](https://www.patronum.io/4-tips-when-creating-a-great-email-signature-that-helps-you-stay-on-brand): Recently we've been helping a large Google Workspace client through some rebranding which required them to change their email signatures across multiple locations and departments.
+
+## Long term strategy for remote working
+
+[Strategies for remote working with Patronum](https://www.patronum.io/long-term-strategy-for-remote-working): If you are creating a long term strategy for the remote working regime, you need to start with policy, process and later training. Patronum can help you create a comprehensive and full providing policy for all employees.
+
+## Need a gmail signature template with the help of patronum create an email signature template
+
+[Need a Gmail Email Signature Template? With the help of Patronum, create an email signature template](https://www.patronum.io/need-a-gmail-signature-template-with-the-help-of-patronum-create-an-email-signature-template): Within Patronum we offer the best in Gmail Signature Template design. A few years back, a new product was born in the Google Workspace market named Patronum.
+
+## Patronum iso 27001 iso 9001 certifications
+
+[Patronum - ISO 27001, ISO 9001 & ISO 22301 Certifications](https://www.patronum.io/patronum-iso-27001-iso-9001-certifications): we opened the Lab to an independent auditor who reviewed our internal practices and processes and awarded us with ISO 27001:2013 for our Information Security related to the provision of our Cloud Managed Service
+
+## The full switch to remote work 5 best practices for an effective and safe remote workplace
+
+[The Full Switch to Remote Work – 5 Best Practices for an Effective and Safe Remote Workplace](https://www.patronum.io/the-full-switch-to-remote-work-5-best-practices-for-an-effective-and-safe-remote-workplace): One of the most common issues with the shift to remote work is cybersecurity. Without the right tools and guidance, remote employees might unknowingly compromise critical business data.
+
+## Benefits of email signature software solutions patronum
+
+[Benefits of Email Signature Software Solutions Patronum](https://www.patronum.io/benefits-of-email-signature-software-solutions-patronum): We often get asked why should we use Patronum to manage Google Workspace users email signatures. After all, users can be asked to update the email signature themselves, but do they?
+
+## Gmail gets a massive redesign
+
+[Leanr more about Gmail redesign](https://www.patronum.io/gmail-gets-a-massive-redesign): In this guide, you will get to learn about how Gmail gets a massive redesign to become your work hub. Gmail is no longer fresh as it has been given a massive redesign and focuses on bringing all Google’s communication and collaboration services into one clean interface.
+
+## Covid 19 and saas sprawl
+
+[COVID-19 and SaaS Sprawl](https://www.patronum.io/covid-19-and-saas-sprawl): As IT budgets for 2021 are reviewed and adjusted, many organizations are seeing the impact of COVID-19 on their priorities and tech spends.
+
+## Swimming in the solvetank
+
+[Swimming in the SOLVETank](https://www.patronum.io/swimming-in-the-solvetank): Every other Friday at 2 pm ET, that's 7 pm in the UK, a bunch of hardcore Google Workspace administrators get together over Zoom for a live discussion about all things Google Workspace
+
+## 9 new email signature solutions you need to test
+
+[9 New Email Signature Solutions You Need to Test.](https://www.patronum.io/9-new-email-signature-solutions-you-need-to-test): If you’re here you know how important a great email signature is, and how it’s your #1 way to maximise your existing network of customers and partners.
+
+## How to use patronum email templates
+
+[Use Patronum Email templates](https://www.patronum.io/how-to-use-patronum-email-templates): If you are frustrated with your employees sending a similar email repeatedly, then it is sure that they may be using standard confirmation or appointment booking. Patronum will help you use Email templates, and this guide will explain to you all the know-how.
+
+## How to use multiple email signatures in gmail
+
+[How to Use Multiple Email Signatures in Gmail](https://www.patronum.io/how-to-use-multiple-email-signatures-in-gmail): We all know how important an email signature is, it allows you and your business to quickly add company information and branding to every communication you send.
+
+## Introducing google workspace
+
+[Introducing Google Workspace](https://www.patronum.io/introducing-google-workspace): It’s been over four years since Google renamed its collaboration suite from Google Apps for Work to Google G Suite. Today, Google has announced that it will once again be rebranding and renaming Google G Suite to Google Workspace.
+
+## Unlimited google meet video calls for all until march 2021
+
+[Unlimited Google Meet Video Calls For All](https://www.patronum.io/unlimited-google-meet-video-calls-for-all-until-march-2021): In May 2020 Google announced that due to the global COVID-19 pandemic it would be offering it’s video conferencing service Google Meet to everyone for free.
+
+## Top 10 email signature management tips patronum
+
+[Top 10 Email Signature Management Tips-Patronum](https://www.patronum.io/top-10-email-signature-management-tips-patronum): Whenever you do anything, you must do it with utmost perfection. And, to do it with utmost perfection, you must have proper knowledge about it.
+
+## Are you sharing too much information on google calendar
+
+[Limit information sharing on Google Calendar](https://www.patronum.io/are-you-sharing-too-much-information-on-google-calendar): Have you ever thought about the information you are sharing on Google Calendar? Are you sharing too much information on Google Calendar? Here in this guide, you can learn everything and all your questions will be answered.
+
+## 3 simple ways your email signature
+
+[Simple ways for Email signature by Patronum](https://www.patronum.io/3-simple-ways-your-email-signature): If you are looking for some simple ways for your email signatures to help meet the remote working challenges during COVID-19, this guide will help you out. Reading this article will help you to manage the email signature centrally.
+
+## How to share your google calendar
+
+[Share your Google Calendar](https://www.patronum.io/how-to-share-your-google-calendar): Most of us deal with a jam-packed schedule daily, so finding time, rooms, and resources can eventually be a tricky job. Google users get this perk of sharing Google Calendar, and this guide will help you to share your Google Calendar.
+
+## Project management uses for google groups
+
+[Google Group management](https://www.patronum.io/project-management-uses-for-google-groups): Google Groups are a quite simple and convenient way for users to collaborate and communicate with the entire project teams, departments, office locations and more.
+
+## Our view of the future of work hubandhome
+
+[Our view of the future of work – #HubAndHome](https://www.patronum.io/our-view-of-the-future-of-work-hubandhome): It’s not clear when the current COVID-19 crisis will be over, Dr Anthony Fauci, one of the top US public health experts warns that it could take most of 2021.
+
+## Scripts and tips to backup g suite for free
+
+[Scripts and tips to backup G Suite for free](https://www.patronum.io/scripts-and-tips-to-backup-g-suite-for-free): When it comes to backing up your Google G Suite we would always recommend purchasing a proven backup solution from the Google G Suite Marketplace.
+
+## The best guide to set up google workspaceg suite for your organization
+
+[The Best Guide to Set Up Google Workspace(G Suite) for Your Organization](https://www.patronum.io/the-best-guide-to-set-up-google-workspaceg-suite-for-your-organization): So you're new to Google Workspace (G Suite) and are looking to understand the best way to get things set up for your organisation. If you haven't done so already.
+
+## How to use the patronum email signature generator
+
+[How To Use The Patronum Email Signature Generator](https://www.patronum.io/how-to-use-the-patronum-email-signature-generator): As Patronum was designed to manage Google Workspace better, an email signature is one of the key features within Patronum. The systematic way of generating the email signatures.
+
+## Linkedin phishing whaling
+
+[LinkedIn phishing (Whaling)](https://www.patronum.io/linkedin-phishing-whaling): Today, our CEO, Paul Lees, received a private message on LinkedIn from an old contact asking for input on a proposal. Paul often gets requests from all kinds of individuals for assistance and guidance.
+
+## How to restore your google contacts
+
+[Restore your Google Contacts](https://www.patronum.io/how-to-restore-your-google-contacts): If you have lost all your Google contacts and want to restore them, worry not as this guide will out. Many small and mid-businesses rely on contacts stored on their mobile phones, so if you lose google contact, it can be quite traumatic, but this blog will make sure that you recover them safely.
+
+## Locked out during lockdown
+
+[Locked Out during Lockdown?](https://www.patronum.io/locked-out-during-lockdown): All over the world individuals have been forced to “self-isolate” during what we now call the lockdown. During this time many of us depended on tools such as Zoom and Google Meet.
+
+## Using gmail filters to organise your inbox
+
+[Organize inbox with Gmail filters](https://www.patronum.io/using-gmail-filters-to-organise-your-inbox): If you find it difficult to search your perspective mails or organize your inbox, use Gmail filters. The filters and labels can become an inbox ninja. Learn more about it in this article.
+
+## Create unique email signature for g suite
+
+[Create Email signature for G Suite with Patronum](https://www.patronum.io/create-unique-email-signature-for-g-suite): You can create a unique email signature for Google workspace with Patronum. In this article, you will learn more about how we will help you to create and manage email signatures.
+
+## How important are backups in google workspace
+
+[How important are backups for Google Workspace?](https://www.patronum.io/how-important-are-backups-in-google-workspace): Many people believe that moving to Google Workspace means that they no longer need to be concerned with backing up. While moving your files to a service such as Google Drive.
+
+## Patronum partners with email signature experts
+
+[Patronum- Parterning with email signature experts](https://www.patronum.io/patronum-partners-with-email-signature-experts): Patronum has partnered with Email Signature experts to help you bring a series of enhanced email signature templates within Patronum’s email signature management feature. You will know more about it in this article.
+
+## Automate time consuming tasks in google workspace
+
+[Automate time consuming tasks in Google Workspace with Patronum](https://www.patronum.io/automate-time-consuming-tasks-in-google-workspace): You can automate time-consuming tasks in Google Workspace with the help of Patronum. Google Workspace provides you with excellent collaboration features, and this guide will give you much more comprehensive and detailed information.
+
+## One step onboarding for google workspace
+
+[Onboarding tips for Google workspace](https://www.patronum.io/one-step-onboarding-for-google-workspace): If you are looking to know more about the onboarding tips for Google workspace, then this article will act as a useful guide for any new business that makes a big step towards hiring their first employees.
+
+## Creating a business by fixing things that pss you off
+
+[Creating a business by fixing things that p*ss you off](https://www.patronum.io/creating-a-business-by-fixing-things-that-pss-you-off): Have you ever thought “I could do better than that?”. Many of the most successful tech companies today are based on addressing a single, often simple frustration.
+
+## Patronum your google workspace manager
+
+[Patronum as Google Workspace Manager](https://www.patronum.io/patronum-your-google-workspace-manager): The Bespin Labs is cloud technology and thought-leading automation company which has announced Patronum as the Google Workspace Manager. Read this article to learn more about Bespin Labs and an overview of Patronum’s killer features
+
+## Google workspace calenders sharing with g suite
+
+[Google workspace calenders sharing with G suite administrators](https://www.patronum.io/google-workspace-calenders-sharing-with-g-suite): The Google Workspace calendar is one of the most-used apps. The feature is as useful as Gmail so Google Workspace administrators can see all user calendar events regardless of privacy settings. You can read more about it in this guide.
+
+## Create value in your business by developing unique ip
+
+[Create value in your business by developing unique IP](https://www.patronum.io/create-value-in-your-business-by-developing-unique-ip): In order to remain competitive many large organisations develop their own unique intellectual property (IP). Creating unique IP often sets your business apart from the rest.
+
+## Bespin labs next generation workplace
+
+[Bespin Labs next-generation workplace](https://www.patronum.io/bespin-labs-next-generation-workplace): When we created Bespin Labs we took a good long look at the tech industry, what worked, and what didn’t. We started with what actually makes Bespin Labs different, our people.
+
+## Use org charts in patronum
+
+[Use Org charts in Patronum for better relationships](https://www.patronum.io/use-org-charts-in-patronum): If you are looking to build better relationships, use org charts, one of Patronum’s features. It will help you to connect with people and build better and strong relationships within your organization.
+
+## Dont let ex employees become a security risk
+
+[Secure yourself from ex-employees](https://www.patronum.io/dont-let-ex-employees-become-a-security-risk): If there are advantages that come with Software as a Service (Saas), there could also be possible dangers. It would be best if you did not let ex-employees become a threat to your security. Read this article to learn more!
+
+## The era of the cloud worker
+
+[Cloud worker with Patronum](https://www.patronum.io/the-era-of-the-cloud-worker): The cloud has been fundamentally changing everything around us from our personal lives and has given us choices to stream Movies and TV. Here in this article, you will get to learn more about the era of the cloud worker.
+
+## 5 reasons why email signatures are important
+
+[5 Reasons Why Email Signatures Are Important](https://www.patronum.io/5-reasons-why-email-signatures-are-important): In the Middle Ages monarchs, bishops and other nobles would issue official decrees, and documents and sign them with a wax seal. The wax would typically be pressed.
+
+## Cybersecurity posters
+
+[Cybersecurity posters](https://www.patronum.io/cybersecurity-posters): One of the most effective training aids has to be wall posters. We use them for all kind of change management and transformation programmes. The National Cyber Security Centre.
+
+## The pitfalls of designing your own email signature
+
+[Pitfalls to design own email signature](https://www.patronum.io/the-pitfalls-of-designing-your-own-email-signature): Many organizations may spend hours designing the perfect email signature, but there could be certain pitfalls if you do the designing on your own.
+
+## Have you added she her hers to your email signatures
+
+[Have You Added She/Her/Hers to Your Email Signatures?](https://www.patronum.io/have-you-added-she-her-hers-to-your-email-signatures): Recently we’ve spotted a growing trend with some of our corporate friends including preferred pronouns within email signatures, as well as Twitter and Facebook profiles.
+
+## Adding skype to your email signature
+
+[Adding Skype to Your Email Signature](https://www.patronum.io/adding-skype-to-your-email-signature): Is Skype a key part of your business communications? Do you want to make it easier for your customers and contacts to be able to call you or send you messages via Skype?
+
+## Should your email signature include an animated gif
+
+[Should Your Email Signature Include an Animated GIF?](https://www.patronum.io/should-your-email-signature-include-an-animated-gif): 2018 seemed to be the year when everyone added an animated GIFs in their email signatures. We noticed this trend back in 2016 when our local Google representatives
+
+## Add whatsapp to your email signature
+
+[Add Whatsapp to Your Email Signature](https://www.patronum.io/add-whatsapp-to-your-email-signature): Currently, WhatsApp allows you to create a click to chat link. To create your own click to chat link to use in your signature use https://wa.me/ where the is a full phone number in international format.
+
+## Dont add images to your signature
+
+[Don’t Add Images to Your Signature](https://www.patronum.io/dont-add-images-to-your-signature): OK, will you let me have a little moan? Why do so many email clients still embed the email signature images within the body of the email? Don’t know what I’m talking about?
+
+## Can backups protect you from ransomware
+
+[Can backups protect you from Ransomware?](https://www.patronum.io/can-backups-protect-you-from-ransomware): Ransomware is on the increase with new organisations falling victim every 14 seconds! It makes sense, therefore, to expect that you’re going to be attacked and to plan for it.
+
+## Adding click to call to your email signature
+
+[Adding Click to Call to Your Email Signature](https://www.patronum.io/adding-click-to-call-to-your-email-signature): Click-to-call gives web and email users the convenience of being able to instantly dial a phone number from a webpage or email signature by simply clicking.
+
+## The future of the workplace
+
+[The future of the workplace](https://www.patronum.io/the-future-of-the-workplace): We believe that remote working and distributed teams are the future for the majority of businesses. Bespin Labs is 100% Cloud and 100% distributed, we have no
+
+## Mobile friendly email signatures
+
+[Mobile-Friendly Email Signatures](https://www.patronum.io/mobile-friendly-email-signatures): 56% of emails are now read on a smartphone or tablet device. With the increase of remote and mobile working, consideration must be given to the form factor of these mobile devices.
+
+## Google groups still leaking internal data
+
+[Data exposure by Google Groups](https://www.patronum.io/google-groups-still-leaking-internal-data): You can now update your setting and prevent yourself from leaking internal data. It may be unintentional, but your internal emails can be exposed just by misconfiguration of Google Group settings.
+
+## Build brand trust with email
+
+[Build Brand Trust With Email](https://www.patronum.io/build-brand-trust-with-email): We see so many organisations without a professional email format. So we ask “Would you send out company letters or invoices on unbranded paper?
+
+## Phishing spear phishing and whaling
+
+[Phishing, spear phishing and whaling](https://www.patronum.io/phishing-spear-phishing-and-whaling): According to the UK government department for Digital, Culture, Media and Sport’s ‘Cyber Security Breaches Survey 2017‘ 52% of small businesses have identified at least one cybersecurity breach.
+
+## What fonts are best for email signatures
+
+[What Fonts Are Best For Email Signatures?](https://www.patronum.io/what-fonts-are-best-for-email-signatures): You’ve been working with a design agency and created an awesome new email signature which matches your company brand, but now find that the fonts they use only seem to look good on iOS
+
+## 5 things you can do to improve cybersecurity
+
+[5 things you can do to improve cybersecurity](https://www.patronum.io/5-things-you-can-do-to-improve-cybersecurity): As I mentioned last year, phishing attacks are on the increase. Recent studies have shown that many small businesses are seriously underprepared to deal with a security breach.
+
+## Dealing with a multi cloud strategy
+
+[Dealing with a multi-cloud strategy](https://www.patronum.io/dealing-with-a-multi-cloud-strategy): We recently began implementing a cloud-based strategy for one of our customers, and while we’d ideally like to pick a single cloud service provider it’s not always possible.
+
+## Amazon echo v google home family review
+
+[Amazon Echo v Google Home – Family Review](https://www.patronum.io/amazon-echo-v-google-home-family-review): With Christmas just around the corner, my inbox and messenger have started to fill up with messages from friends and family – not to wish me well, but instead to ask me.
+
+## Cybersecurity the human element
+
+[Cybersecurity – The human element](https://www.patronum.io/cybersecurity-the-human-element): Having strong security controls in place is critical to every single organisation, however if they are too restrictive you’re likely to find your users attempting to circumvent them.
+
+## Phishing holiday
+
+[Phishing Holiday](https://www.patronum.io/phishing-holiday): As we enter Black Friday week, and the holiday season is well underway, everyone is starting to relax and look forward to a much-needed break.
+
+## How to rob a bank with phishing and malware
+
+[How to rob a bank with phishing and malware](https://www.patronum.io/how-to-rob-a-bank-with-phishing-and-malware): OK, I know I keep going on about email phishing, but unfortunately, it’s on the increase. Last year Google Research produced a report in which they identified that 12.4 million individuals.
+
+## Sorry the signature is too long please try a shorter signature
+
+[Sorry, The Signature is Too Long. Please Try a Shorter Signature](https://www.patronum.io/sorry-the-signature-is-too-long-please-try-a-shorter-signature): If you’re seeing the following message. Sorry, the signature for [gmail email address] is too long. Please try a shorter signature. Guess what? Your email signature is too long.
+
+## How to secure your google workspace email
+
+[Secure Google workspace](https://www.patronum.io/how-to-secure-your-google-workspace-email): Hackers and spammers can forge the ‘From’ address on email messages to make them appear to come from someone within your email domain. Here’s how you can secure your Google Workspace email environment with SPF, DKIM and DMARC.
+
+## Do you really need an office
+
+[Do you really need an office?](https://www.patronum.io/do-you-really-need-an-office): Some startups are ditching the idea of an office and creating remotely distributed teams, while others feel that an office is key to their success. Here are Bespin Labs we’ve been running remote teams.
+
+## Google group data exposure due to misconfiguration
+
+[Google group data exposure](https://www.patronum.io/google-group-data-exposure-due-to-misconfiguration): Google Group data exposure happened due to the misconfiguration at settings. The organizations affected were SpotX, Weather Company, The Onion Freshworks, Fusion Media Group. Read this guide and change the settings now.
+
+## Google release new touch screen google home
+
+[Google release new touch-screen Google Home](https://www.patronum.io/google-release-new-touch-screen-google-home): Well, that’s a headline I long to read. Unfortunately, Google has lagged behind in the personal assistant device game for some time now. In September of this year, Amazon announced.
+
+## Optimise google calendar sharing
+
+[Optimize Google calendar sharing](https://www.patronum.io/optimise-google-calendar-sharing): Google has made our lives easier and hassle-free. Google calendar sharing is one such utilitarian tool, and with its help, you can optimize your appointment scheduling in just six simple steps.
+
+## Phishing emails 1 threat to uk businesses
+
+[Phishing emails #1 threat to UK businesses](https://www.patronum.io/phishing-emails-1-threat-to-uk-businesses): Malicious links within emails are posing the biggest cyber threat to businesses across the UK, US, Germany and Australia, according to 59% of business decision-makers asked in a recent survey.
+
+## Set up a file share policy
+
+[Patronum- Set up file share policy](https://www.patronum.io/set-up-a-file-share-policy): Patronum will give you an ability for de-provision and provision, and you can set up a file share policy efficiently. You can automatically add or share Google drive files and folders with this feature. Learn how to do it.
+
+## Set up a calendar policy
+
+[Patronum - Set up Calendar policy](https://www.patronum.io/set-up-a-calendar-policy): Apart from contact and file sharing, you can also share the calendar by setting up the calendar policy. All you need to do is add users and follow the simple steps, and the Google Workspace users can easily use the Google calendar.
+
+## 60 of small businesses shut down after cyber attacks
+
+[60% of small businesses shut down after cyber attacks.](https://www.patronum.io/60-of-small-businesses-shut-down-after-cyber-attacks): It’s a shocking headline, but did you know that 60% of SMBs who were victims of cyber attacks shut down within 6 months. With cyber attacks on the increase.
+
+## Googles 2018 gmail update
+
+[Google’s 2018 Gmail update](https://www.patronum.io/googles-2018-gmail-update): This week Google announced “Smart Compose” for Gmail, a Machine Learning powered autocomplete feature for your email. Based on how you generally respond to emails.
+
+## Gdpr compliance the sky is falling
+
+[GDPR Compliance – The Sky Is Falling](https://www.patronum.io/gdpr-compliance-the-sky-is-falling): Over the past few months, I’ve been speaking to more and more business owners about their concerns regarding GDPR (General Data Protection Regulation), which becomes law on 25th May 2018.
+
+## All my files are stored in the cloud so im not at risk right
+
+[All my files are stored in the Cloud, so I’m not at risk, right?](https://www.patronum.io/all-my-files-are-stored-in-the-cloud-so-im-not-at-risk-right): This is something I hear all the time. It is often thought that ransomware is an on-premises threat only affecting old, unpatched Windows PC’s. And on the whole, this is true.
+
+## Supercharge your project and department with google groups
+
+[Supercharge your project and department with Google Groups](https://www.patronum.io/supercharge-your-project-and-department-with-google-groups): You can now supercharge your department and project with Google Groups. The feature is probably an under-rated one within Google Workspace, but this is one amazing platform and a better option to work in synchronization with your team.
+
+## Set up a group policy
+
+[Patronum - Set up Group policy](https://www.patronum.io/set-up-a-group-policy): Group policy in Google Groups is a must-have. The reason is that you can easily select the users into a group just by selecting and adding them. You can organize the user into groups of your choice for systematic functioning.
+
+## Set up a google contacts policy
+
+[Patronum- Set up Google contacts policy](https://www.patronum.io/set-up-a-google-contacts-policy): If you want to share Google Contacts and Labels with your Google Workspace users, then Patronum gives you the facility to do so. You can automatically share the Google Contacts with just a few simple steps.
+
+## Google next 19 review building smarter software robots
+
+[Google Next ’19 Review: Building Smarter Software Robots](https://www.patronum.io/google-next-19-review-building-smarter-software-robots): This week we attended Google Next in San Francisco and one of the standout themes was how much AI & ML are being utilised to solve real-world problems.
+
+## Web stories
+
+[The pitfalls of designing your own email signature](https://www.patronum.io/web-stories/the-pitfalls-of-designing-your-own-email-signature): The pitfalls of designing your own email signature.
+
+## About us
+
+[About Patronum: The Evolution of Patronum](https://www.patronum.io/about-us): Patronum is a Swiss army knife for Google Workspace management. It automates repetitive admin tasks like onboarding & offboarding users, managing email signatures, automated file unsharing, and much more.
+
+## Anti slavery and human trafficking statement
+
+[Anti-slavery and Human Trafficking Policy V2.0.1 - Google Docs](https://www.patronum.io/anti-slavery-and-human-trafficking-statement): 
+
+## Become a partner
+
+[Become a Partner - Patronum](https://www.patronum.io/become-a-partner): Become a Partner - Patronum: As a Patronum partner, you'll receive sales, marketing, and support assistance to win new clients and generate recurring revenue. Get in touch to get started.
+
+## Contact us
+
+[Contact Us - Patronum](https://www.patronum.io/contact-us): Contact Us - Patronum: Say Hello! We promise good vibes and great coffee.
+
+## Cookie policy
+
+[Cookie Policy - Patronum](https://www.patronum.io/cookie-policy): This policy explains the way in which cookies are used on our website. Please ensure you have read and understood this policy before continuing to use our website.
+
+## Email signature management
+
+[Gmail Email Signature Management Tool for Google Workspace](https://www.patronum.io/email-signature-management): Patronum is one of the best Gmail email signature management tools for Google Workspace. IT admins can easily create and manage Gmail signatures across the organization.
+
+## Features
+
+[Patronum - Most Feature Rich Google Workspace Manager](https://www.patronum.io/features): With features like an organizational chart, contact sharing, email signature management and complete on & offboarding solutions Patronum is the Swiss Army knife for Google Workspace management.
+
+## Google contact sharing
+
+[Google Contacts Sharing & Management with Patronum](https://www.patronum.io/google-contact-sharing): Patronum's app seamless integration with Google Workspace, Gmail, and Google Contacts revolutionizes contact management by embedding directly into your daily tools. Lets the users use Google / Gmail Contact with Patronum.
+
+## Google drive compliance
+
+[Manage and Unshare Google Drive Files, Folders and Docs with Patronum](https://www.patronum.io/google-drive-compliance): Patronum simplifies Google Workspace by unifying user lifecycle management and reducing IT costs. Easily unshare Google Drive and Docs, manage compliance, and streamline user access.
+
+## Google drive management
+
+[Google Drive File Management with Patronum](https://www.patronum.io/google-drive-management): Google Drive management empowers IT administrators to view Google Drive in a revolutionary manner. Patronum streamlines file and system management, offering unparalleled control and efficiency.
+
+## Google workspace backup
+
+[Google Workspace Backup: Contacts, Drive Files, Emails and More](https://www.patronum.io/google-workspace-backup): Google Workspace contact sharing and Google Backup and Sync allow users to backup contacts and files to Google Drive, manage external contacts, and perform automatic backups.
+
+## Legal
+
+[Legal- Patronum](https://www.patronum.io/legal): Legal - Patronum: Stay informed about your rights and responsibilities as a Patronum user with comprehensive access to our terms of use, privacy policies, compliance documentation, and legal disclaimers.
+
+## On boarding
+
+[Automate User Onboarding and Offboarding in Google Workspace with Patronum](https://www.patronum.io/on-boarding): Achieve a unified experience with Google Workspace by using automated onboarding and offboarding platform. Manage users in bulk, cut costs, and streamline operations with **Google Workspace automation.
+
+## Organisational chart
+
+[Google Workspace Organization Hierarchy Chart: Find Your Team Structure With Patronum](https://www.patronum.io/organisational-chart): Find and manage your organization's hierarchy with the Patronum Org Chart and People Finder. Use Patronum Org Chart and Org Chart Finder to collaborate and understand team structures.
+
+## Partner with us
+
+[Partner With Us - Patronum](https://www.patronum.io/partner-with-us): If you’re currently selling and supporting Google Workspace, partnering with Patronum can help you deliver even more value and service to your clients. While our software is innovative and unique, we understand the importance of expanding our reach through reseller partnerships.
+
+## Patronum for business
+
+[Patronum for Business - Patronum](https://www.patronum.io/patronum-for-business): Patronum for Business empowers companies with smart automation and a sophisticated interface, cutting through technical challenges to ensure effective digital workspace governance.
+
+## Patronum for education
+
+[Patronum for Education - Patronum](https://www.patronum.io/patronum-for-education): Patronum for Education simplifies Google Workspace management, alleviating the burden of manual setup and constant adjustments, and automating processes from email signatures to resource allocation, enhancing education quality.
+
+## Patronum for hr
+
+[Patronum for HR (Human Resource) - Patronum](https://www.patronum.io/patronum-for-hr): Patronum for HR - Patronum acts as a bridge between your HR system and Google Workspace, automating onboarding, offboarding, and employee management, enabling focus on strategic initiatives.
+
+## Patronum for sales marketing
+
+[Patronum for Sales Marketing - Patronum](https://www.patronum.io/patronum-for-sales-marketing): Patronum for Sales and Marketing transforms Google Workspace into a powerhouse for teams, enabling them to excel in the competitive sales arena while achieving targets and maintaining motivation, all without the constant need for IT intervention.
+
+## Patronum for users
+
+[Patronum for Users - Patronum](https://www.patronum.io/patronum-for-users): Patronum for Users revolutionizes productivity by automating routine tasks like password resets and managing access permissions. It also simplifies document management for individual and team use, enhancing collaboration and ensuring seamless sharing of ideas for efficient teamwork.
+
+## Privacy policy
+
+[Privacy Policy - Patronum](https://www.patronum.io/privacy-policy): This privacy policy will inform you of, Your privacy rights, How the law protects you and How we look after your personal data, why we hold it and what we do with it.
+
+## Pricing for education
+
+[Pricing for Education & Non-Profit: A Google Workspace Manager](https://www.patronum.io/pricing-for-education): Patronum provides a better way to manage Google Workspace (G Suite). It fully automates all administrator and user tasks to ensure an efficient, effective, and secure process. For pricing information, please visit our website.
+
+## Pricing for business
+
+[Pricing for Business: A Google Workspace Manager](https://www.patronum.io/pricing-for-business): Patronum provides a better way to manage Google Workspace (G Suite). It fully automates all administrator and user tasks to ensure an efficient, effective, and secure process. For pricing information, please visit our website.
+
+## Better cloud alternative
+
+[Pricing for Patronum: A Google Workspace Manager](https://www.patronum.io/better-cloud-alternative): Patronum provides a better way to manage Google Workspace (G Suite). It fully automates all administrator and user tasks to ensure an efficient, effective, and secure process. For pricing information, please visit our website.
+
+## Cloudm manage alternative
+
+[Pricing for Patronum: A Google Workspace Manager](https://www.patronum.io/cloudm-manage-alternative): Patronum provides a better way to manage Google Workspace (G Suite). It fully automates all administrator and user tasks to ensure an efficient, effective, and secure process. For pricing information, please visit our website.
+
+## Promevo gpanel alternative
+
+[Pricing for Patronum: A Google Workspace Manager](https://www.patronum.io/promevo-gpanel-alternative): Patronum provides a better way to manage Google Workspace (G Suite). It fully automates all administrator and user tasks to ensure an efficient, effective, and secure process. For pricing information, please visit our website.
+
+## Refer a customer
+
+[Refer a Customer - Patronum](https://www.patronum.io/refer-a-customer): Refer a Customer - Patronum: Even if you're not a reseller partner, you can refer a customer and earn commission on a completed sale. Fill out the form below or contact us directly.
+
+## Register an opportunity
+
+[Register an Opportunity - Patronum](https://www.patronum.io/register-an-opportunity): Register an Opportunity - Patronum: Does your customer need Patronum? As a reseller partner or referral source, you can register opportunities through our website.
+
+## Use cases
+
+[Patronum - One stop destination for G Suite management](https://www.patronum.io/use-cases): With the help of Patronum, you can save time by avoiding those monotonous and repetitive tasks. Patronum will help with G Suite management in whichever field you are in be it IT, HR, Marketing, Sales, Users or Education.
+
+## Webinars
+
+[Webinars - Patronum](https://www.patronum.io/webinars): Check out our latest webinars and videos, or register for upcoming sessions to hear insights from industry experts.
+
+## Security and compliance
+
+[Data Security & Compliance at Patronum](https://www.patronum.io/security-and-compliance): Patronum ensures top-notch data security for its customers with industry-leading certifications and secure practices. Learn about our compliance measures and commitment to protecting your data.
+
+## Environmental policy
+
+[Patronum's Environment Policy - A Comittement for a Better Future](https://www.patronum.io/environmental-policy): Patronum is committed to environmental excellence by reducing our carbon footprint,  and embedding sustainability in all we do to protect & ensure a healthier planet for future generations.
+
+## Standard contractual clauses
+
+[Standard Contractual Clauses (EU 4 June 2021) - Google Docs](https://www.patronum.io/standard-contractual-clauses): 
+
+## Partner agreement
+
+[Patronum Partner Agreement V2.3.2 - Google Docs](https://www.patronum.io/partner-agreement): 
+
+## Terms and conditions
+
+[Terms and Conditions for Direct Customers V2.1.1 - Google Docs](https://www.patronum.io/terms-and-conditions): 
+
+## Terms and conditions for direct customers
+
+[Terms and Conditions for Direct Customers V2.1.1 - Google Docs](https://www.patronum.io/terms-and-conditions-for-direct-customers): 
+
+## Master subscription agreement
+
+[Master Subscription Agreement V2.1.5 - Google Docs](https://www.patronum.io/master-subscription-agreement): 
+
+## Data processing agreement
+
+[Data Processing Agreement V2.1.5 - Google Docs](https://www.patronum.io/data-processing-agreement): 
+
+## Bespinlabs legal agreements faqs
+
+[Bespin Labs Legal Agreements FAQs V1.2 - Google Docs](https://www.patronum.io/bespinlabs-legal-agreements-faqs): 
+
