@@ -24,14 +24,10 @@ export function _createApolloClient() {
     link: new HttpLink({
       uri: removeLastTrailingSlash(process.env.WORDPRESS_GRAPHQL_ENDPOINT),
       fetch: (uri, options) => {
-        // Add 15 second timeout to prevent hanging requests
         const timeoutPromise = new Promise((_, reject) =>
-          setTimeout(() => reject(new Error('WordPress API request timeout after 15s')), 15000)
+          setTimeout(() => reject(new Error('WordPress API request timeout after 30s')), 30000)
         );
-
-        const fetchPromise = fetch(uri, options);
-
-        return Promise.race([fetchPromise, timeoutPromise]);
+        return Promise.race([fetch(uri, options), timeoutPromise]);
       },
     }),
     cache: new InMemoryCache({

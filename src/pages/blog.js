@@ -91,35 +91,43 @@ export default function Blogs({ posts, featuredPost, pagination, categories }) {
 
 export async function getStaticProps({ params }) {
   const { slug } = params || {};
-  let { posts, pagination } = await getPaginatedPosts({
-    queryIncludes: "archive",
-  });
-  const categories = await getCategories();
-  if (slug) {
-    const { posts: filteredPosts, pagination: filteredPagination } =
-      await getPaginatedPosts({
-        queryIncludes: "archive",
-        categoryId: slug,
-      });
-    posts = filteredPosts;
-    pagination = {
-      ...filteredPagination,
-      basePath: `/categories/${slug}/page`,
+  try {
+    let { posts, pagination } = await getPaginatedPosts({
+      queryIncludes: "archive",
+    });
+    const categories = await getCategories();
+    if (slug) {
+      const { posts: filteredPosts, pagination: filteredPagination } =
+        await getPaginatedPosts({
+          queryIncludes: "archive",
+          categoryId: slug,
+        });
+      posts = filteredPosts;
+      pagination = {
+        ...filteredPagination,
+        basePath: `/categories/${slug}/page`,
+      };
+    }
+    posts = sortStickyPosts(posts);
+    const featuredPost = posts.find((post) => post.isSticky) || null;
+    posts = posts.filter((post) => !post.isSticky);
+    return {
+      props: {
+        posts,
+        featuredPost,
+        categories,
+        pagination: {
+          ...pagination,
+          basePath: slug ? `/categories/${slug}/page` : "/blog",
+        },
+      },
+      revalidate: 500,
+    };
+  } catch (e) {
+    console.error('[blog] getStaticProps failed, returning empty props for ISR recovery:', e.message);
+    return {
+      props: { posts: [], featuredPost: null, categories: [], pagination: { currentPage: 1, pagesCount: 1, basePath: '/blog' } },
+      revalidate: 60,
     };
   }
-  posts = sortStickyPosts(posts);
-  const featuredPost = posts.find((post) => post.isSticky) || null;
-  posts = posts.filter((post) => !post.isSticky);
-  return {
-    props: {
-      posts,
-      featuredPost,
-      categories,
-      pagination: {
-        ...pagination,
-        basePath: slug ? `/categories/${slug}/page` : "/blog",
-      },
-    },
-    revalidate: 500,
-  };
 }

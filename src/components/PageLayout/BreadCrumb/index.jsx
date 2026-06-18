@@ -8,10 +8,11 @@ import {
 import { usePathname } from "next/navigation";
 import React from "react";
 import { BreadcrumbJsonLd } from 'next-seo';
-import config from "../../../../package.json";
+
+const SITE_URL = 'https://www.patronum.io';
 
 const BreadcrumbComponent = ({ capitalizeLinks = true, middleLink, middleLinkName }) => {
-    const { homepage = '' } = config;
+    const homepage = SITE_URL;
     const paths = usePathname();
     const pathNames = paths.split('/').filter(path => path);
 

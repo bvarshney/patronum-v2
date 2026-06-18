@@ -81,45 +81,43 @@ export default function Blog({ posts, pagination, categories }) {
 }
 
 export async function getStaticProps({ params = {} } = {}) {
-  const { posts, pagination } = await getPaginatedPosts({
-    currentPage: params?.page,
-    queryIncludes: 'archive',
-  });
+  try {
+    const { posts, pagination } = await getPaginatedPosts({
+      currentPage: params?.page,
+      queryIncludes: 'archive',
+    });
 
-  const categories = await getCategories();
+    const categories = await getCategories();
 
-  if (!pagination.currentPage) {
+    if (!pagination.currentPage) {
+      return { props: {}, notFound: true };
+    }
+
     return {
-      props: {},
-      notFound: true,
+      props: {
+        posts,
+        categories,
+        pagination: { ...pagination, basePath: '/blog' },
+      },
+      revalidate: 500,
+    };
+  } catch (e) {
+    console.error('[blog/page] getStaticProps failed, returning empty props for ISR recovery:', e.message);
+    return {
+      props: { posts: [], categories: [], pagination: { currentPage: params?.page || 1, pagesCount: 1, basePath: '/blog' } },
+      revalidate: 60,
     };
   }
-
-  return {
-    props: {
-      posts,
-      categories,
-      pagination: {
-        ...pagination,
-        basePath: '/blog',
-      },
-    },
-    revalidate: 500,
-  };
 }
 
 export async function getStaticPaths() {
-  const { posts } = await getAllPosts({
-    queryIncludes: 'index',
-  });
-  const pagesCount = await getPagesCount(posts);
-
-  const paths = [...new Array(pagesCount)].map((_, i) => {
-    return { params: { page: String(i + 1) } };
-  });
-
-  return {
-    paths,
-    fallback: 'blocking',
-  };
+  try {
+    const { posts } = await getAllPosts({ queryIncludes: 'index' });
+    const pagesCount = await getPagesCount(posts);
+    const paths = [...new Array(pagesCount)].map((_, i) => ({ params: { page: String(i + 1) } }));
+    return { paths, fallback: 'blocking' };
+  } catch (e) {
+    console.error('[blog/page] getStaticPaths failed, falling back to empty paths:', e.message);
+    return { paths: [], fallback: 'blocking' };
+  }
 }
