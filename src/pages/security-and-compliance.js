@@ -52,11 +52,13 @@ function security() {
     },
     {
       id: "5",
-      title: "Cyber Essentials",
-      contentTop: "Cyber Essentials is a UK government-backed, industry-supported scheme to help organizations protect themselves against common online threats.",
-      description: "It is also a prerequisite for bidding for some government contracts which involve handling sensitive and personal information. At Patronum, obtaining the Cyber Essentials certification reaffirms our commitment to cybersecurity. This certification specifically covers essential precautions related to internet security, such as boundary firewalls and internet gateways, secure configuration, access control, malware protection, and patch management. By adhering to these standards, Patronum not only boosts its defense against the most common cyber threats but also demonstrates its dedication to cybersecurity best practices.",
-      imgSrc: "cyber-essentials.svg",
-      link: "https://drive.google.com/file/d/1Jg_bux99yR7dgeL6vXMQxQREeUhjfJd2/view",
+      title: "Cyber Essentials Plus",
+      contentTop: "Cyber Essentials Plus is a UK government-backed, industry-supported scheme to help organizations protect themselves against common online threats.",
+      description: "It is also a prerequisite for bidding for some government contracts which involve handling sensitive and personal information. At Patronum, obtaining the Cyber Essentials Plus certification reaffirms our commitment to cybersecurity. This certification specifically covers essential precautions related to internet security, such as boundary firewalls and internet gateways, secure configuration, access control, malware protection, and patch management. By adhering to these standards, Patronum not only boosts its defense against the most common cyber threats but also demonstrates its dedication to cybersecurity best practices.",
+      imgSrc: "essential-plus-icon.png",
+      linkIcon: true,
+      iconLink: "https://registry.blockmarktech.com/certificates/d1c97939-cc4b-4999-ab9f-bd1432b8ce4e/?source=WEB",
+      link: "https://drive.google.com/file/d/10EGtYGUB-tuRiQRGQjc2hooEFUgkx06m/view?usp=drive_link",
       btnText: "View Certificate"
     },
     
@@ -171,7 +173,27 @@ function security() {
                         className="fadeUp"
                       >
                         <AccordionTrigger className=" pb-1 relative px-[2vw] lg:py-[2vw] py-[3vw] w-[90%]">
-                          <div className="lg:w-[6vw] lg:h-[6vw] w-[10vw] h-[10vw]">
+                          <div
+                            className={`lg:w-[6vw] lg:h-[6vw] w-[10vw] h-[10vw] ${item.linkIcon ? "cursor-pointer" : ""}`}
+                            {...(item.linkIcon && {
+                              role: "link",
+                              tabIndex: 0,
+                              "aria-label": item.iconLink
+                                ? `Verify ${item.title} certification on the official registry`
+                                : `View ${item.title} certificate`,
+                              onClick: (e) => {
+                                e.stopPropagation();
+                                window.open(item.iconLink || item.link, "_blank", "noopener,noreferrer");
+                              },
+                              onKeyDown: (e) => {
+                                if (e.key === "Enter" || e.key === " ") {
+                                  e.preventDefault();
+                                  e.stopPropagation();
+                                  window.open(item.iconLink || item.link, "_blank", "noopener,noreferrer");
+                                }
+                              },
+                            })}
+                          >
                             <img src={`/assets/security/certifications/${item.imgSrc}`} alt="certificate image"/>
                           </div>
                           <div className="lg:w-[78%] w-[75%] lg:space-y-0 space-y-[2vw]">
@@ -191,7 +213,12 @@ function security() {
                           <span className="block">
                             {item.description}
                           </span>
-                          <LinkButton href={item.link} btnText={item.btnText} target="_blank" />
+                          <LinkButton
+                            href={item.link}
+                            btnText={item.btnText}
+                            target="_blank"
+                            aria-label={`${item.btnText} for ${item.title}`}
+                          />
                         </AccordionContent>
                         <span className="h-[1px] bg-[#1a1a1a] w-full lineDraw block" />
                       </AccordionItem>
