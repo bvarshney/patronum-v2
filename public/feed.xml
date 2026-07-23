@@ -4,10 +4,118 @@
         <description><![CDATA[Patronum provides a better way to manage Google Workspace (GSuite). Patronum is your Google Workspace (GSuite) manager that fully automates all administrator and user tasks to ensure an efficient, effective, and secure process.]]></description>
         <link>https://www.patronum.io</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 19 Jun 2026 10:10:31 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 23 Jul 2026 14:09:36 GMT</lastBuildDate>
         <atom:link href="https://www.patronum.io/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 19 Jun 2026 10:10:31 GMT</pubDate>
+        <pubDate>Thu, 23 Jul 2026 14:09:36 GMT</pubDate>
         <copyright><![CDATA[2026 Patronum]]></copyright>
+        <item>
+            <title><![CDATA[Google Workspace User Onboarding: A Step-by-Step Guide]]></title>
+            <description><![CDATA[How to onboard a new user in Google Workspace: create the account, assign a license, set the right org unit and groups, and enforce 2-Step Verification.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-user-onboarding</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-user-onboarding</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Wed, 15 Jul 2026 13:40:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Complete Employee Offboarding Checklist (with Free Template)]]></title>
+            <description><![CDATA[A step-by-step employee offboarding checklist for Google Workspace admins: transfer data, revoke access, wipe devices, and close every gap.
+]]></description>
+            <link>https://www.patronum.io/employee-offboarding-checklist</link>
+            <guid isPermaLink="false">https://www.patronum.io/employee-offboarding-checklist</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Wed, 15 Jul 2026 10:25:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Employee Onboarding and Offboarding: A Combined IT Checklist]]></title>
+            <description><![CDATA[A combined onboarding and offboarding IT checklist for Google Workspace, built on one rule: everything you grant on day one, you remove on the last day.
+]]></description>
+            <link>https://www.patronum.io/employee-onboarding-offboarding-it-checklist</link>
+            <guid isPermaLink="false">https://www.patronum.io/employee-onboarding-offboarding-it-checklist</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Wed, 15 Jul 2026 09:56:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Audit Google Drive Access, Sharing and Logs]]></title>
+            <description><![CDATA[A step-by-step guide to auditing Google Drive access: use Drive log events in the Admin console to review sharing changes, downloads, and external access.
+]]></description>
+            <link>https://www.patronum.io/audit-google-drive-access-sharing-logs</link>
+            <guid isPermaLink="false">https://www.patronum.io/audit-google-drive-access-sharing-logs</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Mon, 13 Jul 2026 01:58:14 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Restrict Downloads and Link Sharing in Google Drive]]></title>
+            <description><![CDATA[Stop viewers downloading and rein in link sharing in Google Drive: turn off download, print, and copy per file, and set organization-wide sharing limits.
+]]></description>
+            <link>https://www.patronum.io/restrict-downloads-link-sharing-google-drive</link>
+            <guid isPermaLink="false">https://www.patronum.io/restrict-downloads-link-sharing-google-drive</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Sun, 12 Jul 2026 04:03:25 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Shared Drive Permissions: The Admin’s Guide]]></title>
+            <description><![CDATA[The five shared drive access levels explained: Manager, Content manager, Contributor, Commenter, and Viewer, what each can do and when to use them.
+]]></description>
+            <link>https://www.patronum.io/google-shared-drive-permissions</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-shared-drive-permissions</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Sun, 12 Jul 2026 03:35:33 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to See Who Has Access to Your Google Drive Files]]></title>
+            <description><![CDATA[See who can access a Google Drive file using the Share dialog, and learn how admins can review sharing changes across a domain with Drive log events.
+]]></description>
+            <link>https://www.patronum.io/see-who-has-access-google-drive-files</link>
+            <guid isPermaLink="false">https://www.patronum.io/see-who-has-access-google-drive-files</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Sun, 12 Jul 2026 03:16:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Drive File Management Best Practices]]></title>
+            <description><![CDATA[Practical best practices for organizing, sharing, and governing files in Google Drive: folder structure, shared drives, access reviews, and cleanup.
+]]></description>
+            <link>https://www.patronum.io/google-drive-file-management-best-practices</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-drive-file-management-best-practices</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Sun, 12 Jul 2026 02:57:31 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Offboarding: How to Deprovision a Departing User Securely]]></title>
+            <description><![CDATA[A leaver&#8217;s account can still pull data hours after they quit. Here&#8217;s how to offboard and deprovision a Google Workspace user securely, in the right order.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-offboarding</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-offboarding</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Tue, 07 Jul 2026 10:37:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Drive Permissions Explained: Roles, Sharing, and Who Can See What]]></title>
+            <description><![CDATA[Google Drive permissions decide who can view, comment on, or edit your files. Learn every Drive role, link sharing, and how access is inherited.
+]]></description>
+            <link>https://www.patronum.io/google-drive-permissions</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-drive-permissions</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Tue, 07 Jul 2026 09:38:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Drive Storage Management: How to Find and Reclaim Wasted Space]]></title>
+            <description><![CDATA[How to find and reclaim wasted Google Workspace storage: audit usage in the Admin console, clear orphaned and stale files, cap growth, and archive safely.
+]]></description>
+            <link>https://www.patronum.io/google-drive-storage-management</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-drive-storage-management</guid>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Tue, 07 Jul 2026 09:11:19 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BetterCloud Alternatives for Google Workspace: 6 Tools Compared (2026)]]></title>
+            <description><![CDATA[Comparing BetterCloud for Google Workspace? See 6 honest alternatives by focus, price, and rating, with a clear pick for Google-first teams.
+]]></description>
+            <link>https://www.patronum.io/bettercloud-alternatives-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/bettercloud-alternatives-google-workspace</guid>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Wed, 01 Jul 2026 13:30:56 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Google Drive File Management: How to Find and Fix Orphaned Files]]></title>
             <description><![CDATA[A folder disappears five minutes before a client call. The deck is gone. The spreadsheet is gone. The team Slack turns into a courtroom. One person blames Google
