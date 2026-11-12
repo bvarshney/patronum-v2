@@ -82,12 +82,20 @@ function security() {
     },
     {
       id: "8",
-      title: "UK G-Cloud 14 Framework Supplier Status",
-      contentTop: "Bespin Labs Awarded UK G-Cloud 14 Framework Supplier Status.",
-      description: "Bespin Labs has been appointed as a supplier on the UK Crown Commercial Service’s (CCS) G-Cloud 14 framework agreement. As an approved supplier under the UK Government’s latest G-Cloud framework, Bespin Labs now offers Patronum, its Google Workspace Manager, to public sector organisations via the Digital Marketplace.",
+      title: "UK G-Cloud 15 Framework Supplier Status",
+      contentTop: "Bespin Labs Awarded UK G-Cloud 15 Framework Supplier Status.",
+      description: "Bespin Labs has been appointed as a supplier on the UK Crown Commercial Service’s (CCS) G-Cloud 15 framework agreement. As an approved supplier under the UK Government’s latest G-Cloud framework, Bespin Labs now offers Patronum, its Google Workspace Manager, and Patronum+ to public sector organisations via the Digital Marketplace.",
       imgSrc: "uk.gov.png",
-      link: "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/160164702246842",
-      btnText: "View Profile"
+      links: [
+        {
+          link: "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/320572579718947",
+          btnText: "View Patronum Profile"
+        },
+        {
+          link: "https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/242434559157350",
+          btnText: "View Patronum+ Profile"
+        },
+      ]
     },
   ]
 
@@ -139,7 +147,7 @@ function security() {
         url={"security-and-compliance"}
         img={"homepage.jpg"}
         date_published={"2023-04-24T12:00"}
-        date_modified={"2024-04-04T12:00"}
+        date_modified={"2026-11-12T12:00"}
         keywords={"Google Workspace, Google Compliance, ISO Certificates"}
       />
       <Layout>
@@ -213,12 +221,26 @@ function security() {
                           <span className="block">
                             {item.description}
                           </span>
-                          <LinkButton
-                            href={item.link}
-                            btnText={item.btnText}
-                            target="_blank"
-                            aria-label={`${item.btnText} for ${item.title}`}
-                          />
+                          {item.links ? (
+                            <div className="flex flex-wrap gap-x-[3vw] gap-y-[2vw]">
+                              {item.links.map((linkItem) => (
+                                <LinkButton
+                                  key={linkItem.link}
+                                  href={linkItem.link}
+                                  btnText={linkItem.btnText}
+                                  target="_blank"
+                                  aria-label={`${linkItem.btnText} for ${item.title}`}
+                                />
+                              ))}
+                            </div>
+                          ) : (
+                            <LinkButton
+                              href={item.link}
+                              btnText={item.btnText}
+                              target="_blank"
+                              aria-label={`${item.btnText} for ${item.title}`}
+                            />
+                          )}
                         </AccordionContent>
                         <span className="h-[1px] bg-[#1a1a1a] w-full lineDraw block" />
                       </AccordionItem>

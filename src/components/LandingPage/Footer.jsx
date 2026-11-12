@@ -31,7 +31,7 @@ const Footer = () => {
                                     <a className="lg:w-[27%] md:w-[30%] w-[30%]" href="https://cloud.google.com/find-a-partner/partner/bespin-labs-ltd" target="_blank">
                                         <img className="w-full h-full object-contain" loading='lazy' src="/assets/footer/google-partner-white.svg" alt="Patronum Google Patrner" title="Patronum Google Patrner" />
                                     </a>
-                                    <a className="lg:w-[27%] md:w-[28%] w-[35%]" href="https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/160164702246842" target="_blank">
+                                    <a className="lg:w-[27%] md:w-[28%] w-[35%]" href="https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/320572579718947" target="_blank">
                                         <img className="object-contain h-full w-full" loading="lazy" src="/assets/footer/GOV.UK-2.png" alt="UK GOV digital marketplace logo" title="UK GOV digital marketplace logo" />
                                     </a>
                                 </div>
