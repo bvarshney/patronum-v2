@@ -365,13 +365,37 @@ export default function Home({ recentPosts }) {
 }
 
 export async function getStaticProps() {
+  const maxRetries = 3;
+  let lastError;
 
-  const recentPosts = await getHomePagePosts();
+  // Retry WordPress fetch so a slow API response doesn't fail the build / ISR
+  for (let attempt = 1; attempt <= maxRetries; attempt++) {
+    try {
+      const recentPosts = await getHomePagePosts();
+
+      return {
+        props: {
+          recentPosts,
+        },
+        revalidate: 500,
+      };
+    } catch (error) {
+      lastError = error;
+      console.error(`[home] Attempt ${attempt}/${maxRetries} to fetch posts failed:`, error.message);
+
+      if (attempt < maxRetries) {
+        await new Promise((resolve) => setTimeout(resolve, 1000 * attempt)); // 1s, 2s
+      }
+    }
+  }
+
+  // All retries failed: render the page without blog posts and try again soon
+  console.error(`[home] All ${maxRetries} attempts failed, rendering without posts:`, lastError?.message);
 
   return {
     props: {
-      recentPosts,
+      recentPosts: [],
     },
-    revalidate: 500,
+    revalidate: 60,
   };
 }

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { m, LazyMotion, domAnimation } from 'framer-motion';
 import Link from 'next/link';
 import Image from 'next/image';
+import PatronumLogo from './PatronumLogo';
 
 const MobileNavVariants = {
     open: {
@@ -69,6 +70,9 @@ const MobileNavigation = ({ isOpen, setSideNavOpen }) => {
                 aria-label="Sidenav"
             >
                 <div className="overflow-y-auto pb-10 pt-10 h-full w-full bg-white md:border-l border-gray-200">
+                    <Link href="/" onClick={() => setSideNavOpen(false)} aria-label='Patronum home' className='absolute top-6 left-7 md:w-[25vw] w-[42%] max-w-[11rem]'>
+                        <PatronumLogo className='w-full h-auto block' />
+                    </Link>
                     <div onClick={() => setSideNavOpen(false)} id='sidenav-close-btn' className='absolute top-6 right-6'>
                         <button className='md:py-2 md:px-4 md:text-xl py-1 px-3 text-lg rounded-full leading-[1] border border-black'>
                             <span>Close</span>

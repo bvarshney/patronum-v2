@@ -1,10 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
 import React, { act, useEffect, useState } from "react";
 import MobileNavigation from "./MobileNavigation";
 import { useDevice } from "@/utils/useDevice";
 import Navbar from "./Navbar";
 import PinkButton from "../Buttons/PinkButton";
+import PatronumLogo from "./PatronumLogo";
 
 const Header = () => {
   const { isDesktop } = useDevice();
@@ -33,15 +33,7 @@ const Header = () => {
         <div className="lg:w-[88%] mx-auto flex items-center justify-between w-[90%]">
           <div className="xl:w-[11.5vw] md:w-[25vw] w-[42%]">
             <Link href="/">
-              <Image
-                className="w-full h-auto block relative z-[3]"
-                src="/logo.svg"
-                width={200}
-                height={50}
-                alt="Patronum Logo"
-                title="Patronum Logo"
-                priority={true}
-              />
+              <PatronumLogo className="w-full h-auto block relative z-[3]" />
             </Link>
           </div>
 

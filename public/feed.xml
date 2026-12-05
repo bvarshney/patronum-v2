@@ -4,10 +4,708 @@
         <description><![CDATA[Patronum provides a better way to manage Google Workspace (GSuite). Patronum is your Google Workspace (GSuite) manager that fully automates all administrator and user tasks to ensure an efficient, effective, and secure process.]]></description>
         <link>https://www.patronum.io</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 23 Jul 2026 14:09:36 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 10:46:12 GMT</lastBuildDate>
         <atom:link href="https://www.patronum.io/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 23 Jul 2026 14:09:36 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 10:46:12 GMT</pubDate>
         <copyright><![CDATA[2026 Patronum]]></copyright>
+        <item>
+            <title><![CDATA[How to Automate Google Workspace Offboarding: 4 Methods Compared]]></title>
+            <description><![CDATA[Compare four ways to automate Google Workspace offboarding (GAM7, Apps Script, Okta or Entra, a no-code policy) against the Admin console baseline.
+]]></description>
+            <link>https://www.patronum.io/automate-offboarding-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/automate-offboarding-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Fri, 27 Nov 2026 02:06:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Best Employee Offboarding Software for Google Workspace (Compared)]]></title>
+            <description><![CDATA[Seven ways to offboard Google Workspace users compared: Drive and calendar handover, mail, licenses, leaver archiving, triggers and the plan each needs.
+]]></description>
+            <link>https://www.patronum.io/best-employee-offboarding-software-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/best-employee-offboarding-software-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Fri, 27 Nov 2026 02:05:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Best Google Workspace Onboarding Automation Tools (2026)]]></title>
+            <description><![CDATA[Compare Google Workspace onboarding automation tools: Patronum, BetterCloud, gPanel, Zenphi, GAT Flow, Okta, Entra ID, Inbound SCIM and GAM7, prices checked.
+]]></description>
+            <link>https://www.patronum.io/best-onboarding-automation-tools-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/best-onboarding-automation-tools-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Onboarding]]></category>
+            <pubDate>Fri, 27 Nov 2026 01:51:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Best Email Signature Software for Google Workspace (2026 Comparison)]]></title>
+            <description><![CDATA[Six email signature tools for Google Workspace compared on how they reach Gmail, targeting, disclaimers, campaigns and published prices, checked 27 Nov 2026.
+]]></description>
+            <link>https://www.patronum.io/best-email-signature-software-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/best-email-signature-software-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 27 Nov 2026 01:50:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Exclaimer Alternatives for Google Workspace (2026)]]></title>
+            <description><![CDATA[Exclaimer alternatives for Google Workspace, matched to what you want to change (pricing, mail routing or admin scope), plus a safe migration plan.
+]]></description>
+            <link>https://www.patronum.io/exclaimer-alternatives-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/exclaimer-alternatives-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 27 Nov 2026 01:49:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[User Provisioning and Deprovisioning in Google Workspace: Methods and Tools]]></title>
+            <description><![CDATA[How Google Workspace user provisioning and deprovisioning work, and which method fits: Admin console, CSV, GCDS, Inbound SCIM, Okta, Entra ID, GAM7 or Patronum.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-user-provisioning</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-user-provisioning</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <category><![CDATA[Onboarding]]></category>
+            <pubDate>Fri, 27 Nov 2026 01:48:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Directory vs Shared Contacts vs My Contacts]]></title>
+            <description><![CDATA[The Workspace Directory is your searchable address book, domain shared contacts are its external entries, and My Contacts is each user&#8217;s Google Contacts list.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-directory-contacts-vs-shared-contacts-vs-google-contacts</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-directory-contacts-vs-shared-contacts-vs-google-contacts</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Contact Sharing]]></category>
+            <pubDate>Fri, 27 Nov 2026 01:47:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Shared Contacts for Gmail: Native Options vs Add-ons (Google Workspace Admin Guide)]]></title>
+            <description><![CDATA[Shared contacts for Gmail compared: the Directory, domain shared contacts, delegation and add-ons like ContactsFlow, SharedContacts.com and Patronum.
+]]></description>
+            <link>https://www.patronum.io/best-practices-google-contact-sharing-organising</link>
+            <guid isPermaLink="false">https://www.patronum.io/best-practices-google-contact-sharing-organising</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Contact Sharing]]></category>
+            <pubDate>Fri, 27 Nov 2026 01:46:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[gPanel vs Patronum for Google Workspace: Features and Pricing]]></title>
+            <description><![CDATA[Compare gPanel and Patronum for Google Workspace automation, reporting, Drive management and pricing. See plan differences and which fits your team.
+]]></description>
+            <link>https://www.patronum.io/gpanel-vs-patronum</link>
+            <guid isPermaLink="false">https://www.patronum.io/gpanel-vs-patronum</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Thu, 26 Nov 2026 16:08:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[CloudM vs Patronum for Google Workspace: Features and Pricing]]></title>
+            <description><![CDATA[Compare CloudM Automate &#038; Protect with Patronum on onboarding, offboarding, Drive, backup, archiving and pricing. See which fits your team.
+]]></description>
+            <link>https://www.patronum.io/cloudm-vs-patronum</link>
+            <guid isPermaLink="false">https://www.patronum.io/cloudm-vs-patronum</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Tue, 24 Nov 2026 07:04:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Signature Satori Alternatives for Google Workspace (2026)]]></title>
+            <description><![CDATA[Signature Satori alternatives for Gmail compared: Patronum, Exclaimer, WiseStamp, Signitic and Newoldstamp on targeting, deployment, update timing and pricing.
+]]></description>
+            <link>https://www.patronum.io/signature-satori-alternatives</link>
+            <guid isPermaLink="false">https://www.patronum.io/signature-satori-alternatives</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[HTML Email Signatures in Gmail: What Works and What Breaks]]></title>
+            <description><![CDATA[How to add an HTML email signature to Gmail, a starting-point code skeleton, and which HTML and CSS hold up in Gmail and classic Outlook for Windows.
+]]></description>
+            <link>https://www.patronum.io/html-email-signature-gmail</link>
+            <guid isPermaLink="false">https://www.patronum.io/html-email-signature-gmail</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Transfer a Former Employee’s Email to Another User in Google Workspace]]></title>
+            <description><![CDATA[How to transfer emails from one Google Workspace user to another when someone leaves: data import, delegation, Vault export, mail routing and Patronum Archive.
+]]></description>
+            <link>https://www.patronum.io/transfer-email-former-employee-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/transfer-email-former-employee-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Okta and Microsoft Entra Deprovisioning for Google Workspace: What It Does and What It Leaves Behind]]></title>
+            <description><![CDATA[Okta and Microsoft Entra deprovisioning suspend the Google Workspace account by default. See what that covers, what it leaves behind and how to finish.
+]]></description>
+            <link>https://www.patronum.io/okta-entra-deprovisioning-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/okta-entra-deprovisioning-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Offboard Contractors on a Set End Date in Google Workspace]]></title>
+            <description><![CDATA[Google Workspace has no user expiration date. Define when access ends, then schedule user suspension with a reminder, GAM, your IdP or an offboarding policy.
+]]></description>
+            <link>https://www.patronum.io/offboard-contractors-end-date-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/offboard-contractors-end-date-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Offboard a Google Workspace Super Admin Safely]]></title>
+            <description><![CDATA[Offboard a Google Workspace super admin without breaking sync, scripts or recovery: the planned order, the urgent order, and what to check by hand.
+]]></description>
+            <link>https://www.patronum.io/offboard-super-admin-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/offboard-super-admin-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Admin Roles: What to Assign and Why]]></title>
+            <description><![CDATA[Google Workspace admin roles explained by task: which prebuilt role fits each job, what only a super admin can do, custom OU-scoped roles and safe assignment.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-admin-roles-management-guide</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-admin-roles-management-guide</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Remove “Anyone with the Link” Sharing in Bulk in Google Drive]]></title>
+            <description><![CDATA[How to remove anyone with the link sharing in bulk in Google Drive: find public links, approve exceptions, remove their public permissions, then verify what access remains.
+]]></description>
+            <link>https://www.patronum.io/remove-anyone-link-sharing-google-drive</link>
+            <guid isPermaLink="false">https://www.patronum.io/remove-anyone-link-sharing-google-drive</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gmail Mobile Signature: Why It Differs From Desktop and How to Standardize It]]></title>
+            <description><![CDATA[The Gmail app on iPhone and Android has its own mobile signature. See which signature the app uses, how to set or clear it, and what admins can control.
+]]></description>
+            <link>https://www.patronum.io/google-improves-the-email-signature-experience-for-the-gmail-app-on-android-devices</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-improves-the-email-signature-experience-for-the-gmail-app-on-android-devices</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Email Signature Best Practices for Companies (2026)]]></title>
+            <description><![CDATA[Email signature best practices for companies: what to include, six design principles, UK and US legal basics, a before and after example and a brand checklist.
+]]></description>
+            <link>https://www.patronum.io/email-signature-design-tips-to-create-your-own-amazing-email-signatures</link>
+            <guid isPermaLink="false">https://www.patronum.io/email-signature-design-tips-to-create-your-own-amazing-email-signatures</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Happens to Google Calendar Events When an Employee Leaves (and How to Transfer Them)]]></title>
+            <description><![CDATA[A suspended or deleted user&#8217;s Google Calendar events lose their organizer and block rooms. How to transfer, cancel or remove a former employee from events.
+]]></description>
+            <link>https://www.patronum.io/remove-leavers-from-all-google-calendar-events</link>
+            <guid isPermaLink="false">https://www.patronum.io/remove-leavers-from-all-google-calendar-events</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gmail Signature Templates for Business (Copy and Paste)]]></title>
+            <description><![CDATA[Free Gmail signature templates for business: seven HTML templates and one plain-text option, with steps to paste them into Gmail and roll them out company-wide.
+]]></description>
+            <link>https://www.patronum.io/need-a-gmail-signature-template-with-the-help-of-patronum-create-an-email-signature-template</link>
+            <guid isPermaLink="false">https://www.patronum.io/need-a-gmail-signature-template-with-the-help-of-patronum-create-an-email-signature-template</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[GIFs in Email Signatures: Do They Work in Gmail and Outlook?]]></title>
+            <description><![CDATA[A GIF in your email signature animates in Gmail and Apple Mail, but Outlook 2007 to 2016 shows one frame and settings can stop it. Add one the safe way.
+]]></description>
+            <link>https://www.patronum.io/should-your-email-signature-include-an-animated-gif</link>
+            <guid isPermaLink="false">https://www.patronum.io/should-your-email-signature-include-an-animated-gif</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Best Email Signature Fonts for Gmail and Outlook]]></title>
+            <description><![CDATA[The best email signature fonts for Gmail and Outlook are system fonts like Arial, Verdana and Georgia in a fallback stack. See the shortlist, sizes and code.
+]]></description>
+            <link>https://www.patronum.io/what-fonts-are-best-for-email-signatures</link>
+            <guid isPermaLink="false">https://www.patronum.io/what-fonts-are-best-for-email-signatures</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Where to Host Email Signature Images: Google Drive, Website or CDN]]></title>
+            <description><![CDATA[Where to host email signature images: your website or a CDN, or an approved public Google Drive location. How to set up each, test signed out and version files.
+]]></description>
+            <link>https://www.patronum.io/how-to-store-email-signature-images-in-google-drive</link>
+            <guid isPermaLink="false">https://www.patronum.io/how-to-store-email-signature-images-in-google-drive</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 13 Nov 2026 06:54:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[GAT Labs vs BetterCloud for Google Workspace (2026)]]></title>
+            <description><![CDATA[GAT Labs vs BetterCloud for Google Workspace: auditing, offboarding automation, Drive governance and pricing for the same capability, with who each fits.
+]]></description>
+            <link>https://www.patronum.io/gat-labs-vs-bettercloud-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/gat-labs-vs-bettercloud-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Fri, 06 Nov 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Best Google Drive Governance Tools for Google Workspace (2026)]]></title>
+            <description><![CDATA[Compare Google Drive governance tools for Google Workspace: native controls, Patronum, GAT Labs, BetterCloud, Nira, DoControl and SpinOne, with plan prices.
+]]></description>
+            <link>https://www.patronum.io/best-google-drive-governance-tools</link>
+            <guid isPermaLink="false">https://www.patronum.io/best-google-drive-governance-tools</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Fri, 06 Nov 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[GAM Commands Cheat Sheet for Google Workspace (GAM7)]]></title>
+            <description><![CDATA[GAM commands cheat sheet for GAM7: users, groups, OUs, Drive, Gmail, calendars, licenses, reports, CSV batch and todrive, with side effects marked.
+]]></description>
+            <link>https://www.patronum.io/gam7-commands-cheat-sheet</link>
+            <guid isPermaLink="false">https://www.patronum.io/gam7-commands-cheat-sheet</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <category><![CDATA[Tutorial]]></category>
+            <pubDate>Fri, 06 Nov 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Groups Collaborative Inbox: Setup, Limits and When to Use It]]></title>
+            <description><![CDATA[Set up a Google Groups collaborative inbox: turn it on, grant the right permissions, let customers email it, and know when delegation fits better.
+]]></description>
+            <link>https://www.patronum.io/google-groups-collaborative-inbox</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-groups-collaborative-inbox</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Fri, 06 Nov 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Create a Google Group Email Address for Your Team]]></title>
+            <description><![CDATA[How to create a Google Group email address in Google Workspace: the three setup steps, what each setting means, the admin route, and what to check after.
+]]></description>
+            <link>https://www.patronum.io/create-google-group-email</link>
+            <guid isPermaLink="false">https://www.patronum.io/create-google-group-email</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <category><![CDATA[Tutorial]]></category>
+            <pubDate>Fri, 06 Nov 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Offboarding: The Admin Process Step by Step]]></title>
+            <description><![CDATA[Google Workspace offboarding step by step: what to do before the last day, on the day and in the weeks after, in the right order, with links to each task.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-offboarding</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-offboarding</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Thu, 05 Nov 2026 04:38:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Drive Governance: File-Sharing Risks and How to Control Them]]></title>
+            <description><![CDATA[Google Drive governance for Workspace admins: the file-sharing risks that matter, native controls in the order to set them, and a policy template.
+]]></description>
+            <link>https://www.patronum.io/file-sharing-security-risks-google-drive-governance</link>
+            <guid isPermaLink="false">https://www.patronum.io/file-sharing-security-risks-google-drive-governance</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Thu, 05 Nov 2026 04:38:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Out-of-Office Messages: 12 Templates You Can Copy (2026)]]></title>
+            <description><![CDATA[12 Christmas out-of-office message templates to copy, from formal to festive, plus how to set the Gmail vacation responder and cover a whole office.
+]]></description>
+            <link>https://www.patronum.io/christmas-out-of-office-email-templates</link>
+            <guid isPermaLink="false">https://www.patronum.io/christmas-out-of-office-email-templates</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <category><![CDATA[Tutorial]]></category>
+            <pubDate>Thu, 05 Nov 2026 04:38:45 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Cloud Directory Sync (GCDS) Explained: What It Syncs and When You Need It]]></title>
+            <description><![CDATA[Google Cloud Directory Sync (GCDS) explained: what it syncs from Active Directory or LDAP, passwords vs Password Sync, setup, and when Directory Sync fits.
+]]></description>
+            <link>https://www.patronum.io/google-cloud-directory-sync-gcds</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-cloud-directory-sync-gcds</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <category><![CDATA[Onboarding]]></category>
+            <pubDate>Thu, 05 Nov 2026 04:38:17 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Offboard an Employee Immediately in Google Workspace]]></title>
+            <description><![CDATA[Offboard an employee immediately in Google Workspace: block sign-in, revoke access, request device wipes, preserve data and verify what has completed.
+]]></description>
+            <link>https://www.patronum.io/offboard-employee-immediately-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/offboard-employee-immediately-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Thu, 05 Nov 2026 04:38:12 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Statistics 2026: Users, Customers, Pricing and AI]]></title>
+            <description><![CDATA[Google Workspace statistics for 2026: users, customers, pricing, Gemini adoption, security and Microsoft 365 figures, each with a dated primary source.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-statistics</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-statistics</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 26 Oct 2026 07:59:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Email and Data Retention When an Employee Leaves]]></title>
+            <description><![CDATA[Google Workspace email retention for former employees: archive the account or export first, what deletion removes, Vault rules and a retention checklist.
+]]></description>
+            <link>https://www.patronum.io/employee-leaves-email-data-retention-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/employee-leaves-email-data-retention-google-workspace</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 26 Oct 2026 07:59:24 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Email Signature Banners in Gmail: Sizes, Examples and Running Campaigns]]></title>
+            <description><![CDATA[A practical email signature banner size for Gmail, five banner examples, and how to tag and roll out a banner campaign across Google Workspace.
+]]></description>
+            <link>https://www.patronum.io/email-signature-banners</link>
+            <guid isPermaLink="false">https://www.patronum.io/email-signature-banners</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 13 Oct 2026 23:58:25 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Automation: Apps Script vs GAM vs Admin SDK vs No-Code Tools]]></title>
+            <description><![CDATA[Google Workspace automation compared: Workspace Studio, Apps Script, the Admin SDK, GAM7 and no-code admin tools, split by workflow vs admin and lifecycle automation.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-automation-compared</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-automation-compared</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 13 Oct 2026 23:58:23 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Create a Contact Group in Gmail (and Share It With Your Team)]]></title>
+            <description><![CDATA[Create a contact group in Gmail with a Google Contacts label, email it with To or Bcc, and see when a Google Group is the better distribution list.
+]]></description>
+            <link>https://www.patronum.io/create-contact-group-gmail</link>
+            <guid isPermaLink="false">https://www.patronum.io/create-contact-group-gmail</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 13 Oct 2026 23:58:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gmail Signature Too Long or Not Showing? Causes and Fixes for Admins]]></title>
+            <description><![CDATA[Gmail signature too long? Google states a 10,000-character limit, images and hidden code included. Fix it, or find why a saved signature isn&#8217;t showing.
+]]></description>
+            <link>https://www.patronum.io/gmail-signature-not-showing-or-too-long</link>
+            <guid isPermaLink="false">https://www.patronum.io/gmail-signature-not-showing-or-too-long</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 13 Oct 2026 23:58:19 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Set a Company-Wide Email Signature for Every User in Google Workspace]]></title>
+            <description><![CDATA[There&#8217;s no admin button for a company-wide email signature in Google Workspace. Here are Google&#8217;s three routes, their limits, and a rollout check.
+]]></description>
+            <link>https://www.patronum.io/set-email-signature-for-all-users-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/set-email-signature-for-all-users-google-workspace</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 13 Oct 2026 23:58:18 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Create a Shared Drive in Google Workspace (and Set It Up Properly)]]></title>
+            <description><![CDATA[Create a Google shared drive in five clicks, pick member roles by the work people do, fix &#8220;can&#8217;t create shared drive&#8221; and set organization-wide defaults.
+]]></description>
+            <link>https://www.patronum.io/create-a-shared-drive-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/create-a-shared-drive-google-workspace</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 13 Oct 2026 23:58:16 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What Is a Google Shared Drive? Shared Drives vs My Drive Explained]]></title>
+            <description><![CDATA[A Google shared drive is team storage owned by your organization, not a person. See how it differs from My Drive and shared folders, the limits and which plans include it.
+]]></description>
+            <link>https://www.patronum.io/what-is-a-google-shared-drive</link>
+            <guid isPermaLink="false">https://www.patronum.io/what-is-a-google-shared-drive</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 13 Oct 2026 23:57:35 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[HIPAA Email Disclaimer: Templates and How to Apply Them in Google Workspace]]></title>
+            <description><![CDATA[Does HIPAA require an email disclaimer? What HHS actually says, three templates you can use, and how to add them across Google Workspace.
+]]></description>
+            <link>https://www.patronum.io/hipaa-email-disclaimer</link>
+            <guid isPermaLink="false">https://www.patronum.io/hipaa-email-disclaimer</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 29 Sep 2026 06:02:10 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Email Signature Image and Logo Size: The Specs That Display Everywhere]]></title>
+            <description><![CDATA[The right email signature logo size for Gmail, plus file size, format and hosting rules so your logo shows up sharp for every recipient.
+]]></description>
+            <link>https://www.patronum.io/email-signature-image-size</link>
+            <guid isPermaLink="false">https://www.patronum.io/email-signature-image-size</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 29 Sep 2026 06:02:07 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Email Disclaimer Examples for Business (Templates You Can Copy)]]></title>
+            <description><![CDATA[Copy-ready email disclaimer templates for confidentiality, no-contract, virus and regulatory notices, plus how to add one to every email in Google Workspace.
+]]></description>
+            <link>https://www.patronum.io/email-disclaimer-templates</link>
+            <guid isPermaLink="false">https://www.patronum.io/email-disclaimer-templates</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Tue, 29 Sep 2026 06:02:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Why your logo isn’t showing in your Gmail signature]]></title>
+            <description><![CDATA[Gmail signature logo showing as a broken image? The real causes: Drive sharing, the 10,000 character limit, blocked images, and how to fix it for good.
+]]></description>
+            <link>https://www.patronum.io/gmail-signature-logo-not-showing</link>
+            <guid isPermaLink="false">https://www.patronum.io/gmail-signature-logo-not-showing</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 07 Sep 2026 06:10:08 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What can’t the Google Admin console do?]]></title>
+            <description><![CDATA[Published Admin console and native Google Workspace limits, from the 750 GB upload cap to 6-month log retention, plus the API and GAM workarounds admins use.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-admin-console-limitations</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-admin-console-limitations</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 07 Sep 2026 06:09:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to set an out of office for an employee who left]]></title>
+            <description><![CDATA[Google Workspace has no admin button for another user&#8217;s vacation responder. Here are the four routes that work, with limits and copy-paste templates.
+]]></description>
+            <link>https://www.patronum.io/out-of-office-for-employee-who-left-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/out-of-office-for-employee-who-left-google-workspace</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 07 Sep 2026 06:08:42 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Archived User Licenses Explained]]></title>
+            <description><![CDATA[Google&#8217;s own docs confirm Archived User data still counts toward pooled storage and still needs a paid license. Here&#8217;s what an AU license really gives you.
+]]></description>
+            <link>https://www.patronum.io/google-workspace-archived-user-license</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-archived-user-license</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 07 Sep 2026 06:07:56 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What is the difference between Google Groups and a shared mailbox?]]></title>
+            <description><![CDATA[Google Workspace has no true shared mailbox. Here&#8217;s how a Google Group with Collaborative Inbox, mailbox delegation, and a dedicated account really compare.
+]]></description>
+            <link>https://www.patronum.io/google-groups-vs-shared-mailbox</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-groups-vs-shared-mailbox</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 07 Sep 2026 06:07:11 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Too many super admins in Google Workspace: how to find them and fix it]]></title>
+            <description><![CDATA[A security questionnaire asks how many Google Workspace super admins you have. Here is how to count them, cut the list, and stop admin role rot at offboarding.
+]]></description>
+            <link>https://www.patronum.io/too-many-google-workspace-super-admins</link>
+            <guid isPermaLink="false">https://www.patronum.io/too-many-google-workspace-super-admins</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:33:49 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What are the four types of Google Groups?]]></title>
+            <description><![CDATA[Google Groups has four access types: Public, Team, Announcement only, and Restricted. Here is what each one does, plus the group sprawl nobody warns you about.
+]]></description>
+            <link>https://www.patronum.io/four-types-of-google-groups</link>
+            <guid isPermaLink="false">https://www.patronum.io/four-types-of-google-groups</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:32:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Suspend, Archive or Delete a Google Workspace User?]]></title>
+            <description><![CDATA[What happens when you delete a Google Workspace user: a 20-day restore window, then the data&#8217;s gone. Compare suspend, archive, delete and transfer first.
+]]></description>
+            <link>https://www.patronum.io/suspend-archive-or-delete-google-workspace-user</link>
+            <guid isPermaLink="false">https://www.patronum.io/suspend-archive-or-delete-google-workspace-user</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:31:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Organizational units vs groups in Google Workspace]]></title>
+            <description><![CDATA[OUs apply settings to users, groups apply access and exceptions. Google says group settings override the OU. Here&#8217;s when to use each, and what breaks.
+]]></description>
+            <link>https://www.patronum.io/organizational-units-vs-groups-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/organizational-units-vs-groups-google-workspace</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:31:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to transfer a shared drive to another organization]]></title>
+            <description><![CDATA[You can&#8217;t hand a Google shared drive to another domain. Here&#8217;s what is possible: cross-domain membership, content moves, and a real migration, explained.
+]]></description>
+            <link>https://www.patronum.io/transfer-shared-drive-to-another-organization</link>
+            <guid isPermaLink="false">https://www.patronum.io/transfer-shared-drive-to-another-organization</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:30:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Cut Google Workspace Costs Without Downgrading]]></title>
+            <description><![CDATA[Five ways to cut your Google Workspace bill without dropping an edition, ranked by payback. Verified prices and license rules from Google, checked August 2026.
+]]></description>
+            <link>https://www.patronum.io/reduce-google-workspace-costs</link>
+            <guid isPermaLink="false">https://www.patronum.io/reduce-google-workspace-costs</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:29:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to audit and remove Google Calendar sharing in Google Workspace]]></title>
+            <description><![CDATA[Calendar logs show sharing changes, not current access. How to build a real access inventory, read the audit log, and remove Google Calendar sharing.
+]]></description>
+            <link>https://www.patronum.io/google-calendar-audit-remove-sharing</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-calendar-audit-remove-sharing</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:28:25 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to audit third-party OAuth apps in Google Workspace]]></title>
+            <description><![CDATA[See which third-party apps hold access to your Google Workspace data, which users granted it, and how to revoke it. A step-by-step Admin console audit.
+]]></description>
+            <link>https://www.patronum.io/audit-third-party-oauth-apps-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/audit-third-party-oauth-apps-google-workspace</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:27:32 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Email aliases vs groups vs delegation in Google Workspace]]></title>
+            <description><![CDATA[Email alias vs group vs delegation in Google Workspace: what each costs, who can send as it, who keeps the history, and what happens when the owner goes.
+]]></description>
+            <link>https://www.patronum.io/email-alias-vs-group-vs-delegation-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/email-alias-vs-group-vs-delegation-google-workspace</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:26:24 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gmail delegation: how to give someone access to another Gmail mailbox]]></title>
+            <description><![CDATA[How to give someone access to another Gmail mailbox: the Admin console setting, the user steps, the real delegate limits, and the offboarding trap admins miss.
+]]></description>
+            <link>https://www.patronum.io/gmail-delegation-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/gmail-delegation-google-workspace</guid>
+            <category><![CDATA[Uncategorized]]></category>
+            <pubDate>Mon, 10 Aug 2026 10:17:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Create a Company Directory in Google Workspace]]></title>
+            <description><![CDATA[A company directory in Google Workspace is built from your user accounts, enriched with profile details, extended with shared external contacts, and supported by visible group addresses. To create one, turn on the Directory so colleagues appear in autocomplete and search, populate each profile with details like job title, department, and manager, add external contacts&hellip; Continue reading How to Create a Company Directory in Google Workspace
+]]></description>
+            <link>https://www.patronum.io/create-company-directory-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/create-company-directory-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Contact Sharing]]></category>
+            <pubDate>Mon, 27 Jul 2026 08:44:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Best Google Workspace Management Software: How to Choose]]></title>
+            <description><![CDATA[Google Workspace management software is any tool that helps administrators manage users, files, security, and settings across Google Workspace beyond what the Admin console does on its own. The main categories are the native Admin console, command-line tools like GAM, and dedicated management platforms such as Patronum, BetterCloud, CloudM, and GAT Labs, each with a&hellip; Continue reading The Best Google Workspace Management Software: How to Choose
+]]></description>
+            <link>https://www.patronum.io/best-google-workspace-management-software</link>
+            <guid isPermaLink="false">https://www.patronum.io/best-google-workspace-management-software</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Mon, 27 Jul 2026 08:26:41 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Email Signature Management]]></title>
+            <description><![CDATA[To manage email signatures across Google Workspace you have three practical routes, plus a technical API option. Let each user set their own signature in Gmail, add a single standard footer from the Admin console, or deploy consistent, branded signatures centrally with a signature-management tool, with the Gmail API as an advanced do-it-yourself route in&hellip; Continue reading Google Workspace Email Signature Management
+]]></description>
+            <link>https://www.patronum.io/google-workspace-email-signature-management</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-email-signature-management</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Mon, 27 Jul 2026 06:31:06 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[BetterCloud vs CloudM for Google Workspace]]></title>
+            <description><![CDATA[BetterCloud and CloudM both automate the user lifecycle, but they solve different problems, so the comparison is really breadth versus depth. BetterCloud is a multi-SaaS management platform: it discovers and governs your whole software estate, automates onboarding and offboarding across many apps with no-code workflows, enforces least-privilege access, and helps manage SaaS spend. CloudM is&hellip; Continue reading BetterCloud vs CloudM for Google Workspace
+]]></description>
+            <link>https://www.patronum.io/bettercloud-vs-cloudm-for-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/bettercloud-vs-cloudm-for-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Mon, 27 Jul 2026 05:20:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[GAT Labs Alternatives for Google Workspace]]></title>
+            <description><![CDATA[GAT Labs is a security-and-audit-first Google Workspace suite. Its center of gravity is visibility and control: GAT+ for deep auditing across Drive, Gmail, and Calendar, GAT Shield and Shield+ for browser-level monitoring and data-loss prevention, GAT Flow for no-code lifecycle and signature workflows, and GAT Unlock for approval-based, zero-trust actions, meaning sensitive file, email, and&hellip; Continue reading GAT Labs Alternatives for Google Workspace
+]]></description>
+            <link>https://www.patronum.io/gat-labs-alternatives-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/gat-labs-alternatives-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Mon, 27 Jul 2026 05:06:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[CloudM Alternatives for Google Workspace]]></title>
+            <description><![CDATA[CloudM is really two products: CloudM Migrate, a large-scale data migration tool, and CloudM Automate, a Google Workspace governance platform covering directory, workflows, signatures, backup, archive, and leaver-data management, with offboarding and archiving as a particular strength. So the right CloudM alternative depends on which of those jobs you actually need. If you are migrating&hellip; Continue reading CloudM Alternatives for Google Workspace
+]]></description>
+            <link>https://www.patronum.io/cloudm-alternatives-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/cloudm-alternatives-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Mon, 27 Jul 2026 04:04:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Best GAM Alternatives: Automate Google Workspace Without Scripting]]></title>
+            <description><![CDATA[GAM, now GAM7, is a free, open-source command-line tool that lets Google Workspace admins automate a very wide range of Google Workspace admin tasks through Google APIs. It is genuinely powerful, but it comes with a cost that is not money: you need a Google Cloud API project, admin authorization, comfort with the command line,&hellip; Continue reading Best GAM Alternatives: Automate Google Workspace Without Scripting
+]]></description>
+            <link>https://www.patronum.io/gam-alternatives-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/gam-alternatives-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Mon, 27 Jul 2026 03:37:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Create an Org Chart from Your Google Workspace Directory]]></title>
+            <description><![CDATA[Google Workspace does not include a full built-in visual org chart in the Admin console, but the data to build one already lives in your Directory. Set the Manager field on each user&#8217;s profile and Google generates a reporting chain that appears in profile cards and Cloud Search. To turn that into an actual chart&hellip; Continue reading How to Create an Org Chart from Your Google Workspace Directory
+]]></description>
+            <link>https://www.patronum.io/google-workspace-org-chart</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-workspace-org-chart</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Mon, 27 Jul 2026 02:34:54 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Patronum Awarded Official G-Cloud 15 Status: Empowering the UK Public Sector with Next-Generation Google Workspace Governance]]></title>
+            <description><![CDATA[Today, we are thrilled to share some truly defining news for our community, our partners, and public sector IT leaders across the United Kingdom: Patronum has officially been awarded G-Cloud 15 status on the UK Government’s Digital Marketplace! This is a monumental milestone in our mission to transform Google Workspace management. Whether you are managing&hellip; Continue reading Patronum Awarded Official G-Cloud 15 Status: Empowering the UK Public Sector with Next-Generation Google Workspace Governance
+]]></description>
+            <link>https://www.patronum.io/patronum-awarded-official-g-cloud-15-status-empowering-the-uk-public-sector-with-next-generation-google-workspace-governance</link>
+            <guid isPermaLink="false">https://www.patronum.io/patronum-awarded-official-g-cloud-15-status-empowering-the-uk-public-sector-with-next-generation-google-workspace-governance</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Fri, 24 Jul 2026 10:14:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Strengthening Trust in Cloud Management: Patronum Achieves Cyber Essentials Plus Certification]]></title>
+            <description><![CDATA[Milestone Announcement We are thrilled to formally announce that Patronum has officially been awarded the prestigious Cyber Essentials Plus certification. As the leading Google Workspace management and automation platform—trusted by IT departments, educational institutions, and global enterprises to manage user onboarding, user offboarding, Google Drive governance, and organization-wide contact sharing—security is not merely a feature&hellip; Continue reading Strengthening Trust in Cloud Management: Patronum Achieves Cyber Essentials Plus Certification
+]]></description>
+            <link>https://www.patronum.io/strengthening-trust-in-cloud-management-patronum-achieves-cyber-essentials-plus-certification</link>
+            <guid isPermaLink="false">https://www.patronum.io/strengthening-trust-in-cloud-management-patronum-achieves-cyber-essentials-plus-certification</guid>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Fri, 17 Jul 2026 09:49:21 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Google Workspace User Onboarding: A Step-by-Step Guide]]></title>
             <description><![CDATA[How to onboard a new user in Google Workspace: create the account, assign a license, set the right org unit and groups, and enforce 2-Step Verification.
@@ -79,15 +777,6 @@
             <guid isPermaLink="false">https://www.patronum.io/google-drive-file-management-best-practices</guid>
             <category><![CDATA[Google Drive]]></category>
             <pubDate>Sun, 12 Jul 2026 02:57:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Google Workspace Offboarding: How to Deprovision a Departing User Securely]]></title>
-            <description><![CDATA[A leaver&#8217;s account can still pull data hours after they quit. Here&#8217;s how to offboard and deprovision a Google Workspace user securely, in the right order.
-]]></description>
-            <link>https://www.patronum.io/google-workspace-offboarding</link>
-            <guid isPermaLink="false">https://www.patronum.io/google-workspace-offboarding</guid>
-            <category><![CDATA[Google Drive]]></category>
-            <pubDate>Tue, 07 Jul 2026 10:37:52 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Google Drive Permissions Explained: Roles, Sharing, and Who Can See What]]></title>
@@ -227,16 +916,6 @@
             <pubDate>Fri, 05 Sep 2025 08:36:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How to Store Email Signature Images In Google Drive]]></title>
-            <description><![CDATA[In the quiet theater of modern business, an email signature isn’t just formatting. It’s your brand’s final impression, your digital business card, your silent ambassador in the inbox arena.
-]]></description>
-            <link>https://www.patronum.io/how-to-store-email-signature-images-in-google-drive</link>
-            <guid isPermaLink="false">https://www.patronum.io/how-to-store-email-signature-images-in-google-drive</guid>
-            <category><![CDATA[All]]></category>
-            <category><![CDATA[Email Signature]]></category>
-            <pubDate>Thu, 14 Aug 2025 09:04:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[DMARC for Retailers: Protect Your Brand from Email Spoofing, Phishing & Fraud]]></title>
             <description><![CDATA[It starts subtly, with a single click on what appears to be a routine promotional email from a trusted retailer. 
 ]]></description>
@@ -253,27 +932,6 @@
             <guid isPermaLink="false">https://www.patronum.io/implementing-least-privilege-google-workspace</guid>
             <category><![CDATA[Uncategorized]]></category>
             <pubDate>Fri, 25 Jul 2025 06:11:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How to Remove “Anyone with the Link” Sharing in Google Drive]]></title>
-            <description><![CDATA[It was meant to be simple. A proposal to a client. A pitch deck to a collaborator. A spreadsheet shared with a friend of a colleague.
-]]></description>
-            <link>https://www.patronum.io/remove-anyone-link-sharing-google-drive</link>
-            <guid isPermaLink="false">https://www.patronum.io/remove-anyone-link-sharing-google-drive</guid>
-            <category><![CDATA[All]]></category>
-            <category><![CDATA[Google Drive]]></category>
-            <category><![CDATA[Uncategorized]]></category>
-            <pubDate>Tue, 15 Jul 2025 05:42:59 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Understanding Google Admin Roles: A Complete Guide for Workspace IT Managers]]></title>
-            <description><![CDATA[As businesses go cloud-first, Google Workspace has become the command center of modern work. 
-]]></description>
-            <link>https://www.patronum.io/google-workspace-admin-roles-management-guide</link>
-            <guid isPermaLink="false">https://www.patronum.io/google-workspace-admin-roles-management-guide</guid>
-            <category><![CDATA[All]]></category>
-            <category><![CDATA[Tutorial]]></category>
-            <pubDate>Thu, 03 Jul 2025 04:37:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Summer Out-Of-Office Email Templates That Actually Set Boundaries with a Charm & a Smile]]></title>
@@ -351,24 +1009,6 @@
             <pubDate>Thu, 27 Mar 2025 09:29:37 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Google improves the email signature experience for the Gmail app on Android devices]]></title>
-            <description><![CDATA[This week, Google seems to have quietly rolled out an amazing new update to the Gmail app for Android users. 🤫
-]]></description>
-            <link>https://www.patronum.io/google-improves-the-email-signature-experience-for-the-gmail-app-on-android-devices</link>
-            <guid isPermaLink="false">https://www.patronum.io/google-improves-the-email-signature-experience-for-the-gmail-app-on-android-devices</guid>
-            <category><![CDATA[Email Signature]]></category>
-            <pubDate>Thu, 13 Mar 2025 06:35:15 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Common File Sharing Security Risks: Data Compliance & Governance for Google Drive Files]]></title>
-            <description><![CDATA[As businesses around the world embrace remote &#038; hybrid working models.
-]]></description>
-            <link>https://www.patronum.io/file-sharing-security-risks-google-drive-governance</link>
-            <guid isPermaLink="false">https://www.patronum.io/file-sharing-security-risks-google-drive-governance</guid>
-            <category><![CDATA[Google Drive]]></category>
-            <pubDate>Fri, 07 Feb 2025 15:05:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Patronum 2024: A Year In Review 🎉]]></title>
             <description><![CDATA[2023 was a huge year for Patronum, rolling out an array of updates designed to enhance user interaction, streamline processes.
 ]]></description>
@@ -391,16 +1031,6 @@
             <category><![CDATA[All]]></category>
             <category><![CDATA[Email Signature]]></category>
             <pubDate>Fri, 10 Jan 2025 08:31:52 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[11 Out-of-Office Email Templates for Christmas Holidays]]></title>
-            <description><![CDATA[As the year winds down and the festive spirit takes over, it&#8217;s time to hang up your work hat, set your out-of-office (OOO) email, and enjoy the holiday season.
-]]></description>
-            <link>https://www.patronum.io/christmas-out-of-office-email-templates</link>
-            <guid isPermaLink="false">https://www.patronum.io/christmas-out-of-office-email-templates</guid>
-            <category><![CDATA[All]]></category>
-            <category><![CDATA[Email Signature]]></category>
-            <pubDate>Fri, 20 Dec 2024 07:20:31 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Secure Contact Sharing in Google Workspace: Best Practices for 2025]]></title>
@@ -451,16 +1081,6 @@
             <category><![CDATA[All]]></category>
             <category><![CDATA[Google Drive]]></category>
             <pubDate>Fri, 02 Aug 2024 08:30:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Email Signature Design Tips to Create Your Own Amazing Email Signatures]]></title>
-            <description><![CDATA[First impressions matter, but what about last impressions? If you are someone like us, you must be sending at least tens (if not hundreds) of emails every day.
-]]></description>
-            <link>https://www.patronum.io/email-signature-design-tips-to-create-your-own-amazing-email-signatures</link>
-            <guid isPermaLink="false">https://www.patronum.io/email-signature-design-tips-to-create-your-own-amazing-email-signatures</guid>
-            <category><![CDATA[All]]></category>
-            <category><![CDATA[Email Signature]]></category>
-            <pubDate>Fri, 12 Jul 2024 06:56:42 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Beyond the Sign-Off: Leveraging Email Signature Analytics for Strategic Insights]]></title>
@@ -524,16 +1144,6 @@
             <category><![CDATA[Offboarding]]></category>
             <category><![CDATA[Onboarding]]></category>
             <pubDate>Thu, 04 Jan 2024 09:49:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Deep Dive into Google Contact Sharing: Best Practices for Organising & Sharing Contacts]]></title>
-            <description><![CDATA[Managing and sharing contacts can be a daunting task, especially with so many Google contact sharing and contact-management apps available today.
-]]></description>
-            <link>https://www.patronum.io/best-practices-google-contact-sharing-organising</link>
-            <guid isPermaLink="false">https://www.patronum.io/best-practices-google-contact-sharing-organising</guid>
-            <category><![CDATA[All]]></category>
-            <category><![CDATA[Contact Sharing]]></category>
-            <pubDate>Fri, 13 Oct 2023 04:51:24 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The Role of Automated File Unsharing in Preventing Data Breaches]]></title>
@@ -760,8 +1370,8 @@
             <pubDate>Mon, 20 Mar 2023 08:32:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How to get started with Google Apps Manager (GAM)]]></title>
-            <description><![CDATA[The Google Apps Manager (or just GAM) is a command-line tool for automation and bulk operations for Google Workspace administrators. Once you start&#8230;
+            <title><![CDATA[How to Install GAM7 on Windows, macOS and Linux]]></title>
+            <description><![CDATA[How to install GAM7 on Windows, macOS and Linux, authorize it for your Google Workspace domain, upgrade from legacy GAM and fix common setup errors.
 ]]></description>
             <link>https://www.patronum.io/how-to-get-started-with-google-apps-manager-gam</link>
             <guid isPermaLink="false">https://www.patronum.io/how-to-get-started-with-google-apps-manager-gam</guid>
@@ -930,17 +1540,8 @@
             <pubDate>Sun, 18 Sep 2022 09:57:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Remove leavers from all Google Calendar events]]></title>
-            <description><![CDATA[Even the most unorganized person can become the most efficient with the use of Google Calendar. Scheduling appointments, jumping on Google Meetings
-]]></description>
-            <link>https://www.patronum.io/remove-leavers-from-all-google-calendar-events</link>
-            <guid isPermaLink="false">https://www.patronum.io/remove-leavers-from-all-google-calendar-events</guid>
-            <category><![CDATA[Offboarding]]></category>
-            <pubDate>Fri, 16 Sep 2022 08:55:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Transfer Google Drive Files Ownership Between Users]]></title>
-            <description><![CDATA[It&#8217;s sometimes necessary to transfer file ownership in Google Drive from one user to another. The typical use case for this is when someone is leaving an organisation
+            <title><![CDATA[How to Transfer Google Drive Ownership When an Employee Leaves]]></title>
+            <description><![CDATA[How to transfer a leaver&#8217;s Google Drive files before you delete the account, what moves and what doesn&#8217;t, how to verify it, and what to do if the user is already deleted.
 ]]></description>
             <link>https://www.patronum.io/transfer-google-drive-files-ownership-between-users</link>
             <guid isPermaLink="false">https://www.patronum.io/transfer-google-drive-files-ownership-between-users</guid>
@@ -1067,15 +1668,6 @@
             <pubDate>Wed, 06 Apr 2022 03:06:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Google Workspace Directory Contacts vs Shared Contacts vs Google Contacts]]></title>
-            <description><![CDATA[We often get asked what is the best way of sharing contacts within Google Workspace. In order to correctly answer that question, we need to explain the difference between
-]]></description>
-            <link>https://www.patronum.io/google-workspace-directory-contacts-vs-shared-contacts-vs-google-contacts</link>
-            <guid isPermaLink="false">https://www.patronum.io/google-workspace-directory-contacts-vs-shared-contacts-vs-google-contacts</guid>
-            <category><![CDATA[Contact Sharing]]></category>
-            <pubDate>Mon, 04 Apr 2022 07:44:30 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Cloud Backup is an important part of your offboarding process.]]></title>
             <description><![CDATA[Back in 2019, we discussed the benefit of backing up your Google Workspace. Today we&#8217;re going to discuss those benefits in the context of user offboarding.
 ]]></description>
@@ -1194,8 +1786,8 @@
             <pubDate>Fri, 22 Oct 2021 13:37:33 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How to share Google Contacts to Other Gmail Users]]></title>
-            <description><![CDATA[There are several ways in which you can share your Google Gmail Contacts with other people. Some are easier than others.
+            <title><![CDATA[How to share Google Contacts with other Gmail users]]></title>
+            <description><![CDATA[Four ways to share Google Contacts: export and import, delegation, Directory shared contacts, and label sharing with Patronum. Pick the right one for your case.
 ]]></description>
             <link>https://www.patronum.io/how-to-share-google-contacts-to-other-gmail-users</link>
             <guid isPermaLink="false">https://www.patronum.io/how-to-share-google-contacts-to-other-gmail-users</guid>
@@ -1511,15 +2103,6 @@
             <guid isPermaLink="false">https://www.patronum.io/long-term-strategy-for-remote-working</guid>
             <category><![CDATA[All]]></category>
             <pubDate>Tue, 08 Sep 2020 08:59:32 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Need a Gmail Email Signature Template? With the help of Patronum, create an email signature template]]></title>
-            <description><![CDATA[Within Patronum we offer the best in Gmail Signature Template design. A few years back, a new product was born in the Google Workspace market named Patronum.
-]]></description>
-            <link>https://www.patronum.io/need-a-gmail-signature-template-with-the-help-of-patronum-create-an-email-signature-template</link>
-            <guid isPermaLink="false">https://www.patronum.io/need-a-gmail-signature-template-with-the-help-of-patronum-create-an-email-signature-template</guid>
-            <category><![CDATA[Tutorial]]></category>
-            <pubDate>Thu, 20 Aug 2020 07:30:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Our view of the future of work – #HubAndHome]]></title>
@@ -1872,24 +2455,6 @@
             <guid isPermaLink="false">https://www.patronum.io/adding-click-to-call-to-your-email-signature</guid>
             <category><![CDATA[All]]></category>
             <pubDate>Thu, 15 Nov 2018 12:28:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What Fonts Are Best For Email Signatures?]]></title>
-            <description><![CDATA[You’ve been working with a design agency and created an awesome new email signature which matches your company brand, but now find that the fonts they use only seem to look good on iOS
-]]></description>
-            <link>https://www.patronum.io/what-fonts-are-best-for-email-signatures</link>
-            <guid isPermaLink="false">https://www.patronum.io/what-fonts-are-best-for-email-signatures</guid>
-            <category><![CDATA[All]]></category>
-            <pubDate>Thu, 15 Nov 2018 12:12:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Should Your Email Signature Include an Animated GIF?]]></title>
-            <description><![CDATA[2018 seemed to be the year when everyone added an animated GIFs in their email signatures. We noticed this trend back in 2016 when our local Google representatives
-]]></description>
-            <link>https://www.patronum.io/should-your-email-signature-include-an-animated-gif</link>
-            <guid isPermaLink="false">https://www.patronum.io/should-your-email-signature-include-an-animated-gif</guid>
-            <category><![CDATA[All]]></category>
-            <pubDate>Wed, 14 Nov 2018 12:36:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Don’t Add Images to Your Signature]]></title>

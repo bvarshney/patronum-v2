@@ -70,43 +70,81 @@ const Category = ({ category, posts, categories }) => {
 export default Category;
 
 export async function getStaticPaths() {
-  const { categories } = await getAllCategories();
+  try {
+    const { categories } = await getAllCategories();
 
-  const paths = categories.map((category) => ({
-    params: {
-      slug: category.slug,
-    },
-  }));
+    const paths = categories.map((category) => ({
+      params: {
+        slug: category.slug,
+      },
+    }));
 
-  return {
-    paths,
-    fallback: 'blocking',
-  };
+    return {
+      paths,
+      fallback: 'blocking',
+    };
+  } catch (error) {
+    // Categories are generated on first request instead (fallback: 'blocking')
+    console.error('[category] getStaticPaths failed, falling back to empty paths:', error.message);
+    return {
+      paths: [],
+      fallback: 'blocking',
+    };
+  }
 }
 
 export async function getStaticProps({ params = {} } = {}) {
-  const { category } = await getCategoryBySlug(params?.slug);
+  const slug = params?.slug;
+  const maxRetries = 3;
+  let lastError;
 
-  if (!category) {
-    return {
-      props: {},
-      notFound: true,
-    };
+  // Retry WordPress fetches so a slow API response doesn't fail the build / ISR
+  for (let attempt = 1; attempt <= maxRetries; attempt++) {
+    try {
+      const { category } = await getCategoryBySlug(slug);
+
+      if (!category) {
+        return {
+          props: {},
+          notFound: true,
+        };
+      }
+
+      const { posts } = await getPostsByCategoryId({
+        categoryId: category.databaseId,
+        queryIncludes: 'archive',
+      });
+
+      const categories = await getAllCategories();
+
+      return {
+        props: {
+          category,
+          posts,
+          categories,
+        },
+        revalidate: 500,
+      };
+    } catch (error) {
+      lastError = error;
+      console.error(`[category] Attempt ${attempt}/${maxRetries} failed for ${slug}:`, error.message);
+
+      if (attempt < maxRetries) {
+        await new Promise((resolve) => setTimeout(resolve, 1000 * attempt)); // 1s, 2s
+      }
+    }
   }
 
-  const { posts } = await getPostsByCategoryId({
-    categoryId: category.databaseId,
-    queryIncludes: 'archive',
-  });
+  // During ISR at runtime, throwing keeps serving the last good page
+  if (process.env.NEXT_PHASE !== 'phase-production-build') {
+    throw lastError;
+  }
 
-  const categories = await getAllCategories();
+  // During build, skip the page; with fallback: 'blocking' it is generated on a later request
+  console.error(`[category] All ${maxRetries} attempts failed for ${slug}, skipping at build:`, lastError?.message);
 
   return {
-    props: {
-      category,
-      posts,
-      categories,
-    },
-    revalidate: 500,
+    notFound: true,
+    revalidate: 60,
   };
 }

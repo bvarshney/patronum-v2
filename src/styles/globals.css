@@ -160,6 +160,18 @@ section{
   width: 100%;
 }
 
+/* Hero slider tab progress fill */
+.hero-slide-progress{
+  transform: scaleX(0);
+  animation-name: heroSlideProgress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+@keyframes heroSlideProgress{
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
 /* Titles CSS Start Main */
 .title-5xl{
   font-size: 5vw;
