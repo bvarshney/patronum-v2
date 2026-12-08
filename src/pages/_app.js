@@ -3,8 +3,8 @@ import '@/styles/globals.css'
 import { DefaultSeo } from 'next-seo';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import { Analytics } from "@vercel/analytics/react"
-import { ReactLenis } from 'lenis/react';
-import { useEffect } from 'react';
+import { ReactLenis, useLenis } from 'lenis/react';
+import { useCallback, useEffect } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import Head from 'next/head';
 import { GoogleTagManager } from '@next/third-parties/google'
@@ -16,19 +16,38 @@ import { ModalProvider } from '@/components/Modals/ModalContext';
 const Crispchat = dynamic(() => import("@/components/Crispchat"), { ssr: false });
 const Cookie = dynamic(() => import("@/components/Cookie"), { ssr: false });
 
-export default function App({ Component, pageProps, router }) {
+// Lives inside <ReactLenis> so it can reset Lenis' own scroll position.
+// window.scrollTo alone is not enough: Lenis keeps animating towards its
+// previous target, which left new pages opened mid-scroll.
+function PageTransition({ Component, pageProps, router }) {
+  const lenis = useLenis();
+
+  const scrollToTop = useCallback(() => {
+    // Keep in-page anchor links (e.g. /page#section) working
+    if (window.location.hash) return;
+    if (lenis) {
+      lenis.scrollTo(0, { immediate: true, force: true });
+    }
+    window.scrollTo(0, 0);
+  }, [lenis]);
 
   useEffect(() => {
-    const handleRouteChange = () => {
-      window.scrollTo(0, 0);
-    };
-
-    router.events.on('routeChangeStart', handleRouteChange);
-
+    router.events.on('routeChangeComplete', scrollToTop);
     return () => {
-      router.events.off('routeChangeStart', handleRouteChange);
+      router.events.off('routeChangeComplete', scrollToTop);
     };
-  }, [router]);
+  }, [router, scrollToTop]);
+
+  return (
+    // mode="wait" mounts the new page only after the old one has exited,
+    // so reset the scroll again once that has happened
+    <AnimatePresence mode="wait" onExitComplete={scrollToTop}>
+      <Component {...pageProps} key={router.route} />
+    </AnimatePresence>
+  );
+}
+
+export default function App({ Component, pageProps, router }) {
 
   return (
     <>
@@ -136,9 +155,7 @@ export default function App({ Component, pageProps, router }) {
       <SearchProvider>
         <ModalProvider>
           <ReactLenis root options={{ lerp: 0.08 }}>
-            <AnimatePresence mode="wait">
-              <Component {...pageProps} key={router.route} />
-            </AnimatePresence>
+            <PageTransition Component={Component} pageProps={pageProps} router={router} />
           </ReactLenis>
         </ModalProvider>
 

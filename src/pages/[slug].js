@@ -5,7 +5,7 @@ import { QUERY_ALL_POST_SLUGS } from "@/data/posts";
 import { getPostBySlug, getHomePagePosts } from "@/lib/posts";
 import BlogLayout from "@/components/PageComponents/BlogPage/BlogLayout";
 
-import parse from "html-react-parser";
+import parse, { domToReact } from "html-react-parser";
 import parameterize from "parameterize";
 import styles from "@/styles/blog.module.css";
 
@@ -61,6 +61,13 @@ function PostDetail({ post, recentPosts }) {
           domNode.attribs.id = id;
 
           toc.push({ id, title: textContent });
+        }
+
+        // Wrap tables so they can scroll/slide horizontally on mobile
+        if (domNode.type === "tag" && domNode.name === "table") {
+          return (
+            <div className={styles.tableWrapper}>{domToReact([domNode])}</div>
+          );
         }
       },
     });

@@ -20,6 +20,8 @@
 .blogContent {
   width: 80%;
   padding-left: 5%;
+  /* lets wide children (tables) scroll instead of stretching the flex row */
+  min-width: 0;
 }
 
 .blogContent h2:hover .anchor:before {
@@ -168,7 +170,17 @@
 
 /* Blog Table */
 .blogContent :global(.wp-block-table) {
-  overflow-x: scroll;
+  max-width: 100%;
+}
+.tableWrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  touch-action: pan-x pan-y;
+  margin: 2vw 0;
 }
 .blogContent table {
   table-layout: fixed;
@@ -294,6 +306,23 @@
   .blogContent td {
     font-size: 2.7vw;
   }
+  /* Wider table that slides horizontally inside .tableWrapper */
+  .blogContent table {
+    table-layout: auto;
+    width: max-content;
+    min-width: 150%;
+  }
+  .blogContent th,
+  .blogContent td {
+    min-width: 200px;
+    max-width: 320px;
+    padding: 1.5vw;
+    vertical-align: top;
+  }
+  .tableWrapper {
+    margin: 4vw 0;
+    padding-bottom: 8px;
+  }
   /* Blockquote */
   .blogContent blockquote {
     position: relative;
@@ -336,7 +365,19 @@
     font-size: 4vw;
   }
   .blogContent td {
-    font-size: 3vw;
+    font-size: 3.6vw;
+  }
+  .blogContent table {
+    min-width: 200%;
+  }
+  .blogContent th,
+  .blogContent td {
+    min-width: 180px;
+    max-width: 260px;
+    padding: 3vw;
+  }
+  .tableWrapper {
+    margin: 6vw 0;
   }
   .blogContent :global(.wp-block-code) {
     font-size: 1rem;
