@@ -135,7 +135,7 @@ const Footer = () => {
                                                 </Link>
                                             </li>
                                             <li className={styles.py2}>
-                                                <Link href="https://community.patronum.io" target="_blank" rel="nofollow" className="text-xl" prefetch={false}>
+                                                <Link href="/google-workspace-community" className="text-xl" prefetch={false}>
                                                     Community
                                                 </Link>
                                             </li>

@@ -2429,3 +2429,176 @@ input[type=number] {
   background: #fff;
   border-radius: 2px;
 }
+/* Calendly demo popup. Calendly draws its card at most 680px wide inside a
+   transparent iframe; a wider popup leaves the iframe's scrollbar floating
+   outside the card, so on desktop the popup matches the card width.
+   At 1024px and below see "Modals: tablet and mobile" further down. */
+body .calendly-overlay .calendly-popup,
+body .calendly-overlay .calendly-popup .calendly-popup-content {
+  border-radius: 15px; /* same as the free trial modal (#install-modal) on mobile */
+  /* clip, not hidden: a hidden box can still be scrolled a few px by wheel or
+     focus, which shifted the sheet and showed a cut at the top/bottom */
+  overflow: clip;
+  background: #ffffff; /* white behind the iframe during scroll bounce */
+}
+body .calendly-overlay iframe {
+  /* the library sets display:inline, which adds line-gap space under the
+     iframe and makes it taller than the popup */
+  display: block;
+  border: 0;
+  border-radius: 15px;
+  background: #ffffff;
+}
+@media (min-width: 1025px) {
+  /* same radius as the free trial modal (#install-modal) on desktop */
+  body .calendly-overlay .calendly-popup,
+  body .calendly-overlay .calendly-popup .calendly-popup-content,
+  body .calendly-overlay iframe {
+    border-radius: 30px;
+  }
+  body .calendly-overlay .calendly-popup {
+    width: 680px;
+    min-width: 0;
+    max-width: calc(100vw - 32px);
+  }
+}
+
+/* Modal stacking: as high as possible while staying below the loader
+   (#loader, z-1000) and the page transition (z-10000). The free trial modal
+   (.install-modal-overlay) already uses 999; Calendly's default 9999 sat above
+   the loader. Close buttons sit above their modal's content. */
+body .calendly-overlay {
+  z-index: 999;
+  background-color: #000000c8; /* same darkness as .install-modal-overlay */
+  animation: FadeIn 0.3s ease; /* same opening fade as .install-modal-overlay */
+}
+.install-modal-overlay .modal-close {
+  z-index: 20;
+}
+
+/* Calendly close button: same look as the free trial modal's .modal-close
+   (white circle, black cross that turns on hover) */
+body .calendly-overlay .calendly-popup-close {
+  z-index: 20;
+  top: 15px;
+  right: 15px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+body .calendly-overlay .calendly-popup-close::before,
+body .calendly-overlay .calendly-popup-close::after {
+  content: "";
+  position: absolute;
+  /* pin both bars to the exact centre of the circle */
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 40%;
+  height: 2px;
+  background: #000000;
+  transition: all 0.3s ease;
+}
+body .calendly-overlay .calendly-popup-close::before {
+  transform: rotate(45deg);
+}
+body .calendly-overlay .calendly-popup-close::after {
+  transform: rotate(-45deg);
+}
+body .calendly-overlay .calendly-popup-close:hover::before,
+body .calendly-overlay .calendly-popup-close:hover::after {
+  rotate: 180deg;
+  scale: 0.9;
+}
+@media (min-width: 1025px) {
+  /* Just outside the popup's top-right corner (popup: 680px wide, centred,
+     height 90% up to 680px) */
+  body .calendly-overlay .calendly-popup-close {
+    width: max(3vw, 40px);
+    height: max(3vw, 40px);
+    top: calc(50% - min(45%, 340px));
+    left: calc(50% + 340px + 16px);
+    right: auto;
+  }
+}
+
+/* Modals: tablet and mobile (1024px and below). Both the free trial modal and
+   the Calendly demo popup are centred at 85vw x 70vh with the close button
+   just above their top-right corner; content scrolls inside the modal.
+   The Calendly popup is capped at 680px wide (its card's widest), otherwise
+   its scrollbar would float outside the card again on tablets. */
+@media (max-width: 1024px) {
+  /* The container only rounds and clips (it never scrolls, so the rounded
+     corners hold in every browser); the inner .install-modal-scroll layer
+     scrolls, so its scrollbar and content are clipped by those corners. */
+  #install-modal .install-modal-container {
+    width: 85vw;
+    height: 70vh;
+    padding: 0;
+    overflow: hidden;
+    isolation: isolate; /* own compositing layer so the radius clips the scroller */
+    background: #ffffff;
+  }
+  #install-modal .install-modal-scroll {
+    height: 100%;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 2vh 2%;
+    /* The glow (.install-backdrop) as a background attached to the scrolling
+       content ("local"), so it sits at the true bottom of the form. As an
+       absolute <img> with bottom:0 it was pinned to the first visible screen
+       and showed a hard edge halfway down once the form scrolled. */
+    background: url("/assets/contact/backdrop.png") no-repeat right bottom / 50% auto;
+    background-attachment: local;
+  }
+  #install-modal .install-backdrop {
+    display: none;
+  }
+  #install-modal .modal-close {
+    position: absolute;
+    top: max(8px, calc(15vh - 50px));
+    right: 7.5vw;
+    width: 40px;
+    height: 40px;
+  }
+
+  body .calendly-overlay .calendly-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    width: min(85vw, 680px);
+    height: 70vh;
+    min-width: 0;
+    max-width: none;
+    max-height: none;
+    padding: 0;
+  }
+  /* The popup box scrolls, not Calendly's iframe: the iframe takes the content
+     height Calendly reports (--calendly-page-height, set in
+     components/Calendly), so the box can have 4vw padding on both sides while
+     its own scrollbar stays on the modal's right edge. */
+  body .calendly-overlay .calendly-popup .calendly-popup-content {
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding: 0 4vw;
+  }
+  body .calendly-overlay iframe {
+    height: var(--calendly-page-height, 100%);
+    min-height: 100%;
+  }
+  body .calendly-overlay .calendly-popup-close {
+    top: max(8px, calc(15vh - 50px));
+    right: calc(50% - min(42.5vw, 340px));
+    left: auto;
+    width: 40px;
+    height: 40px;
+  }
+}
+

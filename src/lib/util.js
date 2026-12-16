@@ -169,8 +169,15 @@ export function sanitizeRankMathGraph(
 ) {
   if (!raw) return "";
 
-  // strip potential <script> wrappers
-  const clean = String(raw).replace(/<\/?script[^>]*>/gi, "").trim();
+  // strip potential <script> wrappers; repeat until nothing changes so nested
+  // input like "<scr<script>ipt>" can't leave a tag behind
+  let clean = String(raw);
+  let previous;
+  do {
+    previous = clean;
+    clean = clean.replace(/<\/?script[^>]*>/gi, "");
+  } while (clean !== previous);
+  clean = clean.trim();
 
   let data;
   try {
@@ -193,7 +200,7 @@ export function sanitizeRankMathGraph(
   // single-object (no @graph)
   if (!Array.isArray(data?.["@graph"])) {
     if (hasBlockedType(data)) return "";
-    return JSON.stringify(data);
+    return toScriptSafeJson(data);
   }
 
   const graph = data["@graph"] || [];
@@ -285,10 +292,17 @@ export function sanitizeRankMathGraph(
 
   if (!finalGraph || !Array.isArray(finalGraph) || finalGraph.length === 0) return "";
 
-  return JSON.stringify({
+  return toScriptSafeJson({
     "@context": data["@context"] || "https://schema.org",
     "@graph": finalGraph,
   });
+}
+
+// The result is injected into a <script> tag (dangerouslySetInnerHTML), so
+// escape "<": a string value containing "</script>" would otherwise end the
+// tag and let the rest run as HTML. "\u003c" is still valid JSON for "<".
+function toScriptSafeJson(value) {
+  return JSON.stringify(value).replace(/</g, "\\u003c");
 }
 
 /* ---------------- helpers ---------------- */

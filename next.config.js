@@ -8,6 +8,8 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
 const nextConfig = {
   reactStrictMode: true,
   productionBrowserSourceMaps: true,
+  // Pages retry slow WordPress requests (up to 3 x 30s); the 60s default would cut them off
+  staticPageGenerationTimeout: 180,
   webpack(config) {
     config.module.rules.push({
       test: /\.svg$/,

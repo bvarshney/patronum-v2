@@ -57,7 +57,7 @@ export default function ContactPageTrialForm() {
         country: z.string().min(1, "Country is required."),
         phoneNumber: z.string().optional().refine((phone) => {
             if (country === "IN") {
-                return phone.length >= 10;
+                return /^[6-9]\d{9}$/.test(phone || ""); // 10-digit Indian mobile number
             }
             return true;
         }, {message: "Please enter a valid number."}),
@@ -202,7 +202,7 @@ export default function ContactPageTrialForm() {
                     <FormItem className="required">
                         <FormLabel className="relative after:content-['*'] after:text-primary text-[4vw] lg:text-[1.2vw] md:text-[3vw]">Phone Number</FormLabel>
                         <FormControl>
-                            <Input type="number" placeholder="Enter Your Phone Number" {...field}/>
+                            <Input type="tel" inputMode="numeric" maxLength={10} placeholder="Enter Your Phone Number" {...field} onChange={(e) => field.onChange(e.target.value.replace(/\D/g, "").slice(0, 10))}/>
                         </FormControl>
                         <FormMessage />
                     </FormItem>

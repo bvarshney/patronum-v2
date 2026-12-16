@@ -60,7 +60,7 @@ export default function FreeTrialForm() {
         country: z.string().min(1, "Country is required."),
         phoneNumber: z.string().optional().refine((phone) => {
             if (country === "IN") {
-                return phone.length >= 10;
+                return /^[6-9]\d{9}$/.test(phone || ""); // 10-digit Indian mobile number
             }
             return true;
         }, { message: "Please enter a valid number." }),
@@ -207,7 +207,7 @@ export default function FreeTrialForm() {
                         render={({ field }) => (
                             <FormItem className="required">
                                 <FormControl>
-                                    <Input type="number" placeholder="Phone Number*" className="lg:placeholder:text-[1.2vw] md:placeholder:text-[3.5vw] md:text-[3.5vw] lg:text-[1.2vw] md:pb-[3vw] lg:pb-[1vw] placeholder:text-[4.5vw] text-[4.5vw] placeholder:text-black" {...field} />
+                                    <Input type="tel" inputMode="numeric" maxLength={10} placeholder="Phone Number*" className="lg:placeholder:text-[1.2vw] md:placeholder:text-[3.5vw] md:text-[3.5vw] lg:text-[1.2vw] md:pb-[3vw] lg:pb-[1vw] placeholder:text-[4.5vw] text-[4.5vw] placeholder:text-black" {...field} onChange={(e) => field.onChange(e.target.value.replace(/\D/g, "").slice(0, 10))} />
                                 </FormControl>
                                 <FormMessage className="text-[3vw] lg:text-[1vw] md:text-[2vw]" />
                             </FormItem>

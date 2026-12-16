@@ -16,6 +16,9 @@ export default function InstallModal() {
         return (
             <div id="install-modal" className={`install-modal-overlay relative ${modalOpen ? 'show' : 'hide'}`} onClick={handleModalClick}>
                 <div className="install-modal-container relative pr-[5.5%] pl-[3%] overflow-hidden lg:py-[5vh] py-[2vh]">
+                    {/* Scroll layer (tablet/mobile): the container only rounds and clips, this layer scrolls.
+                        data-lenis-prevent: Lenis is stopped while the modal is open and would otherwise block scrolling */}
+                    <div className="install-modal-scroll" data-lenis-prevent>
                     <div className="flex justify-between items-start relative z-10">
                         <div className="install-left text-left flex flex-col justify-between h-full items-start mt-[4%] w-[50%]">
                             <p className="aeonik lg:text-[3vw] text-[8vw] text-head/90 font-light leading-[1.2]">
@@ -33,6 +36,7 @@ export default function InstallModal() {
                         <div className="install-right">
                             <ContactForm />
                         </div>
+                    </div>
                     </div>
                     <img className="install-backdrop absolute right-0 bottom-0 w-1/2" loading="lazy" src="/assets/contact/backdrop.png"/>
                 </div>

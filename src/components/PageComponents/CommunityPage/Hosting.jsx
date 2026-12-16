@@ -6,7 +6,7 @@ import PrimaryButton from "@/components/PageLayout/Button/PrimaryButton";
 export default function Hosting() {
     const section = useRef(null);
 
-
+ 
     return (
         <>
             <section ref={section} id="hosting" className="lg:h-full pb-[7vw] pt-[4vw] w-screen h-fit">

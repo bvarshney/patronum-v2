@@ -127,7 +127,7 @@ export async function getStaticProps({ params = {} } = {}) {
       };
     } catch (error) {
       lastError = error;
-      console.error(`[category] Attempt ${attempt}/${maxRetries} failed for ${slug}:`, error.message);
+      console.error(`[category] Attempt ${attempt}/${maxRetries} failed for:`, slug, error.message);
 
       if (attempt < maxRetries) {
         await new Promise((resolve) => setTimeout(resolve, 1000 * attempt)); // 1s, 2s
@@ -141,7 +141,7 @@ export async function getStaticProps({ params = {} } = {}) {
   }
 
   // During build, skip the page; with fallback: 'blocking' it is generated on a later request
-  console.error(`[category] All ${maxRetries} attempts failed for ${slug}, skipping at build:`, lastError?.message);
+  console.error(`[category] All ${maxRetries} attempts failed, skipping at build:`, slug, lastError?.message);
 
   return {
     notFound: true,

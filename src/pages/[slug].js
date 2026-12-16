@@ -199,21 +199,30 @@ function PostDetail({ post, recentPosts }) {
 export default PostDetail;
 
 export async function getStaticPaths() {
-  const apolloClient = getApolloClient();
+  try {
+    const apolloClient = getApolloClient();
 
-  const { data } = await apolloClient.query({
-    query: QUERY_ALL_POST_SLUGS,
-    fetchPolicy: "no-cache",
-  });
+    const { data } = await apolloClient.query({
+      query: QUERY_ALL_POST_SLUGS,
+      fetchPolicy: "no-cache",
+    });
 
-  const paths = data.posts.edges.map(({ node }) => ({
-    params: { slug: node.slug },
-  }));
+    const paths = data.posts.edges.map(({ node }) => ({
+      params: { slug: node.slug },
+    }));
 
-  return {
-    paths,
-    fallback: "blocking",
-  };
+    return {
+      paths,
+      fallback: "blocking",
+    };
+  } catch (error) {
+    // Posts are generated on first request instead (fallback: 'blocking')
+    console.error("[slug] getStaticPaths failed, falling back to empty paths:", error.message);
+    return {
+      paths: [],
+      fallback: "blocking",
+    };
+  }
 }
 
 export async function getStaticProps({ params }) {
@@ -227,7 +236,7 @@ export async function getStaticProps({ params }) {
       const { post } = await getPostBySlug(slug);
 
       if (!post) {
-        console.warn(`[ISR] Post not found in WordPress: ${slug}`);
+        console.warn("[ISR] Post not found in WordPress:", slug);
         return {
           notFound: true,
           revalidate: 3600, // Try again in 1 hour
@@ -237,7 +246,8 @@ export async function getStaticProps({ params }) {
       const recentPosts = await getHomePagePosts();
 
       console.log(
-        `[ISR] Successfully generated page for: ${slug} (attempt ${attempt})`,
+        `[ISR] Successfully generated page (attempt ${attempt}) for:`,
+        slug,
       );
 
       return {
@@ -250,14 +260,15 @@ export async function getStaticProps({ params }) {
     } catch (error) {
       lastError = error;
       console.error(
-        `[ISR] Attempt ${attempt}/${maxRetries} failed for ${slug}:`,
+        `[ISR] Attempt ${attempt}/${maxRetries} failed for:`,
+        slug,
         error.message,
       );
 
       // Wait before retry with exponential backoff
       if (attempt < maxRetries) {
         const delay = 1000 * attempt; // 1s, 2s, 3s
-        console.log(`[ISR] Retrying ${slug} in ${delay}ms...`);
+        console.log(`[ISR] Retrying in ${delay}ms:`, slug);
         await new Promise((resolve) => setTimeout(resolve, delay));
       }
     }
@@ -265,7 +276,8 @@ export async function getStaticProps({ params }) {
 
   // After all retries failed, log error and return 404 with shorter revalidate
   console.error(
-    `[ISR] All ${maxRetries} retries failed for ${slug}. Last error:`,
+    `[ISR] All ${maxRetries} retries failed for:`,
+    slug,
     lastError?.message,
   );
   console.error(`[ISR] Stack trace:`, lastError?.stack);
