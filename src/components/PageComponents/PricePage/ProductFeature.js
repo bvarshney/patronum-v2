@@ -47,7 +47,7 @@ const ProductFeatures = () => {
             ]
         },
         {
-            title: "Centralised User Management",
+            title: "Centralized User Management",
             img: '/assets/pricing/detail-4.png',
             description: [
                 'Granular Visibility & Control',

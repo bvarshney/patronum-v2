@@ -4,10 +4,100 @@
         <description><![CDATA[Patronum provides a better way to manage Google Workspace (GSuite). Patronum is your Google Workspace (GSuite) manager that fully automates all administrator and user tasks to ensure an efficient, effective, and secure process.]]></description>
         <link>https://www.patronum.io</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 11:55:43 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 12:35:55 GMT</lastBuildDate>
         <atom:link href="https://www.patronum.io/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 11:55:43 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 12:35:55 GMT</pubDate>
         <copyright><![CDATA[2026 Patronum]]></copyright>
+        <item>
+            <title><![CDATA[How to Add External Contacts to Your Google Workspace Directory]]></title>
+            <description><![CDATA[Add suppliers and partners to your Google Workspace Directory as domain shared contacts with the API, GCDS or an app, then check visibility and test them.
+]]></description>
+            <link>https://www.patronum.io/add-external-contacts-google-workspace-directory</link>
+            <guid isPermaLink="false">https://www.patronum.io/add-external-contacts-google-workspace-directory</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Contact Sharing]]></category>
+            <pubDate>Mon, 21 Dec 2026 04:10:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Email Signature Software Pricing Compared]]></title>
+            <description><![CDATA[Email signature software pricing for Google Workspace: per-user, per-mailbox and base-fee models, minimums, billing terms and costs at 25, 100 and 500 users.
+]]></description>
+            <link>https://www.patronum.io/email-signature-software-pricing</link>
+            <guid isPermaLink="false">https://www.patronum.io/email-signature-software-pricing</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Mon, 21 Dec 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Transfer a Leaver’s Google Drive Files to a Shared Drive]]></title>
+            <description><![CDATA[Google&#8217;s admin transfer sends a leaver&#8217;s Drive files to another user, not a shared drive. Here&#8217;s the two-step route, the folder-move limits, and a shortcut.
+]]></description>
+            <link>https://www.patronum.io/transfer-google-drive-to-a-shared-drive-for-leavers</link>
+            <guid isPermaLink="false">https://www.patronum.io/transfer-google-drive-to-a-shared-drive-for-leavers</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Fri, 18 Dec 2026 06:50:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Run a Google Drive Access Review (Quarterly Runbook)]]></title>
+            <description><![CDATA[Run a Google Drive access review each quarter: scope, inventory current access (not just logs), owner keep or remove decisions, removals and evidence.
+]]></description>
+            <link>https://www.patronum.io/google-drive-access-review</link>
+            <guid isPermaLink="false">https://www.patronum.io/google-drive-access-review</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Fri, 18 Dec 2026 04:10:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Email Signatures for Send-As Aliases and Google Groups]]></title>
+            <description><![CDATA[How Gmail stores a signature per send-as address, how to sign mail sent as an alias or a Google Group like sales@, and how to set it for many users at once.
+]]></description>
+            <link>https://www.patronum.io/email-signature-send-as-alias-google-groups</link>
+            <guid isPermaLink="false">https://www.patronum.io/email-signature-send-as-alias-google-groups</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Fri, 18 Dec 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Google Workspace Email and Data Retention When an Employee Leaves]]></title>
+            <description><![CDATA[Keep or delete a former employee&#8217;s Gmail in Google Workspace: Archived User license vs export, what deletion removes, Vault limits and GDPR retention rules.
+]]></description>
+            <link>https://www.patronum.io/employee-leaves-email-data-retention-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/employee-leaves-email-data-retention-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Thu, 17 Dec 2026 06:50:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Restore a Deleted Google Workspace User (and Rehire a Leaver)]]></title>
+            <description><![CDATA[Restore a deleted Google Workspace user within 20 days: the steps, the license you need, what comes back and what doesn&#8217;t, and when to rehire on a new account.
+]]></description>
+            <link>https://www.patronum.io/restore-deleted-user-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/restore-deleted-user-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Thu, 17 Dec 2026 04:10:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[CodeTwo Alternatives for Google Workspace (2026)]]></title>
+            <description><![CDATA[CodeTwo alternatives for Google Workspace: CodeTwo&#8217;s signature product is built for Microsoft 365. Compare Gmail options by deployment, migration and cost.
+]]></description>
+            <link>https://www.patronum.io/codetwo-alternatives-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/codetwo-alternatives-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Thu, 17 Dec 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Shared Contacts for Gmail: Native Options vs Add-ons (Google Workspace Admin Guide)]]></title>
+            <description><![CDATA[Shared contacts for Gmail compared: the Directory, domain shared contacts, delegation and add-ons like ContactsFlow, SharedContacts.com and Patronum.
+]]></description>
+            <link>https://www.patronum.io/best-practices-google-contact-sharing-organising</link>
+            <guid isPermaLink="false">https://www.patronum.io/best-practices-google-contact-sharing-organising</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Contact Sharing]]></category>
+            <pubDate>Wed, 16 Dec 2026 06:50:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[How to Control Who Can Create Shared Drives in Google Workspace]]></title>
             <description><![CDATA[Restrict shared drive creation in Google Workspace by OU or group, see what happens to existing drives, set manager defaults and run a simple request process.
@@ -380,16 +470,6 @@
             <pubDate>Thu, 19 Nov 2026 02:49:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Shared Contacts for Gmail: Native Options vs Add-ons (Google Workspace Admin Guide)]]></title>
-            <description><![CDATA[Shared contacts for Gmail compared: the Directory, domain shared contacts, delegation and add-ons like ContactsFlow, SharedContacts.com and Patronum.
-]]></description>
-            <link>https://www.patronum.io/best-practices-google-contact-sharing-organising</link>
-            <guid isPermaLink="false">https://www.patronum.io/best-practices-google-contact-sharing-organising</guid>
-            <category><![CDATA[All]]></category>
-            <category><![CDATA[Contact Sharing]]></category>
-            <pubDate>Wed, 18 Nov 2026 02:47:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[gPanel vs Patronum for Google Workspace: Features and Pricing]]></title>
             <description><![CDATA[Compare gPanel and Patronum for Google Workspace automation, reporting, Drive management and pricing. See plan differences and which fits your team.
 ]]></description>
@@ -672,15 +752,6 @@
             <guid isPermaLink="false">https://www.patronum.io/google-workspace-statistics</guid>
             <category><![CDATA[Uncategorized]]></category>
             <pubDate>Mon, 26 Oct 2026 07:59:26 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Google Workspace Email and Data Retention When an Employee Leaves]]></title>
-            <description><![CDATA[Google Workspace email retention for former employees: archive the account or export first, what deletion removes, Vault rules and a retention checklist.
-]]></description>
-            <link>https://www.patronum.io/employee-leaves-email-data-retention-google-workspace</link>
-            <guid isPermaLink="false">https://www.patronum.io/employee-leaves-email-data-retention-google-workspace</guid>
-            <category><![CDATA[Uncategorized]]></category>
-            <pubDate>Fri, 23 Oct 2026 02:42:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[How to Install GAM7 on Windows, macOS and Linux]]></title>
@@ -1761,15 +1832,6 @@
             <guid isPermaLink="false">https://www.patronum.io/search-users-google-drive-files</guid>
             <category><![CDATA[Google Drive]]></category>
             <pubDate>Tue, 20 Sep 2022 03:34:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Transfer Google Drive to a Shared Drive for leavers]]></title>
-            <description><![CDATA[When someone leaves your organisation it&#8217;s important to be able to retain the great work they have done for you. This work often comes in the form of Google Drive documents
-]]></description>
-            <link>https://www.patronum.io/transfer-google-drive-to-a-shared-drive-for-leavers</link>
-            <guid isPermaLink="false">https://www.patronum.io/transfer-google-drive-to-a-shared-drive-for-leavers</guid>
-            <category><![CDATA[Google Drive]]></category>
-            <pubDate>Wed, 14 Sep 2022 05:45:25 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Applying GDPR principles to leavers’ inboxes]]></title>

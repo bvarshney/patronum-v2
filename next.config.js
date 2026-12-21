@@ -153,7 +153,7 @@ const nextConfig = {
       },
       {
         source: '/15-tips-to-boost-your-brand-with-email-signature-branding',
-        destination: '/15-tips-to-boost-your-brand-with-email-signature',
+        destination: '/email-signature-design-tips-to-create-your-own-amazing-email-signatures',
         permanent: true,
       },
       {
@@ -268,7 +268,7 @@ const nextConfig = {
       },
       {
         source: '/guide-to-email-signatures',
-        destination: '/a-quick-guide-to-email-signatures-and-best-practices-for-2022',
+        destination: '/email-signature-design-tips-to-create-your-own-amazing-email-signatures',
         permanent: true,
       },
       {
@@ -336,6 +336,71 @@ const nextConfig = {
         destination: '/how-to-use-multiple-email-signatures-in-gmail',
         permanent: true,
       },
+      {
+        source: '/key-google-workspace-statistics-for-2023',
+        destination: '/google-workspace-statistics',
+        permanent: true,
+      },
+      {
+        source: '/best-practices-for-google-workspace-contact-sharing',
+        destination: '/best-practices-google-contact-sharing-organising',
+        permanent: true,
+      },
+      {
+        source: '/15-tips-to-boost-your-brand-with-email-signature',
+        destination: '/email-signature-design-tips-to-create-your-own-amazing-email-signatures',
+        permanent: true,
+      },
+      {
+        source: '/a-quick-guide-to-email-signatures-and-best-practices-for-2022',
+        destination: '/email-signature-design-tips-to-create-your-own-amazing-email-signatures',
+        permanent: true,
+      },
+
+      // ---- Scheduled redirects: uncomment each block on its go-live date ----
+
+      // Go live: 15 Dec
+      {
+        source: '/the-ultimate-guide-to-using-google-contacts-in-2023-mastering-contact-management-like-a-pro',
+        destination: '/how-to-share-google-contacts-to-other-gmail-users',
+        permanent: true,
+      },
+      {
+        source: '/advanced-filtering-of-google-directory-contacts',
+        destination: '/how-to-share-google-contacts-to-other-gmail-users',
+        permanent: true,
+      },
+
+      // Go live: 17 Dec
+      {
+        source: '/archive-or-delete-leavers-google-workspace-mailbox',
+        destination: '/employee-leaves-email-data-retention-google-workspace',
+        permanent: true,
+      },
+      {
+        source: '/applying-gdpr-principles-to-leavers-inboxes',
+        destination: '/employee-leaves-email-data-retention-google-workspace',
+        permanent: true,
+      },
+
+      // Go live: 30 Dec
+      // {
+      //   source: '/insecure-file-sharing-and-how-to-prevent-data-loss',
+      //   destination: '/mastering-data-loss-prevention-in-google-workspace-the-complete-guide-for-it-managers',
+      //   permanent: true,
+      // },
+      // {
+      //   source: '/a-comprehensive-guide-to-preventing-and-addressing-google-drive-data-leaks',
+      //   destination: '/mastering-data-loss-prevention-in-google-workspace-the-complete-guide-for-it-managers',
+      //   permanent: true,
+      // },
+
+      // Go live: any time (once the target page is published)
+      // {
+      //   source: '/the-role-of-automated-file-unsharing-in-preventing-data-breaches',
+      //   destination: '/remove-anyone-link-sharing-google-drive',
+      //   permanent: true,
+      // },
     ]
   },
   env: {

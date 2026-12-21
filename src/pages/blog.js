@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { getPaginatedPosts, sortStickyPosts } from "@/lib/posts";
+import { getPaginatedPosts } from "@/lib/posts";
 import { getCategories } from "@/lib/categories";
 import FeaturedPost from "@/components/PageComponents/BlogPage/FeaturedPost";
 import PostCard from "@/components/PageComponents/BlogPage/PostCard";
@@ -92,25 +92,28 @@ export default function Blogs({ posts, featuredPost, pagination, categories }) {
 export async function getStaticProps({ params }) {
   const { slug } = params || {};
   try {
-    let { posts, pagination } = await getPaginatedPosts({
+    // getPaginatedPosts takes the featured (sticky) post out before paginating,
+    // so page 1 shows the featured post plus a full page of cards.
+    let { posts, featuredPost, pagination } = await getPaginatedPosts({
       queryIncludes: "archive",
     });
     const categories = await getCategories();
     if (slug) {
-      const { posts: filteredPosts, pagination: filteredPagination } =
-        await getPaginatedPosts({
-          queryIncludes: "archive",
-          categoryId: slug,
-        });
+      const {
+        posts: filteredPosts,
+        featuredPost: filteredFeaturedPost,
+        pagination: filteredPagination,
+      } = await getPaginatedPosts({
+        queryIncludes: "archive",
+        categoryId: slug,
+      });
       posts = filteredPosts;
+      featuredPost = filteredFeaturedPost;
       pagination = {
         ...filteredPagination,
         basePath: `/categories/${slug}/page`,
       };
     }
-    posts = sortStickyPosts(posts);
-    const featuredPost = posts.find((post) => post.isSticky) || null;
-    posts = posts.filter((post) => !post.isSticky);
     return {
       props: {
         posts,

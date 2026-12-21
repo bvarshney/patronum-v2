@@ -1,5 +1,5 @@
 import { getPaginatedPosts } from '@/lib/posts';
-import { getAllPosts, getPagesCount } from '@/lib/posts';
+import { getAllPosts, getPagesCount, splitFeaturedPost } from '@/lib/posts';
 import Pagination from '@/components/PageComponents/BlogPage/Pagination';
 import PostCard from '@/components/PageComponents/BlogPage/PostCard';
 import { getCategories } from '@/lib/categories';
@@ -112,7 +112,9 @@ export async function getStaticProps({ params = {} } = {}) {
 
 export async function getStaticPaths() {
   try {
-    const { posts } = await getAllPosts({ queryIncludes: 'index' });
+    const { posts: allPosts } = await getAllPosts({ queryIncludes: 'index' });
+    // Count pages without the featured post, matching getPaginatedPosts.
+    const { posts } = splitFeaturedPost(allPosts);
     const pagesCount = await getPagesCount(posts);
     const paths = [...new Array(pagesCount)].map((_, i) => ({ params: { page: String(i + 1) } }));
     return { paths, fallback: 'blocking' };

@@ -235,12 +235,31 @@ export async function getRelatedPosts(categories, postId, count = 3) {
  */
 
 export function sortStickyPosts(posts) {
-  return [...posts].sort((post) => (post.isSticky ? -1 : 1));
+  // Sticky posts first; sort is stable, so each group keeps its original (date) order.
+  return [...posts].sort((a, b) => Number(!!b.isSticky) - Number(!!a.isSticky));
+}
+
+/**
+ * splitFeaturedPost
+ * Takes the first sticky post out of the list so it can be shown on its own.
+ * The remaining posts are what gets paginated, so every page shows a full page of cards.
+ */
+
+export function splitFeaturedPost(posts) {
+  const sortedPosts = sortStickyPosts(posts);
+  const featuredPost = sortedPosts.find((post) => post.isSticky) || null;
+  return {
+    featuredPost,
+    posts: featuredPost ? sortedPosts.filter((post) => post.slug !== featuredPost.slug) : sortedPosts,
+  };
 }
 
 /**
  * getPostsPerPage
+ * Comes from WordPress: Settings > Reading > "Blog pages show at most".
  */
+
+const DEFAULT_POSTS_PER_PAGE = 10;
 
 export async function getPostsPerPage() {
   //If POST_PER_PAGE is defined at next.config.js
@@ -258,10 +277,11 @@ export async function getPostsPerPage() {
       query: QUERY_POST_PER_PAGE,
     });
 
-    return Number(data.allSettings.readingSettingsPostsPerPage);
+    const postsPerPage = Number(data?.allSettings?.readingSettingsPostsPerPage);
+    return postsPerPage > 0 ? postsPerPage : DEFAULT_POSTS_PER_PAGE;
   } catch (e) {
-    console.log(`Failed to query post per page data: ${e.message}`);
-    throw e;
+    console.log(`Failed to query post per page data, using ${DEFAULT_POSTS_PER_PAGE}: ${e.message}`);
+    return DEFAULT_POSTS_PER_PAGE;
   }
 }
 
@@ -279,7 +299,9 @@ export async function getPagesCount(posts, postsPerPage) {
  */
 
 export async function getPaginatedPosts({ currentPage = 1, ...options } = {}) {
-  const { posts } = await getAllPosts(options);
+  const { posts: allPosts } = await getAllPosts(options);
+  // The featured (sticky) post is removed before paginating, so it never takes a card slot.
+  const { featuredPost, posts } = splitFeaturedPost(allPosts);
   const postsPerPage = await getPostsPerPage();
   const pagesCount = await getPagesCount(posts, postsPerPage);
 
@@ -290,6 +312,7 @@ export async function getPaginatedPosts({ currentPage = 1, ...options } = {}) {
   } else if (page > pagesCount) {
     return {
       posts: [],
+      featuredPost,
       pagination: {
         currentPage: undefined,
         pagesCount,
@@ -298,9 +321,9 @@ export async function getPaginatedPosts({ currentPage = 1, ...options } = {}) {
   }
 
   const offset = postsPerPage * (page - 1);
-  const sortedPosts = sortStickyPosts(posts);
   return {
-    posts: sortedPosts.slice(offset, offset + postsPerPage),
+    posts: posts.slice(offset, offset + postsPerPage),
+    featuredPost,
     pagination: {
       currentPage: page,
       pagesCount,

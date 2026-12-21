@@ -1,6 +1,7 @@
 import Comparison from '@/components/PageComponents/AlternativePage/Comparison';
 import ProductFeatures from '@/components/PageComponents/PricePage/ProductFeature';
 import PageLayout from '@/components/PageLayout';
+import Link from 'next/link';
 
 const rowData = [
     {
@@ -8,14 +9,14 @@ const rowData = [
       col2: "Understand your commercial commitments clearly and transparently.",
       img1: true, 
       img2: false, 
-      info2:"gPanel offers several packages and bundles."
+      info2:"gPanel publishes Starter and Standard prices with a 35-user minimum. Enterprise is priced on request, and for business and government clients Starter is bundled with Google Workspace licenses."
     },
     {
-      col1: "Free 30 Day Free Trial Available",
+      col1: "Free 30-Day Trial Available",
       col2: "Fully experience how you can better manage Google Workspace before committing",
       img1: true, 
       img2: false, 
-      info2:"14 day trial for only 5 users."
+      info2:"gPanel trials are requested by contacting Promevo or booking a demo. The pricing page doesn't publish trial length or user limits."
     },
     {
       col1: "Automated Billing",
@@ -37,20 +38,20 @@ const rowData = [
         info1:"Patronum is exclusively for Google Workspace, with extremely deep integration."
       },
       {
-        col1: "Centralised User Management",
+        col1: "Centralized User Management",
         col2: "Grants administrators granular access over their Google Workspace environment.",
         img1: true, 
         img2: true, 
       },
       {
         col1: "Real-time Google Workspace administration",
-        col2: "Manage your Google Workspace user directly, in real-time. No need to wait for reindexing or database synchronisation",
+        col2: "Manage your Google Workspace user directly, in real-time. No need to wait for reindexing or database synchronization",
         img1: true, 
         img2: false, 
       },
       {
         col1: "Role Based Access",
-        col2: "Create Google admin roles, to enable delegate administration via extensive permission customisation.",
+        col2: "Create Google admin roles, to enable delegated administration via extensive permission customization.",
         img1: true, 
         img2: true, 
       },
@@ -68,16 +69,16 @@ const rowData = [
       },
       {
         col1: "Google Drive Management",
-        col2: "Manage your users Google Drive and Shared Drives with full rights and text searching capabilities.",
+        col2: "Manage your users' Google Drive and Shared Drives with full rights and text searching capabilities.",
         img1: true, 
         img2: true, 
       },
       {
         col1: "Bulk Operations",
-        col2: "Perform user updates on mass with bulk actions.",
+        col2: "Perform user updates in bulk.",
         img1: true, 
         img2: true, 
-        info2:"gPanel Starter only support updating 50 resources."
+        info2:"gPanel Starter is limited to 50 bulk operations."
       },
       {
         col1: "Group Management",
@@ -93,17 +94,17 @@ const rowData = [
       },
       {
         col1: "Automated Onboarding",
-        col2: "Create policies to seamlessly onboard new users or to perform actions on existing users on the account",
+        col2: "Create policies to onboard new users or to perform actions on existing users on the account",
         img1: true, 
         img2: true, 
+        info2:"Automated onboarding starts at gPanel Standard ($30 per user per year)."
       },
       {
         col1: "Automated Offboarding",
-        col2: "Create policies to seamlessly offboard leavers",
+        col2: "Create policies to offboard leavers",
         img1: true, 
         img2: true, 
-        info2:"gPanel Starter does not support Offboarding"
-
+        info2:"Automated offboarding and decommissioning start at gPanel Standard ($30 per user per year)."
       },
       {
         col1: "Reporting",
@@ -126,9 +127,9 @@ const rowData = [
       {
         col1: "Email Archiving and Migration",
         col2: "Migrate and archive email for leavers",
-        img1: false, 
+        img1: true, 
         img2: false,
-        info1:"Patronum does not recommend archiving email into an external system when a user leaves as more often than not an ex-employee has deleted emails, and so you're not archiving all information, better to use a trusted backup solution." 
+        info1:"Patronum Archive moves a leaver's email, in Mbox format, and Google Vault data to your organization's own Google Cloud Storage bucket. You can search it and restore a full mailbox or individual emails. Patronum Archive doesn't cover Drive or Chat."
       },
       {
         col1: "Google Drive Compliance",
@@ -155,13 +156,32 @@ export default function BetterCloud() {
                 imgSrc="/about.svg"
                 title={"Pricing for Patronum: A Google Workspace Manager"}
                 description={"Patronum provides a better way to manage Google Workspace (G Suite). It fully automates all administrator and user tasks to ensure an efficient, effective, and secure process. For pricing information, please visit our website."}
-                url={"cloudm-manage-alternative"}
+                url={"promevo-gpanel-alternative"}
                 img={""}
                 date_published={"2023-04-24T12:00"}
-                date_modified={"2024-04-04T12:00"}
+                date_modified={"2026-12-14T12:00"}
                 keywords={"Google Workspace"}
             >
-                <Comparison data={rowData} product={"Promevo gPanel"} productprice={"$19"} productpriceInfo={"$19 for gPanel Standard, $10 for gPanel Starter"}/>
+                <Comparison
+                    data={rowData}
+                    product={"Promevo gPanel"}
+                    productprice={"$15 / $30"}
+                    productpriceInfo={"$15 for gPanel Starter and $30 for gPanel Standard, per user per year, as listed on Promevo's gPanel pricing page on December 10, 2026. gPanel Enterprise is priced on request. Starter and Standard require a minimum of 35 users."}
+                    patronumPriceInfo={"$8 for Patronum and $16 for Patronum Plus, per user per year, billed annually."}
+                    introExtra={"Patronum is built by Bespin Labs Ltd, which Google's Partner Finder lists as a Google Workspace Premier Co-sell & Services Partner."}
+                >
+                    <h3 className='lg:text-2xl text-[6vw] font-medium md:text-[5vw] mb-[2vw] lg:mb-[1.5vw]'>How Patronum policies work</h3>
+                    <p className='content-p mb-[4vw] lg:mb-[1vw]'>
+                        Patronum runs onboarding, offboarding and day-to-day administration through no-code policies. Each policy has a scope (all users, an organizational unit or a Google Group, with exclusions by Group), conditions such as Department, Job Title or Last Sign In (offboarding policies add End Date and Suspended), and actions across profile attributes, Groups, calendars, contacts, files, signatures, Gmail settings, licenses, admin roles, backup and Chat Spaces. A Preview button lists the users a policy will target before it runs.
+                    </p>
+                    <p className='content-p mb-[4vw] lg:mb-[1vw]'>
+                        Workflow roles let you name an Executor who receives a leaver{"'"}s data, an Approval user who must approve the run, and a Notify user who is told when it starts. Policies run hourly by default, or on a daily, weekly or monthly schedule, and a policy that affects more than 80% of your users needs approval before it runs. On Patronum Plus, Drive policies apply the same approach to files, with actions such as unsharing, expiring access and applying labels.
+                    </p>
+                    <p className='content-p'>
+                        For a detailed comparison of automation, reporting, licenses and pricing, read{" "}
+                        <Link href="/gpanel-vs-patronum" className='text-primary underline'>gPanel vs Patronum for Google Workspace: Features and Pricing</Link>.
+                    </p>
+                </Comparison>
                 <ProductFeatures/>
             </PageLayout>
         </>

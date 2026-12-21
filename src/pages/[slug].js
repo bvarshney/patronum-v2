@@ -3,6 +3,7 @@ import { format } from "date-fns";
 import { getApolloClient } from "@/lib/apollo-client";
 import { QUERY_ALL_POST_SLUGS } from "@/data/posts";
 import { getPostBySlug, getHomePagePosts } from "@/lib/posts";
+import { getUpdatedDate } from "@/lib/datetime";
 import BlogLayout from "@/components/PageComponents/BlogPage/BlogLayout";
 
 import parse, { domToReact } from "html-react-parser";
@@ -37,6 +38,7 @@ function PostDetail({ post, recentPosts }) {
   const { openModal } = useModal();
 
   const formattedDate = format(new Date(post.date), "MMMM dd, yyyy");
+  const updatedDate = getUpdatedDate(post.date, post.modified);
   const [activeSection, setActiveSection] = useState(null);
 
   const getTextContent = (domNode) => {
@@ -162,6 +164,7 @@ function PostDetail({ post, recentPosts }) {
         postTitle={post.title}
         postAuthor="Patronum"
         postDate={formattedDate}
+        updatedDate={updatedDate}
         shareLink={post.slug}
         featImg={post.featuredImage.sourceUrl}
         readingTime={post.readingTime}

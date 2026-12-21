@@ -16,6 +16,7 @@ export default function BlogLayout({
   postTitle,
   postAuthor,
   postDate,
+  updatedDate,
   shareLink,
   featImg,
   readingTime,
@@ -62,7 +63,12 @@ export default function BlogLayout({
                     <div className="md:flex justify-between items-center w-full md:mb-[4vw] mb-[2vw]">
                       <div className="flex items-center justify-between gap-[5vw] md:mb-0 mb-[3vw] fadeUp">
                         <p>By {postAuthor}</p>
-                        <p>{postDate}</p>
+                        <p>
+                          {postDate}
+                          {updatedDate && (
+                            <span className="opacity-70"> | Updated {updatedDate}</span>
+                          )}
+                        </p>
                       </div>
                       <div className="flex md:items-center items-end justify-between gap-[5vw] fadeUp">
                         <div>
