@@ -21,7 +21,7 @@ const rowData = [
     {
       col1: "Automated Billing",
       col2: "Automatically Renew subscription",
-      img1: false,
+      img1: true,
       img2: false,
     },
     {
@@ -108,8 +108,7 @@ const rowData = [
         col1: "Reporting",
         col2: "Comprehensive reports",
         img1: true,
-        img2: true,
-        info2:"CloudM logs every action with a timestamp, author and outcome, exportable as CSV or Google Sheet."
+        img2: false,
       },
       {
         col1: "Email Signature Management",
@@ -129,7 +128,7 @@ const rowData = [
         img1: true,
         img2: true,
         info1:"Patronum Archive moves a leaver's email, in Mbox format, and Google Vault data to your organization's own Google Cloud Storage bucket. You can search it and restore a full mailbox or individual emails. Patronum Archive doesn't cover Drive or Chat.",
-        info2:"CloudM archives a leaver's Gmail, Drive and Chat data, and leaver archiving is included from the Essential plan."
+        info2:"CloudM archives a leaver's Gmail, Drive and Chat data, and leaver archiving is included from the Essential plan. The customer bears the cost of the cloud storage directly with their cloud provider."
       },
       {
         col1: "Google Drive Compliance",
@@ -169,7 +168,7 @@ export default function CloudMManage() {
                     columnLabel={"CloudM Automate & Protect"}
                     productprice={"$18"}
                     productpriceInfo={"CloudM Automate & Protect Essential is $1.50 per user/month, billed annually ($18 per user per year), and includes daily backup and leaver data archiving. Pro is $3.00 per user/month and Enterprise is custom, per CloudM's pricing page on December 10, 2026."}
-                    patronumPriceInfo={"$8 for Patronum and $16 for Patronum Plus, per user per year, billed annually. Patronum Backup is a separate add-on at $3 per user per month."}
+                    patronumPriceInfo={"$8 for Patronum and $16 for Patronum Plus, per user per year, billed annually. Patronum Backup is a separate add-on at $3 per user per month, and Patronum Archive is $2 per archived account per year."}
                     introExtra={"CloudM now sells its Google Workspace management plans as Automate & Protect."}
                 >
                     <h3 className='lg:text-2xl text-[6vw] font-medium md:text-[5vw] mb-[2vw] lg:mb-[1.5vw]'>Backup, archiving and price</h3>

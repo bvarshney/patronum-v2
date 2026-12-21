@@ -21,7 +21,7 @@ const rowData = [
     {
       col1: "Automated Billing",
       col2: "Automatically Renew subscription",
-      img1: false, 
+      img1: true, 
       img2: true, 
     },
     {
@@ -167,7 +167,7 @@ export default function BetterCloud() {
                     product={"Promevo gPanel"}
                     productprice={"$15 / $30"}
                     productpriceInfo={"$15 for gPanel Starter and $30 for gPanel Standard, per user per year, as listed on Promevo's gPanel pricing page on December 10, 2026. gPanel Enterprise is priced on request. Starter and Standard require a minimum of 35 users."}
-                    patronumPriceInfo={"$8 for Patronum and $16 for Patronum Plus, per user per year, billed annually."}
+                    patronumPriceInfo={"$8 for Patronum and $16 for Patronum Plus, per user per year, billed annually. Patronum Archive is $2 per archived account per year."}
                     introExtra={"Patronum is built by Bespin Labs Ltd, which Google's Partner Finder lists as a Google Workspace Premier Co-sell & Services Partner."}
                 >
                     <h3 className='lg:text-2xl text-[6vw] font-medium md:text-[5vw] mb-[2vw] lg:mb-[1.5vw]'>How Patronum policies work</h3>
