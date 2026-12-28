@@ -2,8 +2,8 @@
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import gsap from "gsap";
-import Draggable from "gsap/Draggable";
-import InertiaPlugin from "gsap/InertiaPlugin";
+import Draggable from "gsap/dist/Draggable";
+import InertiaPlugin from "gsap/dist/InertiaPlugin";
 import LinkButton from "@/components/Buttons/LinkButton";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
