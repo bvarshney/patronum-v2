@@ -1,11 +1,18 @@
 import fetch from 'isomorphic-unfetch';
+import { getContact, readSubmission } from '@/lib/form-submissions';
+import { verifyTurnstile } from '@/lib/verify-turnstile';
 
 export default async (req, res) => {
-  const { email, name, company, countryName, pageURL, tag } = req.body; 
-
-  if (!email || !name || !company || !countryName || !pageURL || !tag) { 
-    return res.status(400).json({ error: 'All fields are required.' });
+  if (req.method !== 'POST') {
+    return res.status(405).json({ error: 'Method not allowed' });
   }
+
+  const submission = readSubmission(req, res);
+  if (!submission) return;
+
+  if (!(await verifyTurnstile(req, res, 'mail_chimp'))) return;
+
+  const { email, name, company, countryName, pageURL, tag } = getContact(submission);
 
   try {
     const AUDIENCE_ID = process.env.MAILCHIMP_AUDIENCE_ID;
@@ -44,13 +51,14 @@ export default async (req, res) => {
     );
 
     if (response.status >= 400) {
-      return res.status(201).json({
-        error: '',
-      });
+      const { title } = await response.json().catch(() => ({}));
+      // An existing contact is normal; anything else means the lead is only in the email
+      if (title !== 'Member Exists') console.error('[mail-chimp] failed:', response.status, title);
     }
 
     return res.status(201).json({ error: '' });
   } catch (error) {
-    return res.status(201).json({ error: error.message || error.toString() });
+    console.error('[mail-chimp] failed:', error.message);
+    return res.status(201).json({ error: '' });
   }
 };

@@ -1,100 +1,73 @@
 import crypto from 'crypto';
 import fetch from 'isomorphic-unfetch';
+import { readNewsletter } from '@/lib/form-submissions';
+import { verifyTurnstile } from '@/lib/verify-turnstile';
 
-export default async (req, res) => {
-  const { email, pageURL } = req.body;
+function mailchimp(path, method, body) {
+  const { MAILCHIMP_API_SERVER, MAILCHIMP_AUDIENCE_ID, MAILCHIMP_API_KEY } = process.env;
 
-  if (!email || !pageURL) {
-    return res.status(400).json({ error: 'Email and pageURL are required.' });
+  return fetch(`https://${MAILCHIMP_API_SERVER}.api.mailchimp.com/3.0/lists/${MAILCHIMP_AUDIENCE_ID}/members${path}`, {
+    method,
+    headers: {
+      Authorization: `apikey ${MAILCHIMP_API_KEY}`,
+      'Content-Type': 'application/json',
+    },
+    body: body && JSON.stringify(body),
+  });
+}
+
+async function assertOk(response) {
+  if (response.ok) return;
+  const { title } = await response.json().catch(() => ({}));
+  throw new Error(`Mailchimp ${response.status} ${title || ''}`);
+}
+
+/** 'pending' makes Mailchimp send its confirmation email; the visitor is subscribed once they click it. */
+async function subscribe({ email, pageURL }) {
+  const contact = {
+    email_address: email,
+    merge_fields: { POPUPREQ: pageURL },
+    tags: ['Patronum Newsletter'],
+  };
+
+  const created = await mailchimp('', 'POST', { ...contact, status: 'pending' });
+  if (created.ok) return;
+
+  const error = await created.json().catch(() => ({}));
+  if (error.title !== 'Member Exists' && !error.detail?.includes('is already a list member')) {
+    throw new Error(`Mailchimp ${created.status} ${error.title || ''}`);
   }
 
+  const path = `/${crypto.createHash('md5').update(email.toLowerCase()).digest('hex')}`;
+  const existing = await mailchimp(path, 'GET');
+  await assertOk(existing);
+
+  // Current subscribers stay subscribed; everyone else has to confirm
+  const { status } = await existing.json();
+  await assertOk(
+    await mailchimp(path, 'PUT', {
+      ...contact,
+      status_if_new: 'pending',
+      ...(status !== 'subscribed' && { status: 'pending' }),
+    })
+  );
+}
+
+export default async (req, res) => {
+  if (req.method !== 'POST') {
+    return res.status(405).json({ error: 'Method not allowed' });
+  }
+
+  const fields = readNewsletter(req, res);
+  if (!fields) return;
+
+  if (!(await verifyTurnstile(req, res, 'newsletter'))) return;
+
   try {
-    const AUDIENCE_ID = process.env.MAILCHIMP_AUDIENCE_ID;
-    const API_KEY = process.env.MAILCHIMP_API_KEY;
-    const DATACENTER = process.env.MAILCHIMP_API_SERVER;
-
-    const data = {
-      email_address: email,
-      status: 'subscribed', // for the initial POST
-      tags: ['Patronum Newsletter'],
-      merge_fields: {
-        POPUPREQ: pageURL,
-      },
-    };
-
-    // Try a POST first
-    const response = await fetch(
-      `https://${DATACENTER}.api.mailchimp.com/3.0/lists/${AUDIENCE_ID}/members`,
-      {
-        method: 'POST',
-        headers: {
-          Authorization: `apikey ${API_KEY}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(data),
-      }
-    );
-
-    // If Mailchimp's response is not OK...
-    if (!response.ok) {
-      const errorResponse = await response.json();
-
-      // Check if it's the "already a list member" case:
-      if (
-        errorResponse.title === 'Member Exists' ||
-        errorResponse.detail?.includes('is already a list member')
-      ) {
-        // Generate the MD5 subscriber hash
-        const subscriberHash = crypto
-          .createHash('md5')
-          .update(email.toLowerCase())
-          .digest('hex');
-
-        // Use PUT to upsert the contact and add the tag
-        const putResponse = await fetch(
-          `https://${DATACENTER}.api.mailchimp.com/3.0/lists/${AUDIENCE_ID}/members/${subscriberHash}`,
-          {
-            method: 'PUT',
-            headers: {
-              Authorization: `apikey ${API_KEY}`,
-              'Content-Type': 'application/json',
-            },
-            body: JSON.stringify({
-              email_address: email,
-              status_if_new: 'subscribed',
-              merge_fields: {
-                POPUPREQ: pageURL,
-              },
-              tags: ['Patronum Newsletter'],
-            }),
-          }
-        );
-
-        if (!putResponse.ok) {
-          const putError = await putResponse.json();
-          return res.status(putResponse.status).json({
-            error:
-              putError.detail ||
-              putError.title ||
-              'Error adding/updating existing member.',
-          });
-        }
-        return res.status(201).json({ error: '' });
-      }
-
-      return res.status(response.status).json({
-        error:
-          errorResponse.detail ||
-          errorResponse.title ||
-          'Something went wrong.',
-      });
-    }
-
-    // If POST was successful, all good
+    await subscribe(fields);
     return res.status(201).json({ error: '' });
   } catch (error) {
-    return res
-      .status(500)
-      .json({ error: error.message || error.toString() });
+    console.error('[newsletter] failed:', error.message);
+    return res.status(502).json({ error: 'Could not subscribe you. Please try again later.' });
   }
 };

@@ -4,10 +4,90 @@
         <description><![CDATA[Patronum provides a better way to manage Google Workspace (GSuite). Patronum is your Google Workspace (GSuite) manager that fully automates all administrator and user tasks to ensure an efficient, effective, and secure process.]]></description>
         <link>https://www.patronum.io</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 12:35:55 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 13:21:38 GMT</lastBuildDate>
         <atom:link href="https://www.patronum.io/feed.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 12:35:55 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 13:21:38 GMT</pubDate>
         <copyright><![CDATA[2026 Patronum]]></copyright>
+        <item>
+            <title><![CDATA[Org Chart Software for Google Workspace Compared (2026)]]></title>
+            <description><![CDATA[Org chart tools for Google Workspace compared: what Google shows natively, which tools read the Directory&#8217;s manager field, and prices at 150 and 500 people.
+]]></description>
+            <link>https://www.patronum.io/org-chart-software-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/org-chart-software-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Tue, 29 Dec 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[What to Do With a Leaver’s Google Groups: Ownership, Membership and Group Email]]></title>
+            <description><![CDATA[Find every Google Group a leaver owns or belongs to, hand over ownership before they go, keep group mail flowing and remove memberships suspension leaves.
+]]></description>
+            <link>https://www.patronum.io/leaver-google-groups-ownership</link>
+            <guid isPermaLink="false">https://www.patronum.io/leaver-google-groups-ownership</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Thu, 24 Dec 2026 04:10:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Email Signatures for Schools on Google Workspace for Education]]></title>
+            <description><![CDATA[Set up school email signatures in Google Workspace for Education: staff vs student OUs, safe contact details, consistent staff signatures and costs.
+]]></description>
+            <link>https://www.patronum.io/email-signatures-for-schools-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/email-signatures-for-schools-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Thu, 24 Dec 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Stop Auto-Forwarding to Personal Email in Google Workspace]]></title>
+            <description><![CDATA[Turn off or limit Gmail automatic forwarding by OU in Google Workspace, find forwards users already set up, and close the gap before an employee leaves.
+]]></description>
+            <link>https://www.patronum.io/stop-auto-forwarding-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/stop-auto-forwarding-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Offboarding]]></category>
+            <pubDate>Wed, 23 Dec 2026 04:10:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[UK Company Email Signature Requirements: A Checklist]]></title>
+            <description><![CDATA[What a UK company, LLP or sole trader must show in business emails: registered name, number, place of registration and office, plus how to apply it in Gmail.
+]]></description>
+            <link>https://www.patronum.io/uk-email-signature-legal-requirements</link>
+            <guid isPermaLink="false">https://www.patronum.io/uk-email-signature-legal-requirements</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Wed, 23 Dec 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Change Google Drive Permissions in Bulk (Without Breaking Access)]]></title>
+            <description><![CDATA[Change Google Drive permissions in bulk: which Admin console tool fits each change, a GAM7 report, approve and change workflow, and Patronum&#8217;s CSV import.
+]]></description>
+            <link>https://www.patronum.io/bulk-change-google-drive-permissions</link>
+            <guid isPermaLink="false">https://www.patronum.io/bulk-change-google-drive-permissions</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Drive]]></category>
+            <pubDate>Tue, 22 Dec 2026 04:10:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Outlook Email Signatures on Google Workspace: GWSMO and Other Outlook Clients]]></title>
+            <description><![CDATA[Outlook doesn&#8217;t pick up the Gmail signature under GWSMO. Compare Outlook&#8217;s own signature, the Append footer, relays and Gmail API tools for Outlook users.
+]]></description>
+            <link>https://www.patronum.io/outlook-email-signature-google-workspace</link>
+            <guid isPermaLink="false">https://www.patronum.io/outlook-email-signature-google-workspace</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Email Signature]]></category>
+            <pubDate>Tue, 22 Dec 2026 01:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How to Keep Your Google Workspace Directory Accurate (for Org Charts, Signatures and Contacts)]]></title>
+            <description><![CDATA[Which Google Workspace Directory fields drive org charts, signatures and groups, who should edit each one, and a quarterly data check for admins.
+]]></description>
+            <link>https://www.patronum.io/keeping-an-accurate-google-directory-is-now-critical</link>
+            <guid isPermaLink="false">https://www.patronum.io/keeping-an-accurate-google-directory-is-now-critical</guid>
+            <category><![CDATA[All]]></category>
+            <category><![CDATA[Google Workspace]]></category>
+            <pubDate>Mon, 21 Dec 2026 06:50:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[How to Add External Contacts to Your Google Workspace Directory]]></title>
             <description><![CDATA[Add suppliers and partners to your Google Workspace Directory as domain shared contacts with the API, GCDS or an app, then check visibility and test them.
@@ -2297,15 +2377,6 @@
             <guid isPermaLink="false">https://www.patronum.io/google-shared-contacts-limit-increases-to-200000</guid>
             <category><![CDATA[All]]></category>
             <pubDate>Wed, 09 Dec 2020 05:43:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Keeping an Accurate Google Directory is now Critical]]></title>
-            <description><![CDATA[Every Google Workspace (G Suite) environment uses the Google Directory to store information about users, groups and external contacts. Regardless of whether this data.
-]]></description>
-            <link>https://www.patronum.io/keeping-an-accurate-google-directory-is-now-critical</link>
-            <guid isPermaLink="false">https://www.patronum.io/keeping-an-accurate-google-directory-is-now-critical</guid>
-            <category><![CDATA[All]]></category>
-            <pubDate>Tue, 24 Nov 2020 03:57:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[4 Tips when Creating a Great Email Signature that Helps you Stay on Brand]]></title>

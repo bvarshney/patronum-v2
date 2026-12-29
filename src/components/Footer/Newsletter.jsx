@@ -10,6 +10,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import axios from 'axios';
+import { postWithTurnstile, preloadTurnstile } from '@/lib/turnstile';
 import { Input } from "@/components/ui/input";
 
 const Newsletter = () => {
@@ -38,7 +39,7 @@ const Newsletter = () => {
             .email({ message: "Invalid email format." })
             .refine((email) => {
                 // Extract the domain from the email address
-                const domain = email.split("@")[1];
+                const domain = email.split("@")[1]?.toLowerCase();
                 // Check if the domain is not in the blocked list
                 return !blockedDomains.includes(domain);
             }, { message: "Please enter a business email." }),
@@ -59,12 +60,11 @@ const Newsletter = () => {
         const formData = {
             email: data.email,
             pageURL: data.pageURL,
-            tag: "Patronum Newsletter",
         };
 
         try {
             // Send data to Mailchimp
-            await axios.post('/api/newsletter', formData);
+            await postWithTurnstile('/api/newsletter', formData);
 
             form.reset();
             setSubmitting(false);
@@ -72,7 +72,7 @@ const Newsletter = () => {
 
             setTimeout(() => {
                 setSubmissionSuccess(false);
-            }, 3000);
+            }, 8000);
         } catch (error) {
             setSubmitting(false);
             const errorMessage = error.response?.data?.error || 'Please try again later.';
@@ -88,7 +88,7 @@ const Newsletter = () => {
         <div className="block lg:mt-[3vw] mt-[10vw] lg:mb-0 md:mb-4 mb-4 lg:w-[100%] w-[100%]">
             <h6 className="lg:text-[1.5vw] md:text-[4vw] text-[6vw] lg:text-left text-center font-medium aeonik tracking-wide mb-[20px]">Subscribe to our Newsletter</h6>
             <Form {...form} className="relative">
-                <form onSubmit={form.handleSubmit(onSubmit)} className="flex w-full items-start lg:justify-start justify-center lg:h-[2.5vw] md:h-[7vw] h-[10vw] gap-5">
+                <form onFocus={preloadTurnstile} onSubmit={form.handleSubmit(onSubmit)} className="flex w-full items-start lg:justify-start justify-center lg:h-[2.5vw] md:h-[7vw] h-[10vw] gap-5">
                     <FormField
                         control={form.control}
                         name="email"
@@ -106,7 +106,7 @@ const Newsletter = () => {
                     </button>
                 </form>
                 {submissionError && <p className="text-red-500 absolute md:text-lg text-sm text-left mt-2 ml-2">{submissionError}</p>}
-                {submissionSuccess && <p className="text-white absolute text-left md:text-lg text-sm mt-2 ml-2">Subscribed Successfully!</p>}
+                {submissionSuccess && <p className="text-white absolute text-left md:text-lg text-sm mt-2 ml-2">Please check your inbox to confirm.</p>}
             </Form>
         </div>
     )

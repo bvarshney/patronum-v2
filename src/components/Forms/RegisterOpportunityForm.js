@@ -4,6 +4,7 @@ import { z } from "zod";
 import Link from "next/link";
 import { useEffect, useState } from 'react';
 import axios from 'axios';
+import { postWithTurnstile, preloadTurnstile } from '@/lib/turnstile';
 import { Button } from "@/components/ui/button";
 import {
   Form,
@@ -50,7 +51,7 @@ export default function RegisterOpportunityForm() {
             .email({message: "Invalid email format."})
             .refine((email) => {
             // Extract the domain from the email address
-            const domain = email.split("@")[1];
+            const domain = email.split("@")[1]?.toLowerCase();
             // Check if the domain is not in the blocked list
             return !blockedDomains.includes(domain);
         }, {message: "Please enter a valid business email."}),
@@ -62,7 +63,7 @@ export default function RegisterOpportunityForm() {
             .email({message: "Invalid email format."})
             .refine((email) => {
             // Extract the domain from the email address
-            const domain = email.split("@")[1];
+            const domain = email.split("@")[1]?.toLowerCase();
             // Check if the domain is not in the blocked list
             return !blockedDomains.includes(domain);
         }, {message: "Please enter a valid business email."}),
@@ -96,57 +97,29 @@ export default function RegisterOpportunityForm() {
 
     const onSubmit = async (data) => {
         setSubmitting(true);
-        const countryName = COUNTRIES.find(c => c.value === country)?.title || 'Not specified';
+        // Validated on the server, which also builds the email
+        const submission = { form: 'opportunity', fields: { ...data, clcountry: country } };
 
-        const formData = {
-            name: data.clname,
-            email: data.clemail,
-            company: data.clcompany,
-            countryName,
-            pageURL: data.pageURL,
-            tag: "Patronum Interest",
-        };
-        
-        const message = `
-            <h1><strong>Register An Opportunity Form Submission</strong></h1>
-            <h3>Partner Details:</h3>
-            <p><strong>Partner Name:</strong> ${data.name}</p>
-            <p><strong>Partner Email:</strong> ${data.email}</p>
-            <p><strong>Partner Organization Name:</strong> ${data.company}</p>
-            <p><strong>Partner Country:</strong> ${data.country}</p>
-            <h3>Opportunity Details:</h3>
-            <p><strong>Client Name:</strong> ${data.clname}</p>
-            <p><strong>Client Email:</strong> ${data.clemail}</p>
-            <p><strong>Client Organization Name:</strong> ${data.clcompany}</p>
-            <p><strong>Partner Country:</strong> ${countryName}</p>
-            <p><strong>Client Google Workspace Domain:</strong> ${data.cldomain}</p>
-            <p><strong>Client Number of Licensed User:</strong> ${data.cluser}</p><br>
-            <p><strong>Message:</strong> ${data.textarea}</p>
-            <p><strong>Terms Agreement:</strong> ${data.terms ? 'Agreed' : 'Not Agreed'}</p>
-        `;
         try {
 
             // Send data to Mailchimp
-            await axios.post('/api/mail-chimp', formData);            
+            await postWithTurnstile('/api/mail-chimp', submission);
 
             // Send email
-            await axios.post('/api/mail', {
-                message: message, 
-                subject: "Opportunity Form Submission",
-            });
+            await postWithTurnstile('/api/mail', submission);
 
             form.reset();
             setSubmitting(false);
             setSubmissionSuccess(true);
         } catch (error) {
             setSubmitting(false);
-            setSubmissionError('Error sending email. Please try again later.');
+            setSubmissionError(error.response?.data?.error || 'Error sending email. Please try again later.');
         }
     };
 
   return (
     <Form {...form}>
-      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8 contact-form">
+      <form onFocus={preloadTurnstile} onSubmit={form.handleSubmit(onSubmit)} className="space-y-8 contact-form">
         {/* Form fields */}
         <div className="w-full text-center">
             <h3 className="lg:text-[2.2vw] text-[4.7vw] text-body font-medium">Partner Details</h3>
